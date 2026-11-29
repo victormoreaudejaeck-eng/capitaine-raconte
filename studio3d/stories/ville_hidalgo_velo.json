@@ -1,0 +1,111 @@
+{
+ "film": "film_velo.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "car_pedals",
+ "caption": {
+  "color": "#f2ff4d",
+  "y": 1390,
+  "size": 92,
+  "stroke": 16
+ },
+ "thumb": {
+  "time": 3.0,
+  "lines": [
+   "DES PISTES",
+   "CYCLABLES",
+   "DANS TON SALON"
+  ],
+  "hl": 1,
+  "top": 1020,
+  "arrow": [
+   960,
+   980,
+   720,
+   760
+  ],
+  "emoji": "🚲",
+  "emoji_pos": [
+   40,
+   760
+  ]
+ },
+ "beats": [
+  {
+   "say": "Dans cette ville, le vélo a gagné. Les pistes cyclables passent partout… même dans ton salon.",
+   "shots": [
+    "town_v",
+    "rider_close",
+    "house_lane",
+    "kitchen_bike"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Ta voiture ? Exposée au musée, entre un dinosaure et une cabine téléphonique.",
+   "shots": [
+    "museum_car",
+    "museum_label"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Les SUV ? Dix-huit euros de l'heure pour se garer. Comme à Paris après la votation de 2024… avec moins de six pour cent de participation.",
+   "shots": [
+    "suv_meter",
+    "suv_close",
+    "vote_empty"
+   ],
+   "chip": null
+  },
+  {
+   "say": "L'avenue principale ? Une piste cyclable géante, comme la rue de Rivoli.",
+   "shots": [
+    "rivoli",
+    "rivoli_close"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Et chaque matin, baignade obligatoire dans le fleuve. Le maire montre l'exemple, comme Anne Hidalgo dans la Seine en juillet 2024.",
+   "shots": [
+    "river_jump",
+    "river_swim"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Résultat : plus aucun embouteillage… mais des bouchons de vélos.",
+   "shots": [
+    "bike_jam",
+    "bell_close"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Un jour, un automobiliste débarque avec un vieux diesel. Toute la ville se fige.",
+   "shots": [
+    "diesel_arrive",
+    "crowd_shock"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Le maire tranche : il a le droit de rouler… à condition de pédaler.",
+   "shots": [
+    "mayor_decree",
+    "car_pedals",
+    "driver_pedal"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Et toi : team vélo ou team voiture ? Dis-le en commentaire.",
+   "shots": [
+    "question_v",
+    "end_card"
+   ],
+   "chip": null
+  }
+ ]
+}
