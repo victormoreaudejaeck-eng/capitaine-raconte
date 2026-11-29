@@ -1,0 +1,19 @@
+{
+ "film": "film_albinen.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "score_close",
+ "caption": {"color": "#ffffff", "y": 1500, "size": 76, "stroke": 12},
+ "thumb": {"time": 3.5, "lines": ["CE VILLAGE", "TE PAIE 25 000 €", "(ET C'EST VRAI)"], "hl": 1, "top": 1020, "arrow": [960, 980, 720, 760], "emoji": "🏔️", "emoji_pos": [40, 760]},
+ "beats": [
+  {"say": "Dans ce village, on te paie pour venir habiter. Et c'est vrai.", "shots": ["aerial_alb", "chalet_close", "vrai_village"], "chip": null},
+  {"say": "Albinen, dans le Valais, en Suisse. Environ deux cent quarante habitants… et de moins en moins.", "shots": ["sign_entry", "old_villagers"], "chip": null},
+  {"say": "En 2017, l'assemblée du village vote : vingt-cinq mille francs pour chaque adulte qui vient s'installer. Dix mille par enfant.", "shots": ["hall_vote", "hands_up", "score_close"], "chip": null},
+  {"say": "Mais il y a des conditions : avoir moins de quarante-cinq ans, investir au moins deux cent mille francs dans un logement, et rester dix ans.", "shots": ["offer_doc", "doc_cond"], "chip": null},
+  {"say": "Tu pars avant ? Tu rembourses.", "shots": ["doc_bottom"], "chip": null},
+  {"say": "La nouvelle fait le tour du monde. Les demandes arrivent de partout…", "shots": ["envelopes_rain", "envelopes_pile"], "chip": null},
+  {"say": "…mais il faut être Suisse, ou avoir un permis de séjour.", "shots": ["permit_doc"], "chip": null},
+  {"say": "Depuis, de nouvelles familles se sont installées au village.", "shots": ["family_arrive", "family_close", "chalet_lights"], "chip": null},
+  {"say": "Et toi : tu partirais vivre à la montagne pour vingt-cinq mille francs ? Dis-le en commentaire.", "shots": ["family_question", "brand_end"], "chip": null}
+ ]
+}
