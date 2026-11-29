@@ -207,3 +207,9 @@ Indique :
 - Rattrapage : `python3 ig_post.py --next` publie la prochaine vidéo de ig/BACKLOG.txt (tâche programmée 2 fois par jour jusqu'à épuisement).
 - Plus besoin d'envoyer les fichiers au propriétaire (sauf en cas d'échec de l'API : envoyer alors vidéo + légende + commentaire via SendUserFile).
 - Pas de label IA (l'API n'en ajoute pas). Toujours pas de TikTok.
+
+**MISE À JOUR 29/11 (soir) — RÈGLE DU PROPRIÉTAIRE : 3 REELS INSTAGRAM PAR JOUR MAXIMUM, tous confondus.**
+- Instagram ne publie plus en même temps que YouTube : tout passe par la file `studio3d/ig/BACKLOG.txt`, dans l'ordre.
+- `python3 ig_post.py <id>` AJOUTE la vidéo à la fin de la file (c'est ce que font les rappels de publication YouTube et ce que doivent faire les tâches de production). Écrire aussi `ig/<id>.json`.
+- La tâche programmée « Instagram : 3 Reels par jour » lance `python3 ig_post.py --next` à 12:05, 17:05 et 20:05 (Paris). Le script refuse au-delà de 3 Reels par jour (ig/LOG.txt).
+- `--now <id>` seulement si le propriétaire le demande explicitement.
