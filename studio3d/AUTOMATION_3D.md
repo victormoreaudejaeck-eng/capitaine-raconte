@@ -199,3 +199,11 @@ Indique :
 - Vérifier sur la planche d'aperçu : têtes coupées, personnages dans l'ombre, caméra dans un objet, texte coupé au bord → corriger avant le rendu.
 - Kit doc : la tête des figurines `ancien()` est agrandie (×1,22).
 - Fichier vidéo > 95 Mo : recompresser (libx264 -crf 22 -maxrate 9M) avant de pousser (limite GitHub 100 Mo).
+
+**MISE À JOUR 29/11 : INSTAGRAM AUTOMATIQUE (API Graph de Meta).** Remplace l'envoi manuel au propriétaire ET Metricool.
+- Jeton « system user » (n'expire pas) enregistré pour l'hôte graph.facebook.com, injecté par le proxy. Compte : @le_capitaine_raconte, ID 17841452995485704. Quota : 100 publications / 24 h.
+- Pour chaque nouvelle vidéo : écrire `studio3d/ig/<id>.json` ({"caption": légende IG avec la question + hashtags #reels, "comment": la question en 1er commentaire}), le commiter avec la vidéo.
+- Au moment de la publication YouTube (rappel send_later), lancer aussi : `cd studio3d && python3 ig_post.py <id>` (vérifie les doublons via ig/POSTED.txt, attend le traitement, publie, poste le 1er commentaire), puis commiter ig/POSTED.txt.
+- Rattrapage : `python3 ig_post.py --next` publie la prochaine vidéo de ig/BACKLOG.txt (tâche programmée 2 fois par jour jusqu'à épuisement).
+- Plus besoin d'envoyer les fichiers au propriétaire (sauf en cas d'échec de l'API : envoyer alors vidéo + légende + commentaire via SendUserFile).
+- Pas de label IA (l'API n'en ajoute pas). Toujours pas de TikTok.
