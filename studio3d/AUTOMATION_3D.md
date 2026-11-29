@@ -192,3 +192,10 @@ Indique :
 - le quota ElevenLabs restant ;
 - les problèmes éventuels ;
 - la prochaine vidéo prévue.
+
+**MISE À JOUR 29/11 (retour du propriétaire sur Monowi : « il n'y a même pas de tête sur les habitants ») : qualité 3D.**
+- Chaque épisode (VRAI comme VILLE) doit montrer des personnages **lisibles** : au moins 3 plans rapprochés où la tête et le visage sont nettement visibles et éclairés (pas de figurines minuscules, sombres ou vues de dos dans tout l'épisode).
+- Les plans larges sont permis, mais jamais plus de 2 d'affilée sans plan rapproché.
+- Vérifier sur la planche d'aperçu : têtes coupées, personnages dans l'ombre, caméra dans un objet, texte coupé au bord → corriger avant le rendu.
+- Kit doc : la tête des figurines `ancien()` est agrandie (×1,22).
+- Fichier vidéo > 95 Mo : recompresser (libx264 -crf 22 -maxrate 9M) avant de pousser (limite GitHub 100 Mo).

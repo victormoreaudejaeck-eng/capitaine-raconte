@@ -1,0 +1,19 @@
+{
+ "film": "film_dub.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "mayor_leave",
+ "caption": {"color": "#f2ff4d", "y": 1390, "size": 92, "stroke": 16},
+ "thumb": {"time": 3.0, "lines": ["TOUS LES", "INFLUENCEURS", "À DUBAÏ"], "hl": 1, "top": 1020, "arrow": [960, 980, 720, 760], "emoji": "🌴", "emoji_pos": [40, 760]},
+ "beats": [
+  {"say": "Dans cette ville, tous les influenceurs sont partis à Dubaï. Là-bas, pas d'impôt sur le revenu.", "shots": ["town_d", "influ_leave", "jet_takeoff", "dubai_board"], "chip": null},
+  {"say": "Ici, il ne reste que ceux qui bossent : le boulanger, l'infirmière, l'éboueur.", "shots": ["baker_shot", "nurse_shot", "binman_shot"], "chip": null},
+  {"say": "Et miracle : tout marche. Plus de code promo, plus de thé détox, plus de « lien en bio ».", "shots": ["phone_full", "phone_empty", "town_calm"], "chip": null},
+  {"say": "Le boulanger fait son pain sans filtre. L'éboueur ne filme pas sa tournée.", "shots": ["bread_close", "truck_round"], "chip": null},
+  {"say": "Il faut dire qu'en 2023, la répression des fraudes trouvait des anomalies chez six influenceurs contrôlés sur dix. Depuis, une loi oblige à écrire « publicité ».", "shots": ["stat_board", "law_sign"], "chip": null},
+  {"say": "À Dubaï, eux tournent au soleil : investis, lien en bio !", "shots": ["dubai_influ", "influ_close"], "chip": null},
+  {"say": "Alors le maire, ravi, filme sa ville qui marche enfin. Douze abonnés… quarante-huit mille… un million.", "shots": ["mayor_film", "follow_a", "follow_c"], "chip": null},
+  {"say": "Et le lendemain, il part à Dubaï.", "shots": ["mayor_leave", "jet_again"], "chip": null},
+  {"say": "Et toi : tu les ferais revenir ? Dis-le en commentaire.", "shots": ["question_d", "end_card"], "chip": null}
+ ]
+}

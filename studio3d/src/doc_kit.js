@@ -19,7 +19,7 @@ function ancien(o = {}){ const g = new THREE.Group(); const coat = vstd(o.coat ?
   if (o.beret){ const b = new THREE.Mesh(new THREE.CylinderGeometry(.42, .42, .1, 20), vstd(0x1b1f2a)); b.position.set(.05, 2.47, -.02); b.rotation.z = .15; g.add(b); }
   else { const hair = new THREE.Mesh(new THREE.SphereGeometry(.37, 20, 14, 0, Math.PI * 2, 0, 1.2), vstd(0xd8d8d8)); hair.position.y = 2.17; g.add(hair); const bun = new THREE.Mesh(new THREE.SphereGeometry(.16, 12, 10), vstd(0xd8d8d8)); bun.position.set(0, 2.42, -.22); g.add(bun); }
   for (const s of [-1, 1]){ const leg = new THREE.Mesh(new THREE.CapsuleGeometry(.13, .5, 4, 8), vstd(0x2a2a30)); leg.position.set(s * .17, .4, 0); g.add(leg); }
-  g.userData = {faceM, head}; scene.add(g); return g; }
+  for (const o of [head, face]){ o.position.y += .05; } head.scale.setScalar(1.22); face.scale.setScalar(1.22); face.position.z = .43; g.userData = {faceM, head}; scene.add(g); return g; }
 function oldMood(p, m){ p.userData.faceM.map = oldFace(m); p.userData.faceM.needsUpdate = true; }
 // ---- post-production : tilt-shift, étalonnage chaud, grain, titres de documentaire ----
 const tc = document.createElement('canvas'); tc.width = W; tc.height = H; const tctx = tc.getContext('2d');
