@@ -1,0 +1,102 @@
+{
+ "film": "film_oku.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "map_erased",
+ "caption": {
+  "color": "#ffffff",
+  "y": 1500,
+  "size": 76,
+  "stroke": 12
+ },
+ "thumb": {
+  "time": 4.0,
+  "lines": [
+   "L'ÎLE AUX LAPINS",
+   "CACHE UN SECRET",
+   "(ET C'EST VRAI)"
+  ],
+  "hl": 1,
+  "top": 1020,
+  "arrow": [
+   960,
+   980,
+   720,
+   760
+  ],
+  "emoji": "🐇",
+  "emoji_pos": [
+   40,
+   760
+  ]
+ },
+ "beats": [
+  {
+   "say": "Sur cette île, des centaines de lapins t'attendent dès que tu descends du bateau. Et c'est vrai.",
+   "shots": [
+    "aerial_oku",
+    "ferry_in",
+    "rabbits_run",
+    "vrai_rabbit"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Ōkunoshima, au Japon, dans la mer intérieure de Seto.",
+   "shots": [
+    "seto_sea",
+    "map_oku"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Mais cette île cache un secret. De 1929 à 1945, l'armée japonaise y fabrique des gaz toxiques.",
+   "shots": [
+    "factory_wide",
+    "factory_1929",
+    "factory_chim"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Le site est si secret que l'île est effacée des cartes.",
+   "shots": [
+    "map_erased"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Après la guerre, l'usine est abandonnée… et les lapins arrivent. D'où viennent-ils ? Personne n'en est vraiment sûr.",
+   "shots": [
+    "ruins_today",
+    "rabbit_ruin"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Aujourd'hui, ils sont des centaines, et des touristes viennent du monde entier pour les nourrir.",
+   "shots": [
+    "tourists_feed",
+    "rabbit_carrot",
+    "tourist_close"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Et au milieu des lapins, un musée raconte, depuis 1988, ce que l'île a voulu cacher.",
+   "shots": [
+    "museum_ext",
+    "museum_sign",
+    "rabbit_end"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Et toi : tu irais sur une île pleine de lapins… avec un passé pareil ? Dis-le en commentaire.",
+   "shots": [
+    "brand_oku"
+   ],
+   "chip": null
+  }
+ ]
+}

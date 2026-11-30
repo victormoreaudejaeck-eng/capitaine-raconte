@@ -10,7 +10,7 @@ Prends la première ligne non cochée de la liste demandée, puis coche-la avec 
 - [x] vrai_whittier (fait le 21/11, publié le 23/11 à 10:01) : Whittier (Alaska). Toute la ville vit dans un seul immeuble, et on n'y entre que par un tunnel qui ferme la nuit.
 - [x] vrai_u1206 : FAIT 28/11 (U-1206, 14/04/1945, toilettes haute pression, mauvaise vanne, chlore, sabordé près de Peterhead). Publication YouTube lun. 30/11 12:01 (dimanche complet).
 - [x] vrai_albinen : FAIT 29/11 (Albinen, Valais ; vote 2017 en assemblée primaire 71-29 ; 25 000 CHF/adulte, 10 000/enfant ; < 45 ans, 200 000 CHF investis, 10 ans sinon remboursement ; Suisse ou permis de séjour). Publication YouTube mar. 01/12 12:01.
-- [ ] vrai_okunoshima : Okunoshima (Japon). L'île aux lapins, avec un passé secret d'usine de gaz toxique.
+- [x] vrai_okunoshima : FAIT 30/11 (Ōkunoshima, mer de Seto ; gaz toxiques fabriqués par l'armée japonaise 1929-1945 ; île effacée des cartes ; lapins par centaines, origine incertaine ; musée des gaz toxiques depuis 1988). Publication YouTube mer. 02/12 12:01.
 - [ ] vrai_baarle : Baarle-Hertog et Baarle-Nassau. La frontière Belgique / Pays-Bas traverse les maisons et les cafés.
 - [ ] vrai_coober_pedy : Coober Pedy (Australie). Toute la ville vit sous terre.
 - [ ] vrai_indianapolis : USS Indianapolis, 1945. Torpillé, les marins à la mer, les requins.
