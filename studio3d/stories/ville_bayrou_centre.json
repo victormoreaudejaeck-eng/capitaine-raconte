@@ -1,0 +1,103 @@
+{
+ "film": "film_ctr.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "domino_crowd",
+ "caption": {
+  "color": "#f2ff4d",
+  "y": 1390,
+  "size": 92,
+  "stroke": 16
+ },
+ "thumb": {
+  "time": 3.0,
+  "lines": [
+   "TOUT DOIT ÊTRE",
+   "AU CENTRE",
+   "MÊME TA PIZZA"
+  ],
+  "hl": 1,
+  "top": 1020,
+  "arrow": [
+   960,
+   980,
+   720,
+   760
+  ],
+  "emoji": "🎯",
+  "emoji_pos": [
+   40,
+   760
+  ]
+ },
+ "beats": [
+  {
+   "say": "Dans cette ville, tout doit être au centre. Le maire l'a décidé.",
+   "shots": [
+    "town_c",
+    "mayor_c"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Les maisons ? Serrées au milieu de la place. La route ? Ni à gauche, ni à droite : pile au milieu.",
+   "shots": [
+    "houses_squeeze",
+    "houses_close",
+    "road_mid"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Ton pain ? On ne mange que la mie. Ta pizza ? Juste le milieu.",
+   "shots": [
+    "bread_mie",
+    "eat_close",
+    "pizza_mid"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Pour faire des économies, il supprime deux jours fériés. Comme François Bayrou l'a proposé en juillet 2025.",
+   "shots": [
+    "calendar_c",
+    "calendar_close"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Il s'est présenté trois fois à la présidentielle, comme Bayrou en 2002, 2007 et 2012. Jamais au second tour.",
+   "shots": [
+    "pres_board",
+    "mayor_sad"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Un jour, il demande lui-même un vote de confiance. Comme Bayrou le 8 septembre 2025 : trois cent soixante-quatre contre. Il tombe.",
+   "shots": [
+    "trust_ask",
+    "trust_board",
+    "voter_close",
+    "mayor_falls"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Et comme toute la ville est serrée au centre… en tombant, il entraîne tout le monde.",
+   "shots": [
+    "domino_crowd",
+    "domino_close"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Et toi : gauche, droite ou centre ? Dis-le en commentaire.",
+   "shots": [
+    "question_c",
+    "end_card"
+   ],
+   "chip": null
+  }
+ ]
+}
