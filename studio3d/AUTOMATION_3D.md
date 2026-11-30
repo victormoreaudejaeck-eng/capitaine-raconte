@@ -213,3 +213,9 @@ Indique :
 - `python3 ig_post.py <id>` AJOUTE la vidéo à la fin de la file (c'est ce que font les rappels de publication YouTube et ce que doivent faire les tâches de production). Écrire aussi `ig/<id>.json`.
 - La tâche programmée « Instagram : 3 Reels par jour » lance `python3 ig_post.py --next` à 12:05, 17:05 et 20:05 (Paris). Le script refuse au-delà de 3 Reels par jour (ig/LOG.txt).
 - `--now <id>` seulement si le propriétaire le demande explicitement.
+
+**MISE À JOUR 30/11 — TIKTOK (accord du propriétaire) : 1 vidéo du lundi au vendredi à 18h, via Metricool gratuit (compte TikTok déjà connecté, brand 8227518).**
+- File : `studio3d/tiktok/QUEUE.txt` (les vidéos qui ont le mieux marché, classées par vues YouTube + succès Instagram), légendes `studio3d/tiktok/<id>.txt` (#pourtoi), suivi `studio3d/tiktok/POSTED.txt`.
+- La tâche programmée « TikTok : 1 vidéo par jour » programme chaque matin (10:47) le TikTok de 18h dans Metricool. tiktokData.title est OBLIGATOIRE ; isAigc false.
+- Les tâches de production ne publient PAS sur TikTok elles-mêmes. Quand la file baisse, y ajouter les vidéos récentes qui marchent le mieux.
+- Offre gratuite limitée (~20 publications/mois) : en cas de refus pour quota, ne pas insister, prévenir le propriétaire.
