@@ -1,0 +1,103 @@
+{
+ "film": "film_mac.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "jam_top",
+ "caption": {
+  "color": "#f2ff4d",
+  "y": 1390,
+  "size": 92,
+  "stroke": 16
+ },
+ "thumb": {
+  "time": 3.0,
+  "lines": [
+   "TOUT SE FAIT",
+   "EN MÊME TEMPS",
+   "MÊME LE FEU"
+  ],
+  "hl": 1,
+  "top": 1020,
+  "arrow": [
+   960,
+   980,
+   720,
+   760
+  ],
+  "emoji": "🔁",
+  "emoji_pos": [
+   40,
+   760
+  ]
+ },
+ "beats": [
+  {
+   "say": "Dans cette ville, tout se fait « en même temps ». Le feu est rouge… et vert, en même temps.",
+   "shots": [
+    "town_m",
+    "light_both",
+    "driver_lost"
+   ],
+   "chip": null
+  },
+  {
+   "say": "La boulangerie est ouverte et fermée en même temps. Et le maire est de gauche et de droite… en même temps.",
+   "shots": [
+    "bakery_sign",
+    "bakery_face",
+    "mayor_lr"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Un jour, un habitant lui demande du travail. Le maire répond : « Je traverse la rue, je vous en trouve. » Comme Emmanuel Macron en septembre 2018.",
+   "shots": [
+    "jobless_ask",
+    "mayor_cross",
+    "job_sign"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Alors toute la ville traverse la rue… en même temps.",
+   "shots": [
+    "crowd_cross",
+    "cross_face",
+    "crowd_from_right"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Embouteillage géant au milieu du passage piéton.",
+   "shots": [
+    "jam_top",
+    "jam_close"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Pour débloquer la situation, le maire dissout le conseil municipal. Comme Macron, qui a dissous l'Assemblée en juin 2024.",
+   "shots": [
+    "dissolve",
+    "council_split",
+    "councillor_face"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Résultat : un conseil encore plus divisé… et toujours pas de travail.",
+   "shots": [
+    "empty_side"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Et toi : le « en même temps », pour ou contre ? Dis-le en commentaire.",
+   "shots": [
+    "question_m",
+    "end_card"
+   ],
+   "chip": null
+  }
+ ]
+}
