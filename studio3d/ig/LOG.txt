@@ -2,3 +2,4 @@
 2026-11-29 ville_retailleau
 2026-11-30 ville_rn_100
 2026-12-01 ville_le_pen_euro
+2026-12-01 ville_union_gauche
