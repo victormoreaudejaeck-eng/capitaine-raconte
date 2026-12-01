@@ -1,0 +1,105 @@
+{
+ "film": "film_lr.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "locked_door",
+ "caption": {
+  "color": "#f2ff4d",
+  "y": 1390,
+  "size": 92,
+  "stroke": 16
+ },
+ "thumb": {
+  "time": 3.0,
+  "lines": [
+   "14 MAIRES",
+   "1 SEULE VILLE",
+   "LA DROITE"
+  ],
+  "hl": 1,
+  "top": 1020,
+  "arrow": [
+   960,
+   980,
+   720,
+   760
+  ],
+  "emoji": "🔵",
+  "emoji_pos": [
+   40,
+   760
+  ]
+ },
+ "beats": [
+  {
+   "say": "Dans cette ville, tout le monde vote LR… et tout le monde veut être le chef.",
+   "shots": [
+    "town_lr",
+    "mayors_line"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Il y a quatorze maires. Chacun son écharpe, chacun sa mairie.",
+   "shots": [
+    "mairie_row",
+    "mairie_close",
+    "mayor_close"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Un jour, le maire numéro un s'allie avec la ville d'à côté, celle du RN. Les autres veulent le virer… alors il ferme la mairie à clé. Comme Éric Ciotti a fermé le siège de LR en juin 2024.",
+   "shots": [
+    "rn_arrow",
+    "others_angry",
+    "locked_door",
+    "key_close"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Pour se départager, ils organisent une élection interne. Comme Bruno Retailleau face à Laurent Wauquiez en mai 2025 : soixante-quatorze pour cent.",
+   "shots": [
+    "internal_vote",
+    "winner_face",
+    "loser_face"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Le gagnant fait la fête… et les treize autres créent chacun leur propre parti.",
+   "shots": [
+    "party_signs",
+    "split_face"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Résultat, à la présidentielle : moins de cinq pour cent. Comme Valérie Pécresse en 2022.",
+   "shots": [
+    "pres_score",
+    "score_close",
+    "sad_face"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Alors les quatorze maires font la quête pour rembourser la campagne. Comme le « Pécressethon ».",
+   "shots": [
+    "hat_collect",
+    "coin_close",
+    "don_sign"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Et toi : c'est qui, le vrai chef de la droite ? Dis-le en commentaire.",
+   "shots": [
+    "question_lr",
+    "end_card"
+   ],
+   "chip": null
+  }
+ ]
+}
