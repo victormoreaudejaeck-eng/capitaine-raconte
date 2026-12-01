@@ -1,0 +1,97 @@
+{
+ "film": "film_baarle.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "door_close",
+ "caption": {
+  "color": "#ffffff",
+  "y": 1500,
+  "size": 76,
+  "stroke": 12
+ },
+ "thumb": {
+  "time": 3.0,
+  "lines": [
+   "CAFÉ EN BELGIQUE",
+   "CROISSANT AUX PAYS-BAS",
+   "(ET C'EST VRAI)"
+  ],
+  "hl": 1,
+  "top": 1020,
+  "arrow": [
+   960,
+   980,
+   720,
+   760
+  ],
+  "emoji": "🇧🇪",
+  "emoji_pos": [
+   40,
+   760
+  ]
+ },
+ "beats": [
+  {
+   "say": "Dans ce village, tu peux boire ton café en Belgique… et manger ton croissant aux Pays-Bas. Et c'est vrai.",
+   "shots": [
+    "aerial_b",
+    "cafe_split",
+    "cafe_face",
+    "vrai_b"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Baarle, à la frontière belgo-néerlandaise. En réalité, deux communes mélangées : Baarle-Hertog, belge, et Baarle-Nassau, néerlandaise.",
+   "shots": [
+    "street_b",
+    "church_b",
+    "map_b"
+   ],
+   "chip": null
+  },
+  {
+   "say": "La Belgique y possède vingt-deux petites enclaves en plein Pays-Bas. Et dans certaines enclaves belges… il y a des enclaves néerlandaises.",
+   "shots": [
+    "map_zoom",
+    "map_nested"
+   ],
+   "chip": null
+  },
+  {
+   "say": "La frontière est tracée au sol. Elle passe dans les rues, dans les magasins… et même au milieu des maisons.",
+   "shots": [
+    "line_street",
+    "line_close",
+    "line_shop",
+    "line_house"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Alors, dans quel pays habites-tu ? C'est ta porte d'entrée qui décide.",
+   "shots": [
+    "door_close",
+    "door_move"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Certaines maisons, coupées en deux, ont même deux numéros : un belge et un néerlandais.",
+   "shots": [
+    "numbers",
+    "neighbors"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Et toi : tu dormirais la tête en Belgique et les pieds aux Pays-Bas ? Dis-le en commentaire.",
+   "shots": [
+    "bed_line",
+    "bed_face",
+    "brand_b"
+   ],
+   "chip": null
+  }
+ ]
+}
