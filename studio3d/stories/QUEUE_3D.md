@@ -46,7 +46,7 @@ Prends la première ligne non cochée de la liste demandée, puis coche-la avec 
 - [x] ville_lfi (fait le 20/11, publié le 21/11 à 20:01) : « Dans cette ville, tout le monde vote LFI ». Tout se décide en assemblée générale, même la couleur du pain. Escalade logique : la réunion pour choisir l'heure de la réunion dure trois jours. Chute + partie 2.
 - [x] ville_lfi_2 : Moustache, le chat qui décide (fait le 21/11, publié le 22/11 à 17:01)
 - [x] ville_lfi_3 : FAIT 02/12 (« je fuis encore » : la ville du tirage au sort ; garagiste boulanger du jour ; convention de 150 tirés au sort, 149 propositions comme la Convention climat 2020 ; le maire garde tout sauf le 110 km/h comme Macron ; je suis tiré maire, je tire à pile ou face : partir). Publication YouTube jeu. 03/12 20:01.
-- [ ] ville_parisiens_2 : la fuite de la ville en trottinette.
+- [x] ville_parisiens_2 : FAIT 02/12 (fuite en trottinette vers Paris ; vraies votations parisiennes : trottinettes en libre-service 2023 = 89 % contre / 7,5 % de participation ; SUV 2024 = 18 €/h / 5,7 % ; 500 rues-jardins 2025 = 66 % oui / 4 % ; retour au village où l'on vote sur moi à 100 % de participation). Publication YouTube ven. 04/12 17:01.
 - [ ] ville_melenchon_2 : Bernard, le dernier riche, devient le seul pauvre dans une ville de milliardaires.
 - [ ] ville_ecolo : tout le monde vote écolo. Les voitures sont interdites, même pour le corbillard, et les pompiers viennent à vélo.
 - [ ] ville_renaissance : tout est « en même temps ». Les feux sont verts et rouges en même temps.
@@ -69,3 +69,4 @@ Prends la première ligne non cochée de la liste demandée, puis coche-la avec 
 - [ ] (REPORTÉ 01/12 : à réécrire avec de vraies références politiques, cf. retour du propriétaire du 21/11 sur la partie 2 hors sujet) ville_glucksmann_3 : partie 3 de Glucksmann, « la grande panne ». La France est dans le noir, le maire doit trouver un nouveau cap clair, la ville redécouvre le matcha. Chute logique.
 - [ ] ville_lr_2 : partie 2. Les 14 maires doivent désigner UN candidat pour 2027 : primaire, sondages, chacun refuse de se retirer. Vérifier les vrais candidats/positions LR au moment d'écrire. À faire après la publication de la partie 1.
 - [ ] ville_lfi_4 : partie 4, « je fuis encore ». Nouvelle ville à règle logique et absurde, AVEC au moins 3 vraies références politiques vérifiées (ex. référendum d'initiative citoyenne réclamé par les Gilets jaunes). À faire après la publication de la partie 3.
+- [ ] ville_parisiens_3 : partie 3. Gardé au village « à une voix près », je dois prouver que je ne suis plus parisien : stage de lenteur, apéro, pas de « en vrai ». Garder de VRAIES références (ex. périphérique à 50 km/h depuis octobre 2024, prix réels, votations) et une question finale qui divise.

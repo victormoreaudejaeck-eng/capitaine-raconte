@@ -1,0 +1,117 @@
+{
+ "film": "film_pari2.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "board_all",
+ "caption": {
+  "color": "#f2ff4d",
+  "y": 1390,
+  "size": 92,
+  "stroke": 16
+ },
+ "thumb": {
+  "time": 3.0,
+  "lines": [
+   "LA FUITE",
+   "EN",
+   "TROTTINETTE"
+  ],
+  "hl": 1,
+  "top": 1020,
+  "arrow": [
+   960,
+   980,
+   720,
+   760
+  ],
+  "emoji": "🛴",
+  "emoji_pos": [
+   40,
+   760
+  ]
+ },
+ "beats": [
+  {
+   "say": "Partie deux. Le détecteur de Parisiens sonne dans toute la ville. Une seule issue : ma vieille trottinette électrique.",
+   "shots": [
+    "alarm2",
+    "me_panic",
+    "scooter_grab"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Toute la ville me poursuit : le boulanger, les douaniers… et le serveur, avec l'addition.",
+   "shots": [
+    "chase_wide",
+    "baker_face",
+    "waiter_bill",
+    "me_ride_face"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Vingt-cinq kilomètres-heure maximum. Mais je passe la frontière de justesse. Direction : Paris !",
+   "shots": [
+    "speed_close",
+    "bar_break",
+    "paris_arrive"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Sauf qu'à Paris, les trottinettes en libre-service, on n'en veut plus : quatre-vingt-neuf pour cent de « contre » au vote de 2023. Et la mienne ressemble beaucoup trop à une trottinette de location.",
+   "shots": [
+    "vote_board1",
+    "board_close",
+    "me_sad",
+    "scooter_lime"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Je prends le SUV de mon cousin ? Dix-huit euros de l'heure pour se garer. Voté en 2024.",
+   "shots": [
+    "suv_park",
+    "meter_close",
+    "suv_face"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Je rentre dans ma rue… devenue une rue-jardin. Une des cinq cents votées en 2025.",
+   "shots": [
+    "garden_wide",
+    "garden_face"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Mais qui a voté tout ça ? Sept et demi, cinq virgule sept… et quatre pour cent des inscrits.",
+   "shots": [
+    "board_all",
+    "me_counts"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Alors je suis rentré au village. Et là, ils organisent une votation… sur moi. Participation : cent pour cent. Résultat : je reste. À une voix près.",
+   "shots": [
+    "back_village",
+    "vote_me",
+    "urn_close",
+    "village_result",
+    "me_relief"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Et toi : une votation à quatre pour cent de participation, ça doit compter… oui ou non ? Dis-le en commentaire.",
+   "shots": [
+    "q_face",
+    "end_card"
+   ],
+   "chip": null
+  }
+ ]
+}
