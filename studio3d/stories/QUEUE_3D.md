@@ -45,7 +45,7 @@ Prends la première ligne non cochée de la liste demandée, puis coche-la avec 
 - [x] ville_lisnard (fait le 20/11, publié le 21/11 à 17:01) : déjà construite (`film_lisnard.html`, `stories/ville_lisnard.json`). Il reste à rendre et publier.
 - [x] ville_lfi (fait le 20/11, publié le 21/11 à 20:01) : « Dans cette ville, tout le monde vote LFI ». Tout se décide en assemblée générale, même la couleur du pain. Escalade logique : la réunion pour choisir l'heure de la réunion dure trois jours. Chute + partie 2.
 - [x] ville_lfi_2 : Moustache, le chat qui décide (fait le 21/11, publié le 22/11 à 17:01)
-- [ ] ville_lfi_3 : partie 3, « je fuis encore ». J'arrive dans une troisième ville dont la règle est logique et absurde (par exemple : tout se décide à pile ou face). Escalade et chute qui découle de la règle.
+- [x] ville_lfi_3 : FAIT 02/12 (« je fuis encore » : la ville du tirage au sort ; garagiste boulanger du jour ; convention de 150 tirés au sort, 149 propositions comme la Convention climat 2020 ; le maire garde tout sauf le 110 km/h comme Macron ; je suis tiré maire, je tire à pile ou face : partir). Publication YouTube jeu. 03/12 20:01.
 - [ ] ville_parisiens_2 : la fuite de la ville en trottinette.
 - [ ] ville_melenchon_2 : Bernard, le dernier riche, devient le seul pauvre dans une ville de milliardaires.
 - [ ] ville_ecolo : tout le monde vote écolo. Les voitures sont interdites, même pour le corbillard, et les pompiers viennent à vélo.
@@ -68,3 +68,4 @@ Prends la première ligne non cochée de la liste demandée, puis coche-la avec 
 - [ ] ville_ecolo_velo_2 : partie 2. Le Père Noël arrive enfin en mars… et la ville d'à côté (Bordeaux a remis un sapin naturel en novembre 2026 avec la nouvelle équipe) lui vole la vedette. Vérifier les faits avant d'écrire. À faire après la publication de la partie 1.
 - [ ] (REPORTÉ 01/12 : à réécrire avec de vraies références politiques, cf. retour du propriétaire du 21/11 sur la partie 2 hors sujet) ville_glucksmann_3 : partie 3 de Glucksmann, « la grande panne ». La France est dans le noir, le maire doit trouver un nouveau cap clair, la ville redécouvre le matcha. Chute logique.
 - [ ] ville_lr_2 : partie 2. Les 14 maires doivent désigner UN candidat pour 2027 : primaire, sondages, chacun refuse de se retirer. Vérifier les vrais candidats/positions LR au moment d'écrire. À faire après la publication de la partie 1.
+- [ ] ville_lfi_4 : partie 4, « je fuis encore ». Nouvelle ville à règle logique et absurde, AVEC au moins 3 vraies références politiques vérifiées (ex. référendum d'initiative citoyenne réclamé par les Gilets jaunes). À faire après la publication de la partie 3.

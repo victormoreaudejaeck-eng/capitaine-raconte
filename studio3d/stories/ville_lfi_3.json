@@ -1,0 +1,103 @@
+{
+ "film": "film_sort.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "name_close",
+ "caption": {
+  "color": "#f2ff4d",
+  "y": 1390,
+  "size": 92,
+  "stroke": 16
+ },
+ "thumb": {
+  "time": 3.0,
+  "lines": [
+   "TOUT SE DÉCIDE",
+   "AU TIRAGE",
+   "AU SORT"
+  ],
+  "hl": 1,
+  "top": 1020,
+  "arrow": [
+   960,
+   980,
+   720,
+   760
+  ],
+  "emoji": "🎲",
+  "emoji_pos": [
+   40,
+   760
+  ]
+ },
+ "beats": [
+  {
+   "say": "J'ai fui la ville LFI et ses assemblées générales. Puis la ville du chat. Me voici dans une troisième ville… où tout se décide au tirage au sort.",
+   "shots": [
+    "me_arrive",
+    "me_face",
+    "urn_town"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Le boulanger ? Tiré au sort. Aujourd'hui, c'est le garagiste. La baguette a un goût d'huile.",
+   "shots": [
+    "mechanic_bread",
+    "bite_face"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Ici, cent cinquante habitants tirés au sort écrivent les règles. Comme la Convention citoyenne pour le climat : cent quarante-neuf propositions.",
+   "shots": [
+    "convention",
+    "prop_board",
+    "citizen_face"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Le maire en garde presque toutes… sauf la limite à cent dix sur l'autoroute. Comme Emmanuel Macron en 2020.",
+   "shots": [
+    "speed_no",
+    "car_fast",
+    "mayor_no"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Et un jour, le nom tiré pour devenir maire… c'est le mien.",
+   "shots": [
+    "draw_urn",
+    "name_close",
+    "me_mayor"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Ma première décision ? Je la tire au sort : rester… ou partir.",
+   "shots": [
+    "coin_flip",
+    "coin_result"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Partir. Je fuis encore.",
+   "shots": [
+    "me_flee",
+    "run_face"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Et toi : tu ferais confiance au tirage au sort pour gouverner ? Dis-le en commentaire.",
+   "shots": [
+    "question_s",
+    "end_card"
+   ],
+   "chip": null
+  }
+ ]
+}
