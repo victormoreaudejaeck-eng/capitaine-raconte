@@ -30,3 +30,4 @@ vrai_baarle
 ville_lr
 ville_lfi_3
 vrai_coober_pedy
+ville_parisiens_2
