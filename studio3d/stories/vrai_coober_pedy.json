@@ -1,0 +1,117 @@
+{
+ "film": "film_cp.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "inside_wide",
+ "caption": {
+  "color": "#ffffff",
+  "y": 1500,
+  "size": 76,
+  "stroke": 12
+ },
+ "thumb": {
+  "time": 3.0,
+  "lines": [
+   "ILS VIVENT",
+   "SOUS TERRE",
+   "(ET C'EST VRAI)"
+  ],
+  "hl": 1,
+  "top": 1020,
+  "arrow": [
+   960,
+   980,
+   720,
+   760
+  ],
+  "emoji": "⛏️",
+  "emoji_pos": [
+   40,
+   760
+  ]
+ },
+ "beats": [
+  {
+   "say": "Dans cette ville, quand il fait trop chaud… les habitants vont vivre sous terre. Et c'est vrai.",
+   "shots": [
+    "aerial_cp",
+    "heat_face",
+    "door_hill",
+    "vrai_cp"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Coober Pedy, en plein désert australien, à environ huit cent cinquante kilomètres d'Adélaïde. L'été, il y fait souvent plus de quarante degrés.",
+   "shots": [
+    "sign_cp",
+    "mounds_wide",
+    "thermo_hot",
+    "sun_squint"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Tout commence en février 1915 : un jeune garçon, Willie Hutchison, trouve une opale à même le sol.",
+   "shots": [
+    "boy_walk",
+    "opal_find",
+    "boy_face"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Les chercheurs d'opale affluent. Et après la Première Guerre mondiale, d'anciens soldats creusent leurs maisons directement dans la roche.",
+   "shots": [
+    "miners_dig",
+    "miner_face",
+    "carve",
+    "dugout_doors"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Sous terre, il fait environ vingt-trois degrés toute l'année. Pas besoin de climatisation.",
+   "shots": [
+    "inside_wide",
+    "thermo_cool",
+    "inside_face"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Aujourd'hui, la ville a même son église souterraine, creusée en 1993 par des mineurs serbes…",
+   "shots": [
+    "church_wide",
+    "church_face"
+   ],
+   "chip": null
+  },
+  {
+   "say": "…et un golf sans un brin d'herbe, où l'on joue souvent la nuit, avec des balles lumineuses.",
+   "shots": [
+    "golf_wide",
+    "golf_face",
+    "ball_glow"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Son nom viendrait de l'aborigène « kupa piti », souvent traduit par « le trou de l'homme blanc ».",
+   "shots": [
+    "holes_aerial",
+    "hole_close"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Et toi : tu vivrais sous terre pour échapper à la chaleur ? Dis-le en commentaire.",
+   "shots": [
+    "bed_ug",
+    "bed_face",
+    "brand_cp"
+   ],
+   "chip": null
+  }
+ ]
+}
