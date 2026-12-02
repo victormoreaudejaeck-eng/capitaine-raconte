@@ -4,3 +4,4 @@
 2026-12-01 ville_le_pen_euro
 2026-12-01 ville_union_gauche
 2026-12-02 ville_zucman
+2026-12-02 ville_le_pen_debat
