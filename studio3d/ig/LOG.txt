@@ -8,3 +8,4 @@
 2026-12-02 ville_le_pen_pret_russe
 2026-12-03 ville_coupee_en_deux
 2026-12-03 ville_49_3
+2026-12-03 ville_smic
