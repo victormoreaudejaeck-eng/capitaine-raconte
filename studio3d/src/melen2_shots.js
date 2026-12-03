@@ -17,7 +17,7 @@ const SHOTS = {
   bernard_face(t, p){ G0(shack, rich); place(rich, 11.2, 26, -Math.PI / 2, 'scared'); face(rich, -6.2 + p * .5, .8, .2, 40); return {}; },
   // 3 — pas d'ISF
   mayor_gold(t, p){ G0(podium, goldMayor, ...billis); place(goldMayor, 0, -14.4, 0, 'smug'); goldMayor.position.y = 1; goldMayor.userData.armR.rotation.x = -2.6; crowd(6, 0, -6, Math.PI, 'happy'); cam(V(2, 8, 9 - p * 2), V(0, 3.8, -13), 42); sunFollow(V(0, 0, -12)); return {}; },
-  isf_tomb(t, p){ G0(tomb, billis[0], billis[1]); tomb.position.set(-3, 0, 8); tomb.rotation.y = 0; place(billis[0], -6, 9.4, .5, 'happy'); place(billis[1], .2, 9.6, -.5, 'happy'); billis[0].userData.armR.rotation.x = -2.8 + Math.sin(t * 10) * .3; cam(V(-2.6, 3, 15.6 - p * .8), V(-3, 2.1, 8), 40); sunFollow(V(-3, 0, 8)); return {chipOverride: 'COMME EN FRANCE EN 2018'}; },
+  isf_tomb(t, p){ G0(tomb, billis[0], billis[1]); tomb.position.set(3, 0, 8); tomb.rotation.y = 0; place(billis[0], 0, 9.4, .5, 'happy'); place(billis[1], 6.2, 9.6, -.5, 'happy'); billis[0].userData.armR.rotation.x = -2.8 + Math.sin(t * 10) * .3; cam(V(3.4, 3, 15.6 - p * .8), V(3, 2.1, 8), 40); sunFollow(V(3, 0, 8)); return {chipOverride: 'COMME EN FRANCE EN 2018'}; },
   mayor_face(t, p){ G0(podium, goldMayor); place(goldMayor, 0, -14.4, 0, 'smug'); goldMayor.position.y = 1; cam(V(.6, 4.8, -9.6 - p * .4), V(0, 4.4, -14.4), 38); sunFollow(V(0, 0, -14)); return {bubble: '« Impôt sur la fortune ? Connais pas. »'}; },
   // 4 — l'étude IPP
   chart_wide(t, p){ G0(ippBoard, rich); ippBoard.position.set(0, 0, 0); ippBoard.rotation.y = 0; place(rich, -3.6, 3.4, Math.PI - .5, 'shock'); cam(V(.8, 4.4, 12 - p * 1.2), V(0, 4.1, 0), 42); sunFollow(V(0, 0, 0)); return {}; },
@@ -28,7 +28,7 @@ const SHOTS = {
   board_tax(t, p){ G0(voteBoard); voteBoard.position.set(0, 0, -4); voteBoard.rotation.y = 0; setVote('tax'); cam(V(.4, 4.6, 6.2 - p * .6), V(0, 4.6, -4), 42); sunFollow(V(0, 0, -4)); return {chipOverride: 'COMME LA TAXE ZUCMAN'}; },
   // 6 — le vote
   vote_hands(t, p){ G0(...billis, goldMayor); crowd(6, 0, 2, 0, 'angry'); billis.forEach((b, i) => { b.userData.armR.rotation.x = -Math.min(1, p * 3 + i * .1) * 3.0; }); place(goldMayor, 4.6, -1, -.5, 'smug'); cam(V(3, 5.5, 14 - p), V(0, 3.4, 3), 44); sunFollow(V(0, 0, 3)); return {stamp: 'CONTRE'}; },
-  vote_board(t, p){ G0(voteBoard); voteBoard.position.set(0, 0, -4); setVote('res'); cam(V(-.4, 4.6, 6.4 - p * .6), V(0, 4.6, -4), 42); sunFollow(V(0, 0, -4)); return {}; },
+  vote_board(t, p){ G0(voteBoard); voteBoard.position.set(0, 0, -4); setVote('res'); cam(V(-.4, 4.6, 7.6 - p * .6), V(0, 4.6, -4), 42); sunFollow(V(0, 0, -4)); return {}; },
   billi_smug(t, p){ G0(billis[1]); place(billis[1], 0, 4, 0, 'smug'); billis[1].userData.armR.rotation.x = -1.2; face(billis[1], .5, 4.4 - p * .4); return {bubble: '« Ouf. »'}; },
   // 7 — on taxe le pauvre
   mayor_idea(t, p){ G0(podium, goldMayor); place(goldMayor, 0, -14.4, 0, 'happy'); goldMayor.position.y = 1; goldMayor.userData.armR.rotation.x = -3.0; cam(V(-.8, 4.9, -9.4 - p * .4), V(0, 4.5, -14.4), 38 * punch(p)); sunFollow(V(0, 0, -14)); return {bubble: '« J\'ai une idée : taxons le pauvre ! »'}; },
@@ -39,7 +39,7 @@ const SHOTS = {
   bernard_bench(t, p){ G0(rich, ...billis.slice(0, 4)); place(rich, 0, 10, 0, 'neutral'); billis.slice(0, 4).forEach((b, i) => { place(b, (i % 2 ? 3.6 : -3.6), 3 + i * 1.6, i % 2 ? -.5 : .5, 'smug'); }); cam(V(0, 5 - p, 19), V(0, 2.6, 8), 42); sunFollow(V(0, 0, 8)); return {}; },
   bernard_close(t, p){ G0(rich); place(rich, 0, 4, 0, 'neutral'); cam(V(-.5, 3.7, 8.4 - p * .6), V(0, 3.4, 4), 38); sunFollow(V(0, 0, 4)); return {bubble: '« C\'est toujours moi qui paie ! »'}; },
   proposer_face(t, p){ G0(podium, rich); place(rich, 0, -14.4, 0, 'neutral'); rich.position.y = 1; rich.userData.armR.rotation.x = -2.2; cam(V(-.6, 4.8, -9.6 - p * .4), V(0, 4.4, -14.4), 38 * punch(p)); sunFollow(V(0, 0, -14)); return {chipOverride: 'SUR LES FORTUNES > 100 M€'}; },
-  board_close(t, p){ G0(voteBoard); voteBoard.position.set(0, 0, -4); voteBoard.rotation.y = 0; setVote('tax'); cam(V(-.3, 4.6, 3.6 - p * .4), V(0, 4.6, -4), 42); sunFollow(V(0, 0, -4)); return {}; },
+  board_close(t, p){ G0(voteBoard); voteBoard.position.set(0, 0, -4); voteBoard.rotation.y = 0; setVote('tax'); cam(V(-.3, 4.6, 5.2 - p * .4), V(0, 4.6, -4), 42); sunFollow(V(0, 0, -4)); return {}; },
   mayor_win(t, p){ G0(podium, goldMayor); place(goldMayor, 0, -14.4, 0, 'happy'); goldMayor.position.y = 1; goldMayor.userData.armR.rotation.x = -2.8 + Math.sin(t * 8) * .3; goldMayor.userData.armL.rotation.x = -2.8 - Math.sin(t * 8) * .3; cam(V(.9, 4.8, -9.8 - p * .4), V(0, 4.4, -14.4), 38); sunFollow(V(0, 0, -14)); return {bubble: '« Adopté… euh, rejeté ! »'}; },
   bernard_sad(t, p){ G0(rich); place(rich, 0, 4, .3, 'neutral'); cam(V(2.6, 3.6, 8.2 - p * .5), V(0, 3.4, 4), 38); sunFollow(V(0, 0, 4)); return {}; },
   // 9 — question

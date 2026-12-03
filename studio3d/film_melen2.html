@@ -620,7 +620,7 @@ const shack = new THREE.Group(); scene.add(shack);
   const lbl = new THREE.Mesh(new THREE.PlaneGeometry(1.6, .6), toon(0xffffff, {map: gSign([['FRAGILE', 160, 400]], '#b08a5a', '#1a1a1a', 1024, 600)})); lbl.position.set(0, 2.1, 1.52); shack.add(lbl); }
 // la tombe de l'ISF
 const tomb = new THREE.Group(); scene.add(tomb);
-{ const st = new THREE.Mesh(new THREE.BoxGeometry(2.4, 3, .5), toon(0x9aa0a6)); st.position.y = 1.5; st.castShadow = true; tomb.add(st); const top = new THREE.Mesh(new THREE.CylinderGeometry(1.2, 1.2, .5, 20, 1, false, 0, Math.PI), toon(0x9aa0a6)); top.rotation.set(Math.PI / 2, 0, Math.PI / 2); top.position.y = 3; tomb.add(top);
+{ const st = new THREE.Mesh(new THREE.BoxGeometry(2.4, 3, .5), toon(0x9aa0a6)); st.position.y = 1.5; st.castShadow = true; tomb.add(st); const top = new THREE.Mesh(new THREE.CylinderGeometry(1.2, 1.2, .49, 24), toon(0x9aa0a6)); top.rotation.set(Math.PI / 2, 0, 0); top.position.y = 3; tomb.add(top);
   const txt = new THREE.Mesh(new THREE.PlaneGeometry(2, 2.2), toon(0xffffff, {map: gSign([['ICI REPOSE', 70, 120], ['L\'ISF', 190, 330], ['† 2018', 110, 480], ['Regretté par personne ici', 44, 570]], '#7d8389', '#1a1a1a', 800, 640), transparent: true})); txt.position.set(0, 1.9, .26); tomb.add(txt);
   const fl = new THREE.Mesh(new THREE.BoxGeometry(2.6, .2, 1.6), toon(0x6a8a4a)); fl.position.set(0, .1, .9); tomb.add(fl); }
 // tableau IPP (barres)
@@ -631,8 +631,8 @@ const ippBoard = new THREE.Group(); scene.add(ippBoard);
   const p = new THREE.Mesh(new THREE.BoxGeometry(5.2, 6, .2), [toon(0x333333), toon(0x333333), toon(0x333333), toon(0x333333), toon(0xffffff, {map: tex}), toon(0x333333)]); p.position.y = 4.2; p.castShadow = true; ippBoard.add(p);
   for (const x of [-2, 2]){ const l = new THREE.Mesh(new THREE.BoxGeometry(.2, 1.4, .2), toon(0x333333)); l.position.set(x, .7, 0); ippBoard.add(l); } }
 // tableau de vote
-const VOTE = { tax: gSign([['PROPOSITION', 70, 120], ['TAXE DE 2 %', 140, 290], ['sur les fortunes', 64, 400], ['de plus de 100 M€', 64, 480]], '#1a3a6a'),
-  res: gSign([['ASSEMBLÉE · 31/10/2025', 60, 110], ['POUR : 172', 110, 280, '#7dff8a'], ['CONTRE : 228', 110, 420, '#ff5a5a'], ['RN + LR + macronistes', 58, 545]], '#1a1a1a') };
+const VOTE = { tax: gSign([['PROPOSITION', 64, 110], ['TAXE', 150, 250], ['DE 2 %', 150, 395], ['sur les fortunes', 58, 485], ['> 100 M€', 70, 570]], '#1a3a6a'),
+  res: gSign([['ASSEMBLÉE', 64, 100], ['31/10/2025', 64, 180], ['POUR : 172', 92, 310, '#7dff8a'], ['CONTRE : 228', 92, 440, '#ff5a5a'], ['RN + LR', 56, 525], ['+ macronistes', 56, 590]], '#1a1a1a') };
 const voteBoard = new THREE.Group(); scene.add(voteBoard);
 { const p = new THREE.Mesh(new THREE.BoxGeometry(6.4, 4, .2), [GOLD, GOLD, GOLD, GOLD, toon(0xffffff, {map: VOTE.tax}), GOLD]); p.position.y = 4.6; p.castShadow = true; voteBoard.add(p); voteBoard.userData.mat = p.material[4];
   for (const x of [-2.8, 2.8]){ const l = new THREE.Mesh(new THREE.BoxGeometry(.25, 2.6, .25), GOLD); l.position.set(x, 1.3, -.05); voteBoard.add(l); } }
@@ -675,7 +675,7 @@ const SHOTS = {
   bernard_face(t, p){ G0(shack, rich); place(rich, 11.2, 26, -Math.PI / 2, 'scared'); face(rich, -6.2 + p * .5, .8, .2, 40); return {}; },
   // 3 — pas d'ISF
   mayor_gold(t, p){ G0(podium, goldMayor, ...billis); place(goldMayor, 0, -14.4, 0, 'smug'); goldMayor.position.y = 1; goldMayor.userData.armR.rotation.x = -2.6; crowd(6, 0, -6, Math.PI, 'happy'); cam(V(2, 8, 9 - p * 2), V(0, 3.8, -13), 42); sunFollow(V(0, 0, -12)); return {}; },
-  isf_tomb(t, p){ G0(tomb, billis[0], billis[1]); tomb.position.set(-3, 0, 8); tomb.rotation.y = 0; place(billis[0], -6, 9.4, .5, 'happy'); place(billis[1], .2, 9.6, -.5, 'happy'); billis[0].userData.armR.rotation.x = -2.8 + Math.sin(t * 10) * .3; cam(V(-2.6, 3, 15.6 - p * .8), V(-3, 2.1, 8), 40); sunFollow(V(-3, 0, 8)); return {chipOverride: 'COMME EN FRANCE EN 2018'}; },
+  isf_tomb(t, p){ G0(tomb, billis[0], billis[1]); tomb.position.set(3, 0, 8); tomb.rotation.y = 0; place(billis[0], 0, 9.4, .5, 'happy'); place(billis[1], 6.2, 9.6, -.5, 'happy'); billis[0].userData.armR.rotation.x = -2.8 + Math.sin(t * 10) * .3; cam(V(3.4, 3, 15.6 - p * .8), V(3, 2.1, 8), 40); sunFollow(V(3, 0, 8)); return {chipOverride: 'COMME EN FRANCE EN 2018'}; },
   mayor_face(t, p){ G0(podium, goldMayor); place(goldMayor, 0, -14.4, 0, 'smug'); goldMayor.position.y = 1; cam(V(.6, 4.8, -9.6 - p * .4), V(0, 4.4, -14.4), 38); sunFollow(V(0, 0, -14)); return {bubble: '« Impôt sur la fortune ? Connais pas. »'}; },
   // 4 — l'étude IPP
   chart_wide(t, p){ G0(ippBoard, rich); ippBoard.position.set(0, 0, 0); ippBoard.rotation.y = 0; place(rich, -3.6, 3.4, Math.PI - .5, 'shock'); cam(V(.8, 4.4, 12 - p * 1.2), V(0, 4.1, 0), 42); sunFollow(V(0, 0, 0)); return {}; },
@@ -686,7 +686,7 @@ const SHOTS = {
   board_tax(t, p){ G0(voteBoard); voteBoard.position.set(0, 0, -4); voteBoard.rotation.y = 0; setVote('tax'); cam(V(.4, 4.6, 6.2 - p * .6), V(0, 4.6, -4), 42); sunFollow(V(0, 0, -4)); return {chipOverride: 'COMME LA TAXE ZUCMAN'}; },
   // 6 — le vote
   vote_hands(t, p){ G0(...billis, goldMayor); crowd(6, 0, 2, 0, 'angry'); billis.forEach((b, i) => { b.userData.armR.rotation.x = -Math.min(1, p * 3 + i * .1) * 3.0; }); place(goldMayor, 4.6, -1, -.5, 'smug'); cam(V(3, 5.5, 14 - p), V(0, 3.4, 3), 44); sunFollow(V(0, 0, 3)); return {stamp: 'CONTRE'}; },
-  vote_board(t, p){ G0(voteBoard); voteBoard.position.set(0, 0, -4); setVote('res'); cam(V(-.4, 4.6, 6.4 - p * .6), V(0, 4.6, -4), 42); sunFollow(V(0, 0, -4)); return {}; },
+  vote_board(t, p){ G0(voteBoard); voteBoard.position.set(0, 0, -4); setVote('res'); cam(V(-.4, 4.6, 7.6 - p * .6), V(0, 4.6, -4), 42); sunFollow(V(0, 0, -4)); return {}; },
   billi_smug(t, p){ G0(billis[1]); place(billis[1], 0, 4, 0, 'smug'); billis[1].userData.armR.rotation.x = -1.2; face(billis[1], .5, 4.4 - p * .4); return {bubble: '« Ouf. »'}; },
   // 7 — on taxe le pauvre
   mayor_idea(t, p){ G0(podium, goldMayor); place(goldMayor, 0, -14.4, 0, 'happy'); goldMayor.position.y = 1; goldMayor.userData.armR.rotation.x = -3.0; cam(V(-.8, 4.9, -9.4 - p * .4), V(0, 4.5, -14.4), 38 * punch(p)); sunFollow(V(0, 0, -14)); return {bubble: '« J\'ai une idée : taxons le pauvre ! »'}; },
@@ -697,7 +697,7 @@ const SHOTS = {
   bernard_bench(t, p){ G0(rich, ...billis.slice(0, 4)); place(rich, 0, 10, 0, 'neutral'); billis.slice(0, 4).forEach((b, i) => { place(b, (i % 2 ? 3.6 : -3.6), 3 + i * 1.6, i % 2 ? -.5 : .5, 'smug'); }); cam(V(0, 5 - p, 19), V(0, 2.6, 8), 42); sunFollow(V(0, 0, 8)); return {}; },
   bernard_close(t, p){ G0(rich); place(rich, 0, 4, 0, 'neutral'); cam(V(-.5, 3.7, 8.4 - p * .6), V(0, 3.4, 4), 38); sunFollow(V(0, 0, 4)); return {bubble: '« C\'est toujours moi qui paie ! »'}; },
   proposer_face(t, p){ G0(podium, rich); place(rich, 0, -14.4, 0, 'neutral'); rich.position.y = 1; rich.userData.armR.rotation.x = -2.2; cam(V(-.6, 4.8, -9.6 - p * .4), V(0, 4.4, -14.4), 38 * punch(p)); sunFollow(V(0, 0, -14)); return {chipOverride: 'SUR LES FORTUNES > 100 M€'}; },
-  board_close(t, p){ G0(voteBoard); voteBoard.position.set(0, 0, -4); voteBoard.rotation.y = 0; setVote('tax'); cam(V(-.3, 4.6, 3.6 - p * .4), V(0, 4.6, -4), 42); sunFollow(V(0, 0, -4)); return {}; },
+  board_close(t, p){ G0(voteBoard); voteBoard.position.set(0, 0, -4); voteBoard.rotation.y = 0; setVote('tax'); cam(V(-.3, 4.6, 5.2 - p * .4), V(0, 4.6, -4), 42); sunFollow(V(0, 0, -4)); return {}; },
   mayor_win(t, p){ G0(podium, goldMayor); place(goldMayor, 0, -14.4, 0, 'happy'); goldMayor.position.y = 1; goldMayor.userData.armR.rotation.x = -2.8 + Math.sin(t * 8) * .3; goldMayor.userData.armL.rotation.x = -2.8 - Math.sin(t * 8) * .3; cam(V(.9, 4.8, -9.8 - p * .4), V(0, 4.4, -14.4), 38); sunFollow(V(0, 0, -14)); return {bubble: '« Adopté… euh, rejeté ! »'}; },
   bernard_sad(t, p){ G0(rich); place(rich, 0, 4, .3, 'neutral'); cam(V(2.6, 3.6, 8.2 - p * .5), V(0, 3.4, 4), 38); sunFollow(V(0, 0, 4)); return {}; },
   // 9 — question

@@ -19,7 +19,7 @@ const shack = new THREE.Group(); scene.add(shack);
   const lbl = new THREE.Mesh(new THREE.PlaneGeometry(1.6, .6), toon(0xffffff, {map: gSign([['FRAGILE', 160, 400]], '#b08a5a', '#1a1a1a', 1024, 600)})); lbl.position.set(0, 2.1, 1.52); shack.add(lbl); }
 // la tombe de l'ISF
 const tomb = new THREE.Group(); scene.add(tomb);
-{ const st = new THREE.Mesh(new THREE.BoxGeometry(2.4, 3, .5), toon(0x9aa0a6)); st.position.y = 1.5; st.castShadow = true; tomb.add(st); const top = new THREE.Mesh(new THREE.CylinderGeometry(1.2, 1.2, .5, 20, 1, false, 0, Math.PI), toon(0x9aa0a6)); top.rotation.set(Math.PI / 2, 0, Math.PI / 2); top.position.y = 3; tomb.add(top);
+{ const st = new THREE.Mesh(new THREE.BoxGeometry(2.4, 3, .5), toon(0x9aa0a6)); st.position.y = 1.5; st.castShadow = true; tomb.add(st); const top = new THREE.Mesh(new THREE.CylinderGeometry(1.2, 1.2, .49, 24), toon(0x9aa0a6)); top.rotation.set(Math.PI / 2, 0, 0); top.position.y = 3; tomb.add(top);
   const txt = new THREE.Mesh(new THREE.PlaneGeometry(2, 2.2), toon(0xffffff, {map: gSign([['ICI REPOSE', 70, 120], ['L\'ISF', 190, 330], ['† 2018', 110, 480], ['Regretté par personne ici', 44, 570]], '#7d8389', '#1a1a1a', 800, 640), transparent: true})); txt.position.set(0, 1.9, .26); tomb.add(txt);
   const fl = new THREE.Mesh(new THREE.BoxGeometry(2.6, .2, 1.6), toon(0x6a8a4a)); fl.position.set(0, .1, .9); tomb.add(fl); }
 // tableau IPP (barres)
@@ -30,8 +30,8 @@ const ippBoard = new THREE.Group(); scene.add(ippBoard);
   const p = new THREE.Mesh(new THREE.BoxGeometry(5.2, 6, .2), [toon(0x333333), toon(0x333333), toon(0x333333), toon(0x333333), toon(0xffffff, {map: tex}), toon(0x333333)]); p.position.y = 4.2; p.castShadow = true; ippBoard.add(p);
   for (const x of [-2, 2]){ const l = new THREE.Mesh(new THREE.BoxGeometry(.2, 1.4, .2), toon(0x333333)); l.position.set(x, .7, 0); ippBoard.add(l); } }
 // tableau de vote
-const VOTE = { tax: gSign([['PROPOSITION', 70, 120], ['TAXE DE 2 %', 140, 290], ['sur les fortunes', 64, 400], ['de plus de 100 M€', 64, 480]], '#1a3a6a'),
-  res: gSign([['ASSEMBLÉE · 31/10/2025', 60, 110], ['POUR : 172', 110, 280, '#7dff8a'], ['CONTRE : 228', 110, 420, '#ff5a5a'], ['RN + LR + macronistes', 58, 545]], '#1a1a1a') };
+const VOTE = { tax: gSign([['PROPOSITION', 64, 110], ['TAXE', 150, 250], ['DE 2 %', 150, 395], ['sur les fortunes', 58, 485], ['> 100 M€', 70, 570]], '#1a3a6a'),
+  res: gSign([['ASSEMBLÉE', 64, 100], ['31/10/2025', 64, 180], ['POUR : 172', 92, 310, '#7dff8a'], ['CONTRE : 228', 92, 440, '#ff5a5a'], ['RN + LR', 56, 525], ['+ macronistes', 56, 590]], '#1a1a1a') };
 const voteBoard = new THREE.Group(); scene.add(voteBoard);
 { const p = new THREE.Mesh(new THREE.BoxGeometry(6.4, 4, .2), [GOLD, GOLD, GOLD, GOLD, toon(0xffffff, {map: VOTE.tax}), GOLD]); p.position.y = 4.6; p.castShadow = true; voteBoard.add(p); voteBoard.userData.mat = p.material[4];
   for (const x of [-2.8, 2.8]){ const l = new THREE.Mesh(new THREE.BoxGeometry(.25, 2.6, .25), GOLD); l.position.set(x, 1.3, -.05); voteBoard.add(l); } }
