@@ -1,0 +1,119 @@
+{
+ "film": "film_melen2.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "chart_close",
+ "caption": {
+  "color": "#f2ff4d",
+  "y": 1390,
+  "size": 92,
+  "stroke": 16
+ },
+ "thumb": {
+  "time": 3.0,
+  "lines": [
+   "LE SEUL PAUVRE",
+   "CHEZ LES",
+   "MILLIARDAIRES"
+  ],
+  "hl": 0,
+  "top": 1020,
+  "arrow": [
+   960,
+   980,
+   720,
+   760
+  ],
+  "emoji": "💰",
+  "emoji_pos": [
+   40,
+   760
+  ]
+ },
+ "beats": [
+  {
+   "say": "Partie deux. Bernard, le dernier riche de la ville Mélenchon, a déménagé. Dans la ville d'à côté : la ville des milliardaires.",
+   "shots": [
+    "gold_wide",
+    "sign_mil",
+    "bernard_arrive"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Ici, tout est en or : les maisons, les voitures, même le chien. Et Bernard, ruiné par les taxes… est le seul pauvre.",
+   "shots": [
+    "gold_street",
+    "gold_dog",
+    "bernard_shack",
+    "bernard_face"
+   ],
+   "chip": null
+  },
+  {
+   "say": "À la mairie, pas d'impôt sur la fortune. Supprimé… comme l'ISF en France, en 2018.",
+   "shots": [
+    "mayor_gold",
+    "isf_tomb",
+    "mayor_face"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Bernard lit une vraie étude, de l'Institut des politiques publiques : en France, les milliardaires paient en moyenne vingt-six pour cent d'impôts. Les simples millionnaires : quarante-six.",
+   "shots": [
+    "chart_wide",
+    "chart_close",
+    "billi_laugh"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Alors il propose une petite taxe : deux pour cent sur les fortunes de plus de cent millions. Comme la taxe Zucman.",
+   "shots": [
+    "proposer",
+    "proposer_face",
+    "board_tax",
+    "board_close"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Le conseil vote contre. Comme l'Assemblée nationale, le 31 octobre 2025 : deux cent vingt-huit voix contre, avec celles du RN, de LR et des macronistes.",
+   "shots": [
+    "vote_hands",
+    "vote_board",
+    "mayor_win",
+    "billi_smug"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Mais il faut bien remplir les caisses. Alors le maire a une idée : taxer le seul pauvre. Lundi, le vélo de Bernard. Mardi, son ticket de bus.",
+   "shots": [
+    "mayor_idea",
+    "bike_taxed",
+    "ticket_taxed",
+    "bernard_shock"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Bernard a compris. Chez les pauvres, on le taxait parce qu'il était riche. Chez les riches… on le taxe parce qu'il est pauvre.",
+   "shots": [
+    "bernard_bench",
+    "bernard_sad",
+    "bernard_close"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Et toi : taxer les milliardaires à deux pour cent, oui ou non ? Dis-le en commentaire.",
+   "shots": [
+    "q_face",
+    "end_card"
+   ],
+   "chip": null
+  }
+ ]
+}
