@@ -1,0 +1,113 @@
+{
+ "film": "film_choc3.html",
+ "title1": "DANS CETTE VILLE",
+ "title2": "LA GUERRE DES VIENNOISERIES",
+ "resolve_shot": "summit_wide",
+ "caption": {
+  "color": "#f2ff4d",
+  "y": 1390,
+  "size": 92,
+  "stroke": 16
+ },
+ "thumb": {
+  "time": 3.0,
+  "lines": [
+   "PAIN AU CHOCOLAT",
+   "CONTRE",
+   "CHOCOLATINE"
+  ],
+  "hl": 1,
+  "top": 1020,
+  "arrow": [
+   960,
+   980,
+   720,
+   760
+  ],
+  "emoji": "🥐",
+  "emoji_pos": [
+   40,
+   760
+  ]
+ },
+ "beats": [
+  {
+   "say": "Partie trois. Après l'affaire du sachet, c'est la guerre : la ville Chocolatine contre la ville Pain au chocolat.",
+   "shots": [
+    "border_wide",
+    "face_c",
+    "face_p",
+    "me_scared"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Premier coup : la ville Chocolatine vote sa loi. Comme en 2018, quand des députés LR ont vraiment déposé un amendement « chocolatine » à l'Assemblée. Rejeté.",
+   "shots": [
+    "council_hands",
+    "amend_board",
+    "amend_close",
+    "c_shock"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Alors le maire promet un mur à la frontière… payé par la ville d'en face. Comme Trump avec le Mexique.",
+   "shots": [
+    "wall_rise",
+    "c_speech",
+    "wall_sign",
+    "p_laugh"
+   ],
+   "chip": null
+  },
+  {
+   "say": "En face, on riposte : cent pour cent de droits de douane sur la chocolatine. Comme les taxes de Trump, en avril 2025.",
+   "shots": [
+    "price_board",
+    "baker_shock",
+    "guard_tax",
+    "folk_wallet"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Chaque ville organise alors son référendum. Résultat : cinquante-et-un virgule neuf pour cent pour partir. Comme le Brexit.",
+   "shots": [
+    "urn_vote",
+    "result_board",
+    "folk_cheer",
+    "me_doubt"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Sauf que les camions de viennoiseries restent bloqués des heures à la frontière. Comme à Douvres, après le Brexit.",
+   "shots": [
+    "truck_queue",
+    "driver_face",
+    "truck_aerial"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Après une nuit de négociations, les deux maires signent la paix : désormais, on dira « pain au chocolatine ». Tout le monde est mécontent. C'est donc un vrai compromis.",
+   "shots": [
+    "summit_wide",
+    "treaty_board",
+    "handshake",
+    "both_unhappy",
+    "me_meh"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Et toi : pain au chocolat ou chocolatine ? Dis-le en commentaire.",
+   "shots": [
+    "q_face",
+    "end_card"
+   ],
+   "chip": null
+  }
+ ]
+}
