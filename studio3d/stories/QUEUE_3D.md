@@ -13,7 +13,7 @@ Prends la première ligne non cochée de la liste demandée, puis coche-la avec 
 - [x] vrai_okunoshima : FAIT 30/11 (Ōkunoshima, mer de Seto ; gaz toxiques fabriqués par l'armée japonaise 1929-1945 ; île effacée des cartes ; lapins par centaines, origine incertaine ; musée des gaz toxiques depuis 1988). Publication YouTube mer. 02/12 12:01.
 - [x] vrai_baarle : FAIT 01/12 (Baarle-Hertog belge / Baarle-Nassau néerlandaise ; 22 enclaves belges en plein Pays-Bas, contre-enclaves néerlandaises ; frontière tracée au sol, dans les rues, magasins et maisons ; la porte d'entrée décide du pays ; maisons coupées à deux numéros). Publication YouTube jeu. 03/12 12:01.
 - [x] vrai_coober_pedy : FAIT 02/12 (Coober Pedy, Australie-Méridionale, ~850 km d'Adélaïde ; souvent > 40 °C l'été ; opale trouvée en février 1915 par le jeune Willie Hutchison ; dugouts creusés après la Première Guerre mondiale ; ~23 °C sous terre ; église orthodoxe serbe souterraine 1993 ; golf sans herbe joué la nuit ; « kupa piti »). Publication YouTube ven. 04/12 12:01.
-- [ ] vrai_indianapolis : USS Indianapolis, 1945. Torpillé, les marins à la mer, les requins.
+- [x] vrai_indianapolis : FAIT 03/12 (pièces de la 1re bombe atomique livrées ; torpillé le 30/07/1945 juste après minuit par le I-58, coule en 12 min ; ~900 marins à la mer, gilets, requins océaniques ; personne ne remarque l'absence ; repérés le 2 août par hasard ; Adrian Marks pose son hydravion malgré les règles ; 316 survivants sur ~1 200). Publication YouTube sam. 05/12 12:01.
 - [ ] vrai_kennesaw : Kennesaw (Géorgie, USA). Une loi oblige chaque foyer à posséder une arme.
 - [ ] vrai_setenil : Setenil de las Bodegas (Espagne). Un village construit sous un rocher géant.
 - [ ] vrai_koursk : le sous-marin Koursk, 2000.

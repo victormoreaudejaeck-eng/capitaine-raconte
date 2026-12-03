@@ -1,0 +1,119 @@
+{
+ "film": "film_ind.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "plane_over",
+ "caption": {
+  "color": "#ffffff",
+  "y": 1500,
+  "size": 76,
+  "stroke": 12
+ },
+ "thumb": {
+  "time": 3.0,
+  "lines": [
+   "4 JOURS",
+   "AU MILIEU",
+   "DES REQUINS"
+  ],
+  "hl": 2,
+  "top": 1020,
+  "arrow": [
+   960,
+   980,
+   720,
+   760
+  ],
+  "emoji": "🦈",
+  "emoji_pos": [
+   40,
+   760
+  ]
+ },
+ "beats": [
+  {
+   "say": "Dans cette mer, des centaines de marins ont attendu les secours pendant quatre jours… au milieu des requins. Et c'est vrai.",
+   "shots": [
+    "sea_wide",
+    "face_fear",
+    "fin_pass",
+    "vrai_ind"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Juillet 1945. Le croiseur américain Indianapolis vient de livrer, en secret, des pièces de la première bombe atomique.",
+   "shots": [
+    "ship_hero",
+    "crate_deck",
+    "guard_face",
+    "ship_side"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Le 30 juillet, juste après minuit, un sous-marin japonais le touche avec deux torpilles. Le navire coule en douze minutes.",
+   "shots": [
+    "periscope",
+    "torpedo",
+    "blast",
+    "sinking"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Environ neuf cents hommes se retrouvent à la mer. Beaucoup n'ont qu'un gilet de sauvetage. Pas d'eau douce.",
+   "shots": [
+    "men_wide",
+    "vest_close",
+    "thirst_face"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Puis les requins arrivent, surtout des requins océaniques. Les marins se serrent en groupe pour se protéger.",
+   "shots": [
+    "under_shark",
+    "fin_close",
+    "huddle_top",
+    "scared_face"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Le pire ? Personne ne remarque que le navire n'est jamais arrivé. Les jours passent.",
+   "shots": [
+    "day2",
+    "day3",
+    "tired_face"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Le 2 août, un avion de patrouille les repère, par hasard. Un pilote, Adrian Marks, pose même son hydravion en pleine mer, contre les règles.",
+   "shots": [
+    "plane_over",
+    "men_wave",
+    "pby_land",
+    "marks_face"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Sur près de mille deux cents marins, seuls trois cent seize ont survécu.",
+   "shots": [
+    "pby_rescue",
+    "survivors"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Et toi : tu aurais tenu quatre jours en pleine mer ? Dis-le en commentaire.",
+   "shots": [
+    "q_face",
+    "brand_ind"
+   ],
+   "chip": null
+  }
+ ]
+}
