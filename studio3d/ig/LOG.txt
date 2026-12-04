@@ -9,3 +9,4 @@
 2026-12-03 ville_coupee_en_deux
 2026-12-03 ville_49_3
 2026-12-03 ville_smic
+2026-12-04 ville_plateau_tele
