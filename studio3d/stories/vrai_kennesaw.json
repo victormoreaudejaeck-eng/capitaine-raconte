@@ -1,0 +1,122 @@
+{
+ "film": "film_ken.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "cop_walk",
+ "caption": {
+  "color": "#ffffff",
+  "y": 1500,
+  "size": 76,
+  "stroke": 12
+ },
+ "thumb": {
+  "time": 3.0,
+  "lines": [
+   "UNE ARME",
+   "OBLIGATOIRE",
+   "(ET C'EST VRAI)"
+  ],
+  "hl": 1,
+  "top": 1020,
+  "arrow": [
+   960,
+   980,
+   720,
+   760
+  ],
+  "emoji": "🇺🇸",
+  "emoji_pos": [
+   40,
+   760
+  ]
+ },
+ "beats": [
+  {
+   "say": "Dans cette ville, la loi t'oblige à avoir une arme chez toi. Et c'est vrai.",
+   "shots": [
+    "aerial_k",
+    "porch_face",
+    "rifle_wall",
+    "vrai_k"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Kennesaw, en Géorgie, près d'Atlanta. En 1980, environ cinq mille habitants.",
+   "shots": [
+    "sign_k",
+    "street_k"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Tout commence dans l'Illinois. En 1981, la petite ville de Morton Grove interdit les armes de poing.",
+   "shots": [
+    "sign_mg",
+    "mg_paper",
+    "mg_face"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Kennesaw décide de faire exactement l'inverse. En mars 1982, le conseil municipal vote : chaque chef de famille doit posséder une arme à feu… et des munitions.",
+   "shots": [
+    "hall_ext",
+    "council_wide",
+    "council_face",
+    "gavel_close",
+    "ord_paper"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Des exceptions sont prévues : les personnes handicapées, les condamnés, et ceux qui s'y opposent pour des raisons religieuses.",
+   "shots": [
+    "ex_paper",
+    "porch_face2"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Mais personne ne vient vérifier. La police n'a jamais fouillé les maisons, et personne n'a été poursuivi pour ne pas avoir d'arme.",
+   "shots": [
+    "cop_car",
+    "cop_walk",
+    "cop_face"
+   ],
+   "chip": null
+  },
+  {
+   "say": "La mairie affirme que les cambriolages ont baissé. Mais ces chiffres ont toujours été contestés.",
+   "shots": [
+    "chart_k",
+    "doubt_face"
+   ],
+   "chip": null
+  },
+  {
+   "say": "En 2013, une autre petite ville de Géorgie, Nelson, copie la loi presque mot pour mot.",
+   "shots": [
+    "sign_n",
+    "nel_paper"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Aujourd'hui, Kennesaw compte plus de trente-trois mille habitants. Et la loi est toujours là.",
+   "shots": [
+    "sign_k2",
+    "street_now"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Obliger chaque foyer à avoir une arme : plus de sécurité… ou plus de danger ? Dis-le en commentaire.",
+   "shots": [
+    "q_face",
+    "brand_k"
+   ],
+   "chip": null
+  }
+ ]
+}
