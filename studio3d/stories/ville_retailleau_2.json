@@ -1,0 +1,116 @@
+{
+ "film": "film_retail2.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "rip",
+ "caption": {
+  "color": "#f2ff4d",
+  "y": 1390,
+  "size": 92,
+  "stroke": 16
+ },
+ "thumb": {
+  "time": 3.0,
+  "lines": [
+   "DÉGEL",
+   "LA DOUDOUNE",
+   "SE DÉCHIRE"
+  ],
+  "hl": 1,
+  "top": 1020,
+  "arrow": [
+   960,
+   980,
+   720,
+   760
+  ],
+  "emoji": "🧥",
+  "emoji_pos": [
+   40,
+   760
+  ]
+ },
+ "beats": [
+  {
+   "say": "Partie 2. Dans cette ville, tout le monde vote Retailleau. Mais ce matin, il fait plus quinze : c'est le dégel.",
+   "shots": [
+    "town_thaw",
+    "sweat_face",
+    "thermo"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Et dans la neige qui fond, la ville découvre un objet interdit : une manche.",
+   "shots": [
+    "pile_sleeve",
+    "gasp_face",
+    "sleeve_close"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Tout le monde en veut. Le maire doit choisir : l'ordre… ou une doudoune avec manches.",
+   "shots": [
+    "crowd_sleeves",
+    "retail_doubt",
+    "choice_board"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Alors il fait comme la droite quand elle hésite : il consulte les adhérents. Résultat : soixante-treize virgule huit pour cent pour lui, et pas de primaire. Ça, c'est vrai.",
+   "shots": [
+    "urn_vote",
+    "vote_board",
+    "retail_proud"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Problème : avec ou sans manches, dans les sondages, il plafonne autour de cinq pour cent.",
+   "shots": [
+    "poll_board",
+    "retail_sad"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Alors, comme début novembre, il relance l'idée d'une primaire de la droite et du centre. Gabriel Attal est d'accord. David Lisnard aussi.",
+   "shots": [
+    "prim_table",
+    "attal_yes",
+    "lisnard_yes"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Un seul refuse : Édouard Philippe. Celui qui est devant dans les sondages.",
+   "shots": [
+    "philippe_arrive",
+    "philippe_no",
+    "prim_board",
+    "retail_shock"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Résultat : le maire tire une manche pour l'ordre, Philippe tire l'autre pour le centre… et la doudoune se déchire.",
+   "shots": [
+    "tug_wide",
+    "tug_close",
+    "rip",
+    "feathers_fall"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Primaire à droite : il faut obliger Philippe à y aller… ou le laisser partir seul ? Dis-le en commentaire.",
+   "shots": [
+    "q_face",
+    "end_card"
+   ],
+   "chip": null
+  }
+ ]
+}
