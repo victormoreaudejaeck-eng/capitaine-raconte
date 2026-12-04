@@ -1,0 +1,115 @@
+{
+ "film": "film_mur2.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "oven_mid",
+ "caption": {
+  "color": "#f2ff4d",
+  "y": 1390,
+  "size": 92,
+  "stroke": 16
+ },
+ "thumb": {
+  "time": 3.0,
+  "lines": [
+   "LFI | RN",
+   "ENCHÈRES SUR",
+   "LA BAGUETTE"
+  ],
+  "hl": 1,
+  "top": 1020,
+  "arrow": [
+   960,
+   980,
+   720,
+   760
+  ],
+  "emoji": "🥖",
+  "emoji_pos": [
+   40,
+   760
+  ]
+ },
+ "beats": [
+  {
+   "say": "Partie 2. Dans la ville coupée en deux, la boulangerie de la frontière est à vendre. Les deux mairies veulent l'acheter.",
+   "shots": [
+    "bakery_sale",
+    "baker_face",
+    "mayors_face"
+   ],
+   "chip": null
+  },
+  {
+   "say": "LFI ouvre les enchères : SMIC à mille six cents euros net pour le boulanger. C'était dans le programme du Nouveau Front populaire, en 2024.",
+   "shots": [
+    "bid_l1",
+    "mayor_l_face",
+    "crowd_l"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Le RN surenchérit : zéro TVA sur la baguette. Son programme de 2024 promettait de supprimer la TVA sur les produits de première nécessité.",
+   "shots": [
+    "bid_r1",
+    "mayor_r_face",
+    "paddles_wide",
+    "crowd_r"
+   ],
+   "chip": null
+  },
+  {
+   "say": "LFI relance : prix de la baguette bloqué par décret. Encore le programme du Nouveau Front populaire.",
+   "shots": [
+    "bid_l2",
+    "mayor_l_shout"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Le RN : zéro impôt sur le revenu pour les moins de trente ans, une promesse de Marine Le Pen en 2022. Le boulanger, lui, a cinquante-deux ans.",
+   "shots": [
+    "bid_r2",
+    "baker_confused"
+   ],
+   "chip": null
+  },
+  {
+   "say": "LFI : on abroge la réforme des retraites, retour à soixante ans. Le RN : nous aussi… mais dans un second temps. Comme Jordan Bardella en juin 2024.",
+   "shots": [
+    "bid_l3",
+    "bid_r3",
+    "mayor_r_sweat",
+    "baker_eye"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Personne ne lâche. Alors chaque camp achète une moitié. Mais le four est pile sur la frontière… et pour l'allumer, il faut se mettre d'accord.",
+   "shots": [
+    "sold_half",
+    "oven_mid",
+    "knob_close",
+    "mayors_glare"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Depuis, plus personne n'a de pain.",
+   "shots": [
+    "empty_shelves",
+    "queue_sad"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Baguette moins chère : bloquer les prix ou supprimer la TVA ? Dis-le en commentaire.",
+   "shots": [
+    "q_face",
+    "end_card"
+   ],
+   "chip": null
+  }
+ ]
+}
