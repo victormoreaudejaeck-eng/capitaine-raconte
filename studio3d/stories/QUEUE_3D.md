@@ -15,7 +15,7 @@ Prends la première ligne non cochée de la liste demandée, puis coche-la avec 
 - [x] vrai_coober_pedy : FAIT 02/12 (Coober Pedy, Australie-Méridionale, ~850 km d'Adélaïde ; souvent > 40 °C l'été ; opale trouvée en février 1915 par le jeune Willie Hutchison ; dugouts creusés après la Première Guerre mondiale ; ~23 °C sous terre ; église orthodoxe serbe souterraine 1993 ; golf sans herbe joué la nuit ; « kupa piti »). Publication YouTube ven. 04/12 12:01.
 - [x] vrai_indianapolis : FAIT 03/12 (pièces de la 1re bombe atomique livrées ; torpillé le 30/07/1945 juste après minuit par le I-58, coule en 12 min ; ~900 marins à la mer, gilets, requins océaniques ; personne ne remarque l'absence ; repérés le 2 août par hasard ; Adrian Marks pose son hydravion malgré les règles ; 316 survivants sur ~1 200). Publication YouTube sam. 05/12 12:01.
 - [x] vrai_kennesaw : FAIT 04/12 (ordonnance de mars 1982 : chaque chef de famille doit posséder une arme et des munitions, en réponse à Morton Grove 1981 ; exceptions ; jamais de fouille ni de poursuite ; baisse des cambriolages contestée ; copiée par Nelson en 2013 ; 5 095 → 33 036 habitants). YouTube dim. 06/12 12:01.
-- [ ] vrai_setenil : Setenil de las Bodegas (Espagne). Un village construit sous un rocher géant.
+- [x] vrai_setenil (fait le 05/12, YouTube lun. 07/12 à 12:01) : Setenil de las Bodegas (Espagne). Un village construit sous un rocher géant.
 - [ ] vrai_koursk : le sous-marin Koursk, 2000.
 - [ ] vrai_supai : Supai (Arizona). Le courrier est livré à dos de mule au fond du Grand Canyon.
 

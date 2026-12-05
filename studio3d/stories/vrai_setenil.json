@@ -1,0 +1,114 @@
+{
+ "film": "film_set.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "sombra_walk",
+ "caption": {
+  "color": "#ffffff",
+  "y": 1500,
+  "size": 76,
+  "stroke": 12
+ },
+ "thumb": {
+  "time": 3.0,
+  "lines": [
+   "UN VILLAGE",
+   "SOUS LA ROCHE",
+   "(ET C'EST VRAI)"
+  ],
+  "hl": 1,
+  "top": 1020,
+  "arrow": [
+   960,
+   980,
+   720,
+   760
+  ],
+  "emoji": "🪨",
+  "emoji_pos": [
+   40,
+   760
+  ]
+ },
+ "beats": [
+  {
+   "say": "Dans ce village, les maisons n'ont pas besoin de toit : c'est la montagne qui le fait. Et c'est vrai.",
+   "shots": [
+    "aerial_s",
+    "rock_street",
+    "face_look",
+    "vrai_s"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Setenil de las Bodegas, en Andalousie, environ trois mille habitants. Au fil du temps, la rivière a creusé la roche et laissé d'immenses surplombs.",
+   "shots": [
+    "sign_s",
+    "river_s",
+    "map_p"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Plutôt que de tout creuser, les habitants ont construit dessous : la roche sert de plafond, et parfois de mur.",
+   "shots": [
+    "houses_wide",
+    "roof_close",
+    "face2"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Deux rues portent même ces noms : Cuevas del Sol, la rue du soleil… et Cuevas de la Sombra, la rue de l'ombre, où le rocher recouvre la rue.",
+   "shots": [
+    "plaque_sol",
+    "sol_street",
+    "plaque_sombra",
+    "sombra_walk"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Au douzième siècle, les Almohades y construisent une forteresse.",
+   "shots": [
+    "tower_s"
+   ],
+   "chip": null
+  },
+  {
+   "say": "En 1484, les troupes chrétiennes prennent la ville. Selon la tradition, après sept sièges ratés : d'où son nom, Setenil, du latin septem nihil, sept fois rien.",
+   "shots": [
+    "siege_s",
+    "soldier_face",
+    "name_paper"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Et « de las Bodegas » ? Pour ses caves à vin. Jusqu'à ce que le phylloxéra, à la fin du dix-neuvième siècle, détruise les vignes.",
+   "shots": [
+    "vines_s",
+    "vines_dead",
+    "face_sad"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Aujourd'hui, on y boit son café… sous des tonnes de roche.",
+   "shots": [
+    "cafe_s",
+    "cafe_face"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Et toi : tu vivrais avec un rocher comme plafond ? Dis-le en commentaire.",
+   "shots": [
+    "q_face",
+    "brand_s"
+   ],
+   "chip": null
+  }
+ ]
+}
