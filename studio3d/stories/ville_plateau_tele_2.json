@@ -1,0 +1,105 @@
+{
+ "film": "film_plat2.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "pod_late",
+ "caption": {
+  "color": "#f2ff4d",
+  "y": 1390,
+  "size": 92,
+  "stroke": 16
+ },
+ "thumb": {
+  "time": 3.0,
+  "lines": [
+   "PLUS DE TÉLÉ",
+   "UN PODCAST",
+   "DE 4 HEURES"
+  ],
+  "hl": 1,
+  "top": 1020,
+  "arrow": [
+   960,
+   980,
+   720,
+   760
+  ],
+  "emoji": "🎙️",
+  "emoji_pos": [
+   40,
+   760
+  ]
+ },
+ "beats": [
+  {
+   "say": "Partie 2. La boulangerie-plateau télé a perdu sa fréquence. Comme C8, éteinte sur la TNT le 28 février 2025.",
+   "shots": [
+    "shop_dark",
+    "me_shock",
+    "black_close"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Les chroniqueurs ne lâchent rien : ils relancent le débat en podcast. Durée : quatre heures. Sujet : la baguette.",
+   "shots": [
+    "pod_wide",
+    "pod_board",
+    "pod_close"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Au mur, ils encadrent leurs amendes comme des trophées. C8, elle, en avait cumulé plus de 7,6 millions d'euros.",
+   "shots": [
+    "trophy_wall",
+    "c8_board",
+    "chron_smug"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Pendant ce temps, la vitrine reste noire. Comme le canal 8 : écran noir pendant plus de trois mois.",
+   "shots": [
+    "window_black",
+    "canal8_board",
+    "wait_face"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Le 6 juin, la place est donnée à la boulangerie parlementaire. Comme le canal 8, attribué à LCP-Public Sénat.",
+   "shots": [
+    "new_sign",
+    "parl_wide"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Ici, personne ne crie. On dépose des amendements sur la baguette. Amendement 1 247 : bien cuite. Adopté.",
+   "shots": [
+    "amend_board",
+    "vote_hands",
+    "president_face"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Résultat : la queue avance, tout le monde a son pain. Et le podcast ? Toujours en direct. Épisode 312.",
+   "shots": [
+    "queue_moves",
+    "me_bread",
+    "pod_late"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Et toi : tu préfères les débats qui crient… ou les débats qui endorment ? Dis-le en commentaire.",
+   "shots": [
+    "q_face",
+    "end_card"
+   ],
+   "chip": null
+  }
+ ]
+}
