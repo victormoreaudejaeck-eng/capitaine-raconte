@@ -71,7 +71,8 @@
    "say": "Le 6 juin, la place est donnée à la boulangerie parlementaire. Comme le canal 8, attribué à LCP-Public Sénat.",
    "shots": [
     "new_sign",
-    "parl_wide"
+    "parl_wide",
+    "parl_face"
    ],
    "chip": null
   },
@@ -89,7 +90,8 @@
    "shots": [
     "queue_moves",
     "me_bread",
-    "pod_late"
+    "pod_late",
+    "tired_face"
    ],
    "chip": null
   },
