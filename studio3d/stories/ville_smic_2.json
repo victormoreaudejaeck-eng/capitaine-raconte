@@ -1,0 +1,114 @@
+{
+ "film": "film_smic2.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "minister_chart",
+ "caption": {
+  "color": "#f2ff4d",
+  "y": 1390,
+  "size": 92,
+  "stroke": 16
+ },
+ "thumb": {
+  "time": 3.0,
+  "lines": [
+   "SMIC",
+   "UN CENTIME POUR",
+   "UN CROISSANT"
+  ],
+  "hl": 1,
+  "top": 1020,
+  "arrow": [
+   960,
+   980,
+   720,
+   760
+  ],
+  "emoji": "🥐",
+  "emoji_pos": [
+   40,
+   760
+  ]
+ },
+ "beats": [
+  {
+   "say": "Partie 2. Il manquait un centime à notre héros pour s'offrir son croissant. Alors il lance une cagnotte nationale : un centime pour un croissant.",
+   "shots": [
+    "me_sad2",
+    "phone_launch",
+    "phone_close"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Toute la France donne. Le compteur s'emballe : cent euros, mille euros, dix mille euros.",
+   "shots": [
+    "crowd_give",
+    "coin_rain",
+    "pot_board"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Le gouvernement réagit. Comme Bruno Le Maire en mars 2023, il lance un trimestre anti-inflation : des prix les plus bas possible, sur des produits choisis par les supermarchés.",
+   "shots": [
+    "minister_tv",
+    "minister_face",
+    "list_board"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Le croissant n'est pas dans la liste.",
+   "shots": [
+    "list_close",
+    "me_shock"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Ensuite, un chèque de cent euros, comme l'indemnité inflation de Jean Castex en 2021. Le lendemain, le croissant prend un centime.",
+   "shots": [
+    "cheque_board",
+    "me_cheque",
+    "tag_croissant",
+    "tag_close2"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Puis une prime de partage de la valeur. Mais elle est facultative : c'est le patron qui décide. Le patron décide… non.",
+   "shots": [
+    "prime_board",
+    "boss_face",
+    "me_sigh"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Le premier décembre, enfin, un vrai coup de pouce : le SMIC prend 1,6 %, le premier coup de pouce depuis 2012.",
+   "shots": [
+    "smic_board",
+    "me_party"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Notre héros court à la boulangerie. Et le ministre, lui, est ravi : il compte la cagnotte dans ses chiffres du pouvoir d'achat.",
+   "shots": [
+    "bakery_run",
+    "minister_chart",
+    "minister_smug"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Pour le pouvoir d'achat : des primes et des chèques, ou des hausses de salaire ? Dis-le en commentaire.",
+   "shots": [
+    "q_face",
+    "end_card"
+   ],
+   "chip": null
+  }
+ ]
+}

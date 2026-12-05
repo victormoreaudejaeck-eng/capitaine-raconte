@@ -37,3 +37,4 @@ ville_chocolatine_3
 ville_retailleau_2
 vrai_kennesaw
 ville_coupee_en_deux_2
+ville_smic_2
