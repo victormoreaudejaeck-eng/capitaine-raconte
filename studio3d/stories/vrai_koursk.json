@@ -1,0 +1,109 @@
+{
+ "film": "film_kou.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "sea_calm",
+ "caption": {
+  "color": "#ffffff",
+  "y": 1500,
+  "size": 76,
+  "stroke": 12
+ },
+ "thumb": {
+  "time": 3.0,
+  "lines": [
+   "« IL A COULÉ. »",
+   "LE KOURSK",
+   "(ET C'EST VRAI)"
+  ],
+  "hl": 0,
+  "top": 1020,
+  "arrow": [
+   960,
+   980,
+   720,
+   760
+  ],
+  "emoji": "⚓",
+  "emoji_pos": [
+   40,
+   760
+  ]
+ },
+ "beats": [
+  {
+   "say": "12 août 2000, mer de Barents. Le Koursk, un géant de la flotte russe, part en exercice. 118 hommes à bord.",
+   "shots": [
+    "surf_sub",
+    "sub_dive",
+    "crew_wide",
+    "sailor_face"
+   ],
+   "chip": null
+  },
+  {
+   "say": "En pleine manœuvre, une torpille d'exercice fuit. Son carburant, du peroxyde d'hydrogène, explose dans le tube.",
+   "shots": [
+    "torp_room",
+    "leak_close",
+    "blast_in"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Un peu plus de deux minutes plus tard, une seconde explosion, bien plus forte. Le sous-marin coule par plus de cent mètres de fond.",
+   "shots": [
+    "blast_out",
+    "sub_sink",
+    "seabed_rest"
+   ],
+   "chip": null
+  },
+  {
+   "say": "À l'arrière, 23 marins se réfugient dans le neuvième compartiment. L'un d'eux, l'officier Dmitri Kolesnikov, écrit une note.",
+   "shots": [
+    "comp9_wide",
+    "kol_face",
+    "note_paper"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Les secours russes échouent. La Norvège et le Royaume-Uni proposent leur aide, mais Moscou met des jours à l'accepter.",
+   "shots": [
+    "rescue_try",
+    "map_help",
+    "officer_face"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Le 21 août, des plongeurs norvégiens ouvrent enfin l'écoutille arrière. Trop tard : il n'y a aucun survivant.",
+   "shots": [
+    "divers_swim",
+    "hatch_close",
+    "sea_calm"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Un mois plus tard, à la télévision américaine, on demande à Vladimir Poutine ce qui est arrivé au Koursk. Sa réponse : « Il a coulé. »",
+   "shots": [
+    "studio_wide",
+    "putin_face",
+    "quote_paper"
+   ],
+   "chip": null
+  },
+  {
+   "say": "En octobre 2001, l'épave est remontée. Et toi : un pays doit-il accepter l'aide étrangère… même quand sa fierté en souffre ? Dis-le en commentaire.",
+   "shots": [
+    "barge_raise",
+    "raise_under",
+    "q_face",
+    "brand_s"
+   ],
+   "chip": null
+  }
+ ]
+}
