@@ -16,7 +16,7 @@ Prends la première ligne non cochée de la liste demandée, puis coche-la avec 
 - [x] vrai_indianapolis : FAIT 03/12 (pièces de la 1re bombe atomique livrées ; torpillé le 30/07/1945 juste après minuit par le I-58, coule en 12 min ; ~900 marins à la mer, gilets, requins océaniques ; personne ne remarque l'absence ; repérés le 2 août par hasard ; Adrian Marks pose son hydravion malgré les règles ; 316 survivants sur ~1 200). Publication YouTube sam. 05/12 12:01.
 - [x] vrai_kennesaw : FAIT 04/12 (ordonnance de mars 1982 : chaque chef de famille doit posséder une arme et des munitions, en réponse à Morton Grove 1981 ; exceptions ; jamais de fouille ni de poursuite ; baisse des cambriolages contestée ; copiée par Nelson en 2013 ; 5 095 → 33 036 habitants). YouTube dim. 06/12 12:01.
 - [x] vrai_setenil (fait le 05/12, YouTube lun. 07/12 à 12:01) : Setenil de las Bodegas (Espagne). Un village construit sous un rocher géant.
-- [ ] vrai_koursk : le sous-marin Koursk, 2000.
+- [x] vrai_koursk : FAIT 06/12 (Koursk, 12/08/2000, mer de Barents, 118 morts ; torpille d'exercice au peroxyde d'hydrogène, 2e explosion ~2 min plus tard ; 23 marins dans le 9e compartiment, note de Dmitri Kolesnikov ; aide norvégienne et britannique acceptée avec retard ; écoutille ouverte le 21/08 par des plongeurs norvégiens ; « Il a coulé » de Poutine sur CNN, sept. 2000 ; épave remontée en octobre 2001). Publication YouTube mar. 08/12 12:01.
 - [ ] vrai_supai : Supai (Arizona). Le courrier est livré à dos de mule au fond du Grand Canyon.
 
 ## Liste VILLE : « Dans cette ville… » (satire débile, fiction humoristique)
