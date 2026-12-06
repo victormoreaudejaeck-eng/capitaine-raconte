@@ -1,0 +1,18 @@
+{
+ "film": "film_retr2.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "doyen_close2",
+ "caption": {"color": "#f2ff4d", "y": 1390, "size": 92, "stroke": 16},
+ "thumb": {"time": 3.5, "lines": ["RETRAITE", "À LA CARTE", "CHOISIS TON ÂGE"], "hl": 1, "top": 1020, "arrow": [960, 980, 720, 760], "emoji": "👴", "emoji_pos": [40, 760]},
+ "beats": [
+  {"say": "Dans cette ville, le maire promet la retraite à la carte. Chaque candidat à 2027 affiche son âge sur une pancarte.", "shots": ["town_r2", "mayor_carte", "menu_board"], "chip": null},
+  {"say": "Mélenchon : retour à soixante-deux ans, puis soixante à taux plein, à terme, avec quarante annuités.", "shots": ["mel_wide", "mel_sign", "mel_face"], "chip": null},
+  {"say": "Marine Le Pen : entre soixante et soixante-deux ans, selon l'âge du premier emploi. Mais Bardella, lui, n'exclut pas de relever l'âge. Au RN, deux pancartes.", "shots": ["lp_wide", "lp_sign", "bard_sign", "rn_two"], "chip": null},
+  {"say": "Retailleau : soixante-trois ans minimum, avec une décote. Le taux plein ? À soixante-cinq.", "shots": ["ret_wide", "ret_sign", "ret_face"], "chip": null},
+  {"say": "Édouard Philippe : retour à soixante-quatre, puis soixante-cinq ans et quarante-cinq annuités.", "shots": ["phi_wide", "phi_sign", "phi_face"], "chip": null},
+  {"say": "En attendant, la vraie loi ne bouge pas : soixante-deux ans et neuf mois, gelé jusqu'en 2028.", "shots": ["lineup", "law_board", "mayor_shrug"], "chip": null},
+  {"say": "Le doyen, cent deux ans, est toujours au guichet. Il cherche son âge sur les pancartes. Aucun candidat ne monte jusque-là.", "shots": ["doyen_walk2", "doyen_look", "doyen_close2", "guichet_note2"], "chip": null},
+  {"say": "Et toi : tu crois à la retraite à soixante ans ? Dis-le en commentaire.", "shots": ["question_r2", "end_card"], "chip": null}
+ ]
+}
