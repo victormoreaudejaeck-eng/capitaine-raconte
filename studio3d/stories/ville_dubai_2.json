@@ -12,7 +12,7 @@
   {"say": "Ici, quand le maire est absent, la loi dit qu'un adjoint le remplace. Sauf que le premier adjoint a acheté la formation.", "shots": ["podium_empty", "adjoint_wave", "adjoint_face"], "chip": null},
   {"say": "Alors la ville s'organise toute seule. Le boulanger tient le budget, l'infirmière les urgences, l'éboueur la circulation.", "shots": ["baker_budget", "nurse_urg", "binman_traffic"], "chip": null},
   {"say": "Et ça marche encore mieux : poubelles ramassées, bus à l'heure, zéro story.", "shots": ["truck_d2", "bus_d2", "phone_empty2"], "chip": null},
-  {"say": "Le maire poste : « Ma ville souffre sans moi. » Elle n'a jamais été aussi bien.", "shots": ["phone_post", "citizens_laugh"], "chip": null},
+  {"say": "Le maire poste : « Ma ville souffre sans moi. » Elle n'a jamais été aussi bien.", "shots": ["phone_post", "mayor_sad", "citizens_laugh"], "chip": null},
   {"say": "Le modèle de sa formation ? Jordan Bardella : jamais maire, jamais ministre… mais plus de deux millions d'abonnés sur TikTok.", "shots": ["cv_board", "follow_2m", "baker_face"], "chip": null},
   {"say": "Et toi : un politique, ça se juge à ses abonnés… ou à son bilan ? Dis-le en commentaire.", "shots": ["question_d2", "end_card"], "chip": null}
  ]
