@@ -1,0 +1,19 @@
+{
+ "film": "film_imp2.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "board_gone",
+ "caption": {"color": "#f2ff4d", "y": 1390, "size": 92, "stroke": 16},
+ "thumb": {"time": 5.0, "lines": ["ON TAXE", "LES MILLIARDAIRES", "ILS DÉMÉNAGENT"], "hl": 1, "top": 1020, "arrow": [960, 980, 720, 760], "emoji": "🧳", "emoji_pos": [40, 760]},
+ "beats": [
+  {"say": "Dans cette ville, le maire crée enfin une taxe sur les grandes fortunes.", "shots": ["town_i2", "mayor_tax", "board_tax"], "chip": null},
+  {"say": "Aussitôt, les milliardaires font leurs valises, direction la ville d'à côté. L'exil fiscal : l'argument qui a fait tomber la taxe Zucman à l'Assemblée.", "shots": ["rich_pack", "rich_face", "truck_go", "zuc_vote"], "chip": null},
+  {"say": "Alors le maire installe une taxe de sortie à la frontière. Comme l'exit tax, créée en 2011… et allégée en 2019 par Emmanuel Macron.", "shots": ["border_wide", "exit_close", "barrier_up", "rich_wave"], "chip": null},
+  {"say": "Le percepteur leur court après. Mais dans la ville d'à côté, il n'a plus le droit de taxer.", "shots": ["taxman_run", "welcome_sign", "taxman_face"], "chip": null},
+  {"say": "Nouveau plan : taxer seulement la fortune improductive. Votée à l'Assemblée le 31 octobre 2025…", "shots": ["board_improd", "mayor_proud"], "chip": null},
+  {"say": "… puis disparue du budget final, passé au 49.3.", "shots": ["board_gone", "mayor_shock"], "chip": null},
+  {"say": "Seule rescapée : une taxe sur certains biens de luxe rangés dans des holdings.", "shots": ["yacht_holding", "rich_shrug"], "chip": null},
+  {"say": "Résultat : plus un milliardaire en ville. Et le percepteur revient taxer le seul qui reste : moi.", "shots": ["empty_town", "taxman_back", "me_taxed"], "chip": null},
+  {"say": "Et toi : taxer les ultra-riches, ça les fait vraiment fuir… ou c'est une excuse ? Dis-le en commentaire.", "shots": ["question_i2", "end_card"], "chip": null}
+ ]
+}
