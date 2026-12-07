@@ -1,0 +1,19 @@
+{
+ "film": "film_dub2.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "citizens_laugh",
+ "caption": {"color": "#f2ff4d", "y": 1390, "size": 92, "stroke": 16},
+ "thumb": {"time": 4.0, "lines": ["LE MAIRE", "VEND DES FORMATIONS", "DEPUIS DUBAÏ"], "hl": 1, "top": 1020, "arrow": [960, 980, 720, 760], "emoji": "😎", "emoji_pos": [40, 760]},
+ "beats": [
+  {"say": "Dans cette ville, le maire est parti à Dubaï devenir influenceur. Et maintenant, il vend une formation : « Deviens maire en trente jours ». Lien en bio.", "shots": ["town_d2", "mayor_dub", "course_board", "mayor_face"], "chip": null},
+  {"say": "Petit souci : depuis la loi du 9 juin 2023, un influenceur installé hors d'Europe qui vise la France doit avoir un représentant dans l'Union… et une assurance.", "shots": ["law_board", "mayor_oops"], "chip": null},
+  {"say": "Et la répression des fraudes veille : en 2022 et 2023, près de la moitié des 310 influenceurs contrôlés étaient en anomalie.", "shots": ["stat_d2", "influ_scared"], "chip": null},
+  {"say": "Ici, quand le maire est absent, la loi dit qu'un adjoint le remplace. Sauf que le premier adjoint a acheté la formation.", "shots": ["podium_empty", "adjoint_wave", "adjoint_face"], "chip": null},
+  {"say": "Alors la ville s'organise toute seule. Le boulanger tient le budget, l'infirmière les urgences, l'éboueur la circulation.", "shots": ["baker_budget", "nurse_urg", "binman_traffic"], "chip": null},
+  {"say": "Et ça marche encore mieux : poubelles ramassées, bus à l'heure, zéro story.", "shots": ["truck_d2", "bus_d2", "phone_empty2"], "chip": null},
+  {"say": "Le maire poste : « Ma ville souffre sans moi. » Elle n'a jamais été aussi bien.", "shots": ["phone_post", "citizens_laugh"], "chip": null},
+  {"say": "Le modèle de sa formation ? Jordan Bardella : jamais maire, jamais ministre… mais plus de deux millions d'abonnés sur TikTok.", "shots": ["cv_board", "follow_2m", "baker_face"], "chip": null},
+  {"say": "Et toi : un politique, ça se juge à ses abonnés… ou à son bilan ? Dis-le en commentaire.", "shots": ["question_d2", "end_card"], "chip": null}
+ ]
+}
