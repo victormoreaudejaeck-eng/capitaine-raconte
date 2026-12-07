@@ -1,0 +1,115 @@
+{
+ "film": "film_su.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "mule_train",
+ "caption": {
+  "color": "#ffffff",
+  "y": 1500,
+  "size": 76,
+  "stroke": 12
+ },
+ "thumb": {
+  "time": 9.0,
+  "lines": [
+   "LE COURRIER",
+   "À DOS DE MULE",
+   "(ET C'EST VRAI)"
+  ],
+  "hl": 1,
+  "top": 1020,
+  "arrow": [
+   960,
+   980,
+   720,
+   760
+  ],
+  "emoji": "🫏",
+  "emoji_pos": [
+   40,
+   760
+  ]
+ },
+ "beats": [
+  {
+   "say": "Au fond du Grand Canyon, il existe un village où aucune route n'arrive : Supai, en Arizona.",
+   "shots": [
+    "aerial_su",
+    "village_wide",
+    "map_su"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Ici vivent les Havasupai, « le peuple des eaux bleu-vert », du nom des cascades turquoise de leur canyon.",
+   "shots": [
+    "falls_wide",
+    "loc_face",
+    "creek_walk"
+   ],
+   "chip": null
+  },
+  {
+   "say": "La route s'arrête en haut de la falaise, à Hualapai Hilltop. Ensuite, il reste près de treize kilomètres de sentier.",
+   "shots": [
+    "road_end",
+    "sign_close",
+    "rim_view"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Alors le courrier descend… à dos de mule. C'est le seul endroit des États-Unis où la poste livre encore comme ça. Et c'est vrai.",
+   "shots": [
+    "truck_load",
+    "vrai_su",
+    "mule_train"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Une file de mules, un cavalier en tête. Chaque mule porte jusqu'à quatre-vingt-dix kilos.",
+   "shots": [
+    "wrangler_face",
+    "mule_close",
+    "packs_close"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Dans les sacs : des lettres, des colis… et surtout de quoi manger. Le pain, les fruits, même la viande congelée.",
+   "shots": [
+    "crates_close",
+    "frozen_close",
+    "train_ledge"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Au village, le bureau de poste distribue tout. Puis la caravane remonte, chargée du courrier des habitants.",
+   "shots": [
+    "po_ext",
+    "clerk_face",
+    "parcel_give",
+    "train_up"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Il existe bien un hélicoptère, mais il dépend de la météo. Depuis les années 1930, d'après la Poste américaine, ce sont les mules qui assurent.",
+   "shots": [
+    "heli_s",
+    "mule_face"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Et toi : tu attendrais ton colis à dos de mule ? Dis-le en commentaire.",
+   "shots": [
+    "q_face",
+    "brand_su"
+   ],
+   "chip": null
+  }
+ ]
+}
