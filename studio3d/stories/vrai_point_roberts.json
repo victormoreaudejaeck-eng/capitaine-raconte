@@ -11,8 +11,8 @@
   {"say": "Aujourd'hui, environ mille deux cents habitants vivent ici, entourés par la mer… et par le Canada.", "shots": ["local_face", "sea_pr"], "chip": null},
   {"say": "Les plus grands élèves prennent le bus pour l'école de Blaine : une frontière pour entrer au Canada, une autre pour en sortir. Et pareil au retour. Quatre passages par jour. Et c'est vrai.", "shots": ["bus_booth", "kid_face", "vrai_pr", "officer_face"], "chip": null},
   {"say": "À l'inverse, les Canadiens viennent ici faire le plein, l'essence y est moins chère, et récupérer leurs colis commandés aux États-Unis.", "shots": ["gas_wide", "price_close", "parcel_in", "clerk_face"], "chip": null},
-  {"say": "Mais en mars 2020, avec la pandémie, la frontière ferme aux déplacements non essentiels. Les Canadiens ne viennent plus, et la ville perd presque tout son commerce.", "shots": ["booth_closed", "empty_gas", "local_sad"], "chip": null},
-  {"say": "Il faudra attendre novembre 2021 pour qu'ils reviennent.", "shots": ["booth_open", "cars_return"], "chip": null},
+  {"say": "Mais en mars 2020, avec la pandémie, la frontière ferme aux déplacements non essentiels. Les Canadiens ne viennent plus, et la ville perd presque tout son commerce.", "shots": ["booth_closed", "closed_sign", "empty_gas", "local_sad"], "chip": null},
+  {"say": "Il faudra attendre novembre 2021 pour qu'ils reviennent.", "shots": ["booth_open", "officer_wave", "cars_return"], "chip": null},
   {"say": "Et toi : tu passerais quatre frontières par jour pour aller à l'école ? Dis-le en commentaire.", "shots": ["q_kid", "brand_pr"], "chip": null}
  ]
 }
