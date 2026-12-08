@@ -48,3 +48,4 @@ vrai_supai
 ville_dubai_2
 ville_hidalgo_velo_2
 vrai_point_roberts
+ville_bayrou_centre_2
