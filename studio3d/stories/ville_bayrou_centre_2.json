@@ -1,0 +1,116 @@
+{
+ "film": "film_bc2.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "van_leave",
+ "caption": {
+  "color": "#f2ff4d",
+  "y": 1390,
+  "size": 92,
+  "stroke": 16
+ },
+ "thumb": {
+  "time": 3.0,
+  "lines": [
+   "IL VEUT METTRE",
+   "LA MONTAGNE",
+   "AU CENTRE"
+  ],
+  "hl": 1,
+  "top": 1020,
+  "arrow": [
+   960,
+   980,
+   720,
+   760
+  ],
+  "emoji": "🏔️",
+  "emoji_pos": [
+   40,
+   760
+  ]
+ },
+ "beats": [
+  {
+   "say": "Dans cette ville, le maire du centre est tombé. Alors il rentre chez lui, dans sa petite ville au pied des montagnes.",
+   "shots": [
+    "town_mtn",
+    "mayor_suitcase",
+    "mountain_view"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Et là, il veut tout recentrer. Même la montagne : il envoie les tracteurs pour la tirer au milieu de la place.",
+   "shots": [
+    "mayor_point",
+    "tractors_wide",
+    "tractor_close",
+    "mountain_still"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Il aime être partout à la fois. Comme Bayrou : Premier ministre en décembre 2024… et toujours maire de Pau.",
+   "shots": [
+    "two_desks",
+    "run_close",
+    "mairie_close"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Le 16 décembre 2024, deux jours après le cyclone Chido à Mayotte, Bayrou prend un avion de l'État… pour aller présider son conseil municipal à Pau.",
+   "shots": [
+    "jet_sky",
+    "jet_close",
+    "council_room",
+    "gavel_close"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Il veut même le retour du cumul des mandats. Plus de chapeaux, plus de pouvoir.",
+   "shots": [
+    "hats_stack",
+    "hats_close",
+    "citizen_eye"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Mais en mars 2026, sa ville vote. Et elle choisit… le socialiste Jérôme Marbot.",
+   "shots": [
+    "ballot_queue",
+    "ballot_close",
+    "results_board"
+   ],
+   "chip": null
+  },
+  {
+   "say": "À trois cent quarante-quatre voix près. Bayrou n'est plus maire de Pau.",
+   "shots": [
+    "board_344",
+    "mayor_shock"
+   ],
+   "chip": null
+  },
+  {
+   "say": "La montagne, elle, n'a pas bougé d'un centimètre. C'est le maire qui a dû déménager.",
+   "shots": [
+    "mountain_stays",
+    "van_leave",
+    "mayor_van"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Et toi : un ministre doit-il pouvoir rester maire ? Oui ou non, en commentaire.",
+   "shots": [
+    "question_bc",
+    "end_card"
+   ],
+   "chip": null
+  }
+ ]
+}
