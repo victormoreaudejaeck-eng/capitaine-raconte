@@ -1,0 +1,19 @@
+{
+ "film": "film_velo2.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "pcar_shock",
+ "caption": {"color": "#f2ff4d", "y": 1390, "size": 92, "stroke": 16},
+ "thumb": {"time": 4.0, "lines": ["EMBOUTEILLAGE", "DE VOITURES", "À PÉDALES"], "hl": 2, "top": 1020, "arrow": [960, 980, 720, 760], "emoji": "🚗", "emoji_pos": [40, 760]},
+ "beats": [
+  {"say": "Dans cette ville, le vieux diesel qui pédale est devenu une star : selfies, autographes, un million de vues.", "shots": ["town_v2", "diesel_close", "star_crowd", "driver_star", "views_board"], "chip": null},
+  {"say": "Alors tout le monde veut sa voiture à pédales. Le garage est en rupture de stock.", "shots": ["garage_queue", "garage_sign", "buyer_face"], "chip": null},
+  {"say": "Il faut dire qu'ici, comme à Paris, le vélo faisait déjà onze pour cent des trajets, contre à peine quatre pour la voiture.", "shots": ["stat_v2", "rider_close2"], "chip": null},
+  {"say": "Résultat : le premier embouteillage de voitures à pédales. Personne n'avance, tout le monde transpire.", "shots": ["pjam_wide", "pjam_aerial", "pjam_close", "sweat_face"], "chip": null},
+  {"say": "Pendant ce temps, à l'Assemblée, la suppression des zones à faibles émissions est votée le 28 mai 2025 : 98 voix contre 51, avec la droite, le RN et LFI… et seulement 155 députés présents sur 577.", "shots": ["zfe_vote", "hemicycle", "deputy_face"], "chip": null},
+  {"say": "Un an plus tard, le Conseil constitutionnel censure : la mesure n'avait rien à faire dans cette loi.", "shots": ["cc_board", "deputy_shock"], "chip": null},
+  {"say": "Alors le maire tranche : les voitures à pédales paieront le stationnement. Dix-huit euros de l'heure, comme les SUV.", "shots": ["mayor_decree2", "meter_pcar", "pcar_shock"], "chip": null},
+  {"say": "Tout le monde se gare. Et le vieux diesel ? Il est remonté sur un vélo.", "shots": ["pcars_parked", "driver_bike", "driver_bike_face"], "chip": null},
+  {"say": "Et toi : les zones à faibles émissions, il faut les garder… ou les supprimer ? Dis-le en commentaire.", "shots": ["question_v2", "end_card"], "chip": null}
+ ]
+}
