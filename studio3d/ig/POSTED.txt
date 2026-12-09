@@ -23,3 +23,4 @@ ville_impots
 ville_dubai
 vrai_albinen
 ville_hidalgo_velo
+ville_bayrou_centre
