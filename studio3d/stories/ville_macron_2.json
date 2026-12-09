@@ -1,0 +1,108 @@
+{
+ "film": "film_mac2.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "empty_podiums",
+ "caption": {
+  "color": "#f2ff4d",
+  "y": 1390,
+  "size": 92,
+  "stroke": 16
+ },
+ "thumb": {
+  "time": 3.0,
+  "lines": [
+   "DEUX HÉRITIERS",
+   "EN MÊME TEMPS",
+   "UNE SEULE PLACE"
+  ],
+  "hl": 1,
+  "top": 1020,
+  "arrow": [
+   960,
+   980,
+   720,
+   760
+  ],
+  "emoji": "🎤",
+  "emoji_pos": [
+   40,
+   760
+  ]
+ },
+ "beats": [
+  {
+   "say": "Dans cette ville, le maire « en même temps » a fait deux mandats. Et pas un de plus : comme pour Macron, la Constitution interdit un troisième mandat d'affilée.",
+   "shots": [
+    "town_m2",
+    "mayor_pack",
+    "const_board",
+    "mayor_face"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Alors la ville cherche son successeur. L'ancien adjoint se déclare le premier, très tôt : comme Édouard Philippe, candidat depuis septembre 2024.",
+   "shots": [
+    "hall_two",
+    "old_poster",
+    "old_face"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Puis le jeune adjoint se déclare à son tour. Comme Gabriel Attal, candidat depuis mai 2026.",
+   "shots": [
+    "young_poster",
+    "young_face"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Les deux veulent l'héritage du « en même temps ». Alors ils font campagne… en même temps. Même place, même heure, même estrade.",
+   "shots": [
+    "twin_podiums",
+    "both_shout",
+    "crowd_confused",
+    "young_close"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Pendant qu'ils se disputent, leurs amis s'en vont. Comme Guillaume Kasbarian et Nicolas Metzdorf, partis le 6 décembre soutenir David Lisnard.",
+   "shots": [
+    "friends_leave",
+    "friend_face",
+    "exit_sign"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Et dans les sondages de décembre, c'est Lisnard, le maire de Cannes, qui passe devant Édouard Philippe.",
+   "shots": [
+    "poll_board",
+    "poll_close",
+    "heirs_shock"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Deux héritiers en même temps… et l'héritage part ailleurs. Le maire, lui, est déjà parti.",
+   "shots": [
+    "empty_podiums",
+    "old_sad",
+    "car_leave",
+    "mayor_wave"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Et toi : après Macron, le « en même temps », c'est fini ? Oui ou non, en commentaire.",
+   "shots": [
+    "question_m2",
+    "end_card"
+   ],
+   "chip": null
+  }
+ ]
+}
