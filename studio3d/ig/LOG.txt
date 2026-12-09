@@ -25,3 +25,4 @@
 2026-12-08 ville_hidalgo_velo
 2026-12-09 ville_bayrou_centre
 2026-12-09 vrai_okunoshima
+2026-12-09 ville_macron

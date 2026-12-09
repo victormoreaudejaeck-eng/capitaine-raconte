@@ -25,3 +25,4 @@ vrai_albinen
 ville_hidalgo_velo
 ville_bayrou_centre
 vrai_okunoshima
+ville_macron
