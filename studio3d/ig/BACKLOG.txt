@@ -51,3 +51,4 @@ vrai_point_roberts
 ville_bayrou_centre_2
 ville_macron_2
 vrai_llanfair
+ville_ecolo_velo_2
