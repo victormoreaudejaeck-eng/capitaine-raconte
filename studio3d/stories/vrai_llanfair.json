@@ -1,0 +1,115 @@
+{
+ "film": "film_lf.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "vrai_lf",
+ "caption": {
+  "color": "#ffffff",
+  "y": 1500,
+  "size": 76,
+  "stroke": 12
+ },
+ "thumb": {
+  "time": 3.0,
+  "lines": [
+   "LE NOM DE VILLAGE",
+   "LE PLUS LONG D'EUROPE",
+   "(ET C'EST VRAI)"
+  ],
+  "hl": 1,
+  "top": 1020,
+  "arrow": [
+   960,
+   980,
+   720,
+   760
+  ],
+  "emoji": "🚉",
+  "emoji_pos": [
+   40,
+   760
+  ]
+ },
+ "beats": [
+  {
+   "say": "Dans ce village du pays de Galles, le panneau de la gare est si long… qu'il faut reculer pour le lire en entier.",
+   "shots": [
+    "aerial_lf",
+    "sign_pan",
+    "tourist_back"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Au départ, le village s'appelle Llanfairpwllgwyngyll : « Sainte-Marie dans le creux du noisetier blanc ».",
+   "shots": [
+    "church_lf",
+    "short_card",
+    "local_face"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Au dix-neuvième siècle, le train traverse l'île d'Anglesey… et le village veut que les voyageurs s'y arrêtent.",
+   "shots": [
+    "map_lf",
+    "train_arrive",
+    "train_pass"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Alors, dans les années 1860, on rallonge le nom : le tourbillon rapide, l'église Saint-Tysilio, la grotte rouge… Cinquante-huit lettres !",
+   "shots": [
+    "village_meet",
+    "old_face",
+    "long_card",
+    "sign_full"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Qui a eu l'idée ? On ne le sait pas vraiment. Mais ça marche : aujourd'hui encore, les touristes se photographient devant le panneau.",
+   "shots": [
+    "shrug",
+    "tourists_photo",
+    "tourist_face",
+    "ticket_doc"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Une ancienne pancarte de la gare est même conservée par les musées des sciences britanniques : près de six mètres de long.",
+   "shots": [
+    "museum_doc",
+    "vrai_lf"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Les habitants, eux, ont trouvé la solution : ils disent juste « Llanfair PG ».",
+   "shots": [
+    "locals_pg",
+    "local_face2"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Et ce village de trois mille habitants a aussi accueilli, en 1915, le tout premier Women's Institute de Grande-Bretagne.",
+   "shots": [
+    "wi_doc",
+    "women_group",
+    "woman_face"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Et toi : tu arriverais à prononcer le nom en entier ? Essaie en commentaire !",
+   "shots": [
+    "q_tourist",
+    "brand_lf"
+   ],
+   "chip": null
+  }
+ ]
+}
