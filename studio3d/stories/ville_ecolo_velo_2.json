@@ -1,0 +1,18 @@
+{
+ "film": "film_eco2.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "big_tree_rise",
+ "caption": {"color": "#f2ff4d", "y": 1390, "size": 92, "stroke": 16},
+ "thumb": {"time": 3.0, "lines": ["LA VILLE D'À CÔTÉ", "RAMÈNE", "LE VRAI SAPIN"], "hl": 2, "top": 1020, "arrow": [960, 980, 720, 760], "emoji": "🎄", "emoji_pos": [40, 760]},
+ "beats": [
+  {"say": "Dans la ville écolo, le Père Noël est enfin arrivé : à la mi-mars, en vélo cargo.", "shots": ["santa_arrive", "kids_cheer", "santa_face2"], "chip": null},
+  {"say": "Mais en mars, il y a aussi les élections. Et la ville d'à côté change de maire.", "shots": ["gate_signs", "ballot_n", "ballot_close"], "chip": null},
+  {"say": "Comme à Bordeaux, en mars 2026 : le maire écologiste Pierre Hurmic est battu par Thomas Cazenave, ancien ministre macroniste, à moins de deux points.", "shots": ["result_board", "newmayor_face", "ecomayor_sad"], "chip": null},
+  {"say": "Sa promesse : le retour du vrai sapin. Celui que le maire écologiste avait appelé « un arbre mort » en 2020, avant de le remplacer par un sapin en verre.", "shots": ["glass_tree", "dead_quote", "citizen_face"], "chip": null},
+  {"say": "Le 17 novembre 2026, un sapin naturel de Corrèze, de plus de quinze mètres, revient place Pey-Berland.", "shots": ["truck_tree", "cal_17nov", "big_tree_rise", "tree_lights"], "chip": null},
+  {"say": "Alors les enfants de la ville écolo filent voir le grand sapin d'à côté. Et le Père Noël aussi.", "shots": ["kids_run", "kid_face", "santa_leave"], "chip": null},
+  {"say": "Dans la ville écolo, il reste la plante verte… et des opposants qui dénoncent, encore, « un arbre mort ».", "shots": ["plant_alone", "protest", "protester_face"], "chip": null},
+  {"say": "Et toi : le sapin coupé, c'est une tradition ou un arbre mort ? Dis-le en commentaire.", "shots": ["question_e2", "end_card"], "chip": null}
+ ]
+}
