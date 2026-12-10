@@ -1,0 +1,19 @@
+{
+ "film": "film_hum.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "vrai_hum",
+ "caption": {"color": "#ffffff", "y": 1500, "size": 76, "stroke": 12},
+ "thumb": {"time": 3.0, "lines": ["LA PLUS PETITE", "VILLE DU MONDE", "(ET C'EST VRAI)"], "hl": 1, "top": 1020, "arrow": [960, 980, 720, 760], "emoji": "🏰", "emoji_pos": [40, 760]},
+ "beats": [
+  {"say": "Dans cette ville, tout tient derrière une seule enceinte de pierre : les maisons, l'église… et tous les habitants.", "shots": ["hum_aerial", "gate_walk", "villager_face"]},
+  {"say": "Bienvenue à Hum, en Croatie, qui se présente comme la plus petite ville du monde.", "shots": ["bell_tower", "villagers_group"]},
+  {"say": "Ses habitants : dix-sept en 2001, trente en 2011, et cinquante-deux au recensement de 2021. C'est vrai.", "shots": ["census_doc", "villager_face2", "vrai_hum"]},
+  {"say": "Le titre n'a rien d'officiel : sur le papier, Hum dépend de la ville de Buzet.", "shots": ["map_doc", "elders_side"]},
+  {"say": "Mais elle a son chef. Chaque année, en juin, les hommes de la paroisse élisent leur župan, pour un an et un jour.", "shots": ["loggia_meet", "man_face", "men_group"]},
+  {"say": "Pas d'urne, pas de bulletin : chacun vote en gravant une encoche sur un bâton de bois, le raboš.", "shots": ["rabos_doc", "carve_face", "men_vote"]},
+  {"say": "Pour monter jusqu'à Hum, on suit l'allée des Glagolitiques : onze monuments dédiés au plus ancien alphabet slave.", "shots": ["alley_road", "monument_close", "glag_doc"]},
+  {"say": "Et en haut, on trinque à la biska, l'eau-de-vie au gui dont Hum se dit le berceau.", "shots": ["biska_doc", "cheers_group", "tourist_face"]},
+  {"say": "Et toi : tu pourrais vivre dans une ville de cinquante habitants ? Dis-le en commentaire.", "shots": ["q_face", "brand_hum"]}
+ ]
+}
