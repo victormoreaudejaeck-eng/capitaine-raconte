@@ -27,3 +27,4 @@ ville_bayrou_centre
 vrai_okunoshima
 ville_macron
 ville_ecolo_velo
+vrai_baarle
