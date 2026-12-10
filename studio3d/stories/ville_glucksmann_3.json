@@ -1,0 +1,20 @@
+{
+ "film": "film_gluck3.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "compass_two",
+ "caption": {"color": "#f2ff4d", "y": 1390, "size": 92, "stroke": 16},
+ "thumb": {"time": 3.0, "lines": ["LA FRANCE", "DANS LE NOIR", "QUEL CAP ?"], "hl": 1, "top": 1020, "arrow": [960, 980, 720, 760], "emoji": "🔌", "emoji_pos": [40, 760]},
+ "beats": [
+  {"say": "Partie trois : la grande panne. Depuis la rupture de pains au chocolat, la ville Glucksmann dort… et la France est dans le noir.", "shots": ["france_dark3", "town_night", "sleep_close"], "chip": null},
+  {"say": "Une panne géante, ça arrive en vrai : le 28 avril 2025, l'Espagne et le Portugal sont restés une dizaine d'heures sans électricité.", "shots": ["iberia_board", "candle_street", "candle_face"], "chip": null},
+  {"say": "Pourtant, la France vend son électricité aux voisins : record en 2025, quatre-vingt-douze térawattheures exportés, selon RTE.", "shots": ["pylons_dark", "export_board"], "chip": null},
+  {"say": "Alors on réveille le maire. Il faut un cap clair : nucléaire, ou renouvelables ?", "shots": ["wake_mayor", "mayor_yawn", "compass_spin3"], "chip": null},
+  {"say": "Et comme le vrai Glucksmann, le 9 novembre 2026, il répond : les deux. Plus que doubler les renouvelables d'ici 2035, et garder le nucléaire.", "shots": ["plan_board", "mayor_both", "compass_two"], "chip": null},
+  {"say": "Pour une fois, la boussole a deux aiguilles. Éoliennes, solaire, centrale : la ville se rallume.", "shots": ["turbines_shot", "solar_shot", "reactor_shot", "town_lights"], "chip": null},
+  {"say": "La ville d'à côté, elle, applique le moratoire voté à l'Assemblée le 19 juin 2025 grâce aux voix du RN : plus aucune nouvelle éolienne, plus aucun nouveau panneau solaire.", "shots": ["mora_board", "gate_mora", "neighbor_dark"], "chip": null},
+  {"say": "Le texte a finalement été rejeté. Mais là-bas, on dîne encore aux chandelles.", "shots": ["rejected_board", "candle_dinner", "neighbor_face"], "chip": null},
+  {"say": "Et la ville Glucksmann ? Elle a retrouvé le courant… et le matcha.", "shots": ["matcha_back", "cup_close"], "chip": null},
+  {"say": "Et toi : nucléaire, renouvelables, ou les deux ? Dis-le en commentaire.", "shots": ["question_g3", "end_card"], "chip": null}
+ ]
+}
