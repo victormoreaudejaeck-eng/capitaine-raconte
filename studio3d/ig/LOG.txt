@@ -28,3 +28,4 @@
 2026-12-09 ville_macron
 2026-12-10 ville_ecolo_velo
 2026-12-10 vrai_baarle
+2026-12-10 ville_lr
