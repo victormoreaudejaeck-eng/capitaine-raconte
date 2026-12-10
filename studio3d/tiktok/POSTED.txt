@@ -4,3 +4,4 @@ ville_lisnard
 ville_bardella
 ville_parisiens
 ville_lfi
+lusitania
