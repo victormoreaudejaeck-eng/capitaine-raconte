@@ -1,0 +1,20 @@
+{
+ "film": "film_ric.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "result_board",
+ "caption": {"color": "#f2ff4d", "y": 1390, "size": 92, "stroke": 16},
+ "thumb": {"time": 3.0, "lines": ["ICI, ON VOTE", "SUR TOUT", "TOUS LES JOURS"], "hl": 1, "top": 1020, "arrow": [960, 980, 720, 760], "emoji": "🗳️", "emoji_pos": [40, 760]},
+ "beats": [
+  {"say": "J'ai fui la ville du tirage au sort. Quatrième ville : ici, tout se décide par référendum. Absolument tout.", "shots": ["me_arrive4", "me_face4", "ric_town"], "chip": null},
+  {"say": "La couleur des volets ? Référendum. L'heure de la baguette ? Référendum. On vote trois fois par jour.", "shots": ["vote_shutters", "vote_bread", "queue_vote"], "chip": null},
+  {"say": "C'est le RIC, le référendum d'initiative citoyenne, réclamé par les Gilets jaunes en 2018.", "shots": ["gj_sign", "gj_face"], "chip": null},
+  {"say": "En Suisse, on vote environ quatre fois par an. Ici, quatre fois avant midi.", "shots": ["swiss_board", "tired_face"], "chip": null},
+  {"say": "Et en France ? En 2005, le non l'emporte au référendum sur le traité européen… et en 2008, le Parlement adopte le traité de Lisbonne.", "shots": ["board_2005", "lisbon_stamp", "shock_face"], "chip": null},
+  {"say": "Le référendum d'initiative partagée sur Aéroports de Paris ? Un million de signatures. Il en fallait quatre millions sept cent mille.", "shots": ["sig_board", "sad_face"], "chip": null},
+  {"say": "Et Marine Le Pen promettait en 2022 un référendum sur l'immigration par l'article 11. Une voie que cent dix constitutionnalistes jugent contraire à la Constitution.", "shots": ["rn_board", "book_close", "jurist_face"], "chip": null},
+  {"say": "Ici, au bout d'un mois, la participation tombe à un pour cent. Il ne reste qu'un seul électeur : mon voisin.", "shots": ["turnout_board", "empty_booth", "neighbor_vote"], "chip": null},
+  {"say": "Son référendum du jour : le nouveau doit-il partir ? Oui, à cent pour cent. Je fuis encore.", "shots": ["result_board", "me_flee4", "run_face"], "chip": null},
+  {"say": "Et toi : faut-il plus de référendums en France ? Dis-le en commentaire.", "shots": ["question_r", "end_card"], "chip": null}
+ ]
+}
