@@ -3,17 +3,116 @@
  "title1": "",
  "title2": "",
  "resolve_shot": "laugh_wide",
- "caption": {"color": "#f2ff4d", "y": 1390, "size": 92, "stroke": 16},
- "thumb": {"time": 3.0, "lines": ["30 JOURS POUR", "NE PLUS ÊTRE", "PARISIEN"], "hl": 2, "top": 1020, "arrow": [960, 980, 720, 760], "emoji": "🥖", "emoji_pos": [40, 760]},
+ "caption": {
+  "color": "#f2ff4d",
+  "y": 1390,
+  "size": 92,
+  "stroke": 16
+ },
+ "thumb": {
+  "time": 3.0,
+  "lines": [
+   "30 JOURS POUR",
+   "NE PLUS ÊTRE",
+   "PARISIEN"
+  ],
+  "hl": 2,
+  "top": 1020,
+  "arrow": [
+   960,
+   980,
+   720,
+   760
+  ],
+  "emoji": "🥖",
+  "emoji_pos": [
+   40,
+   760
+  ]
+ },
  "beats": [
-  {"say": "Partie trois. Le village m'a gardé, à une voix près. Mais j'ai une période d'essai : trente jours pour prouver que je ne suis plus parisien.", "shots": ["essai_board", "me_face3", "detector3"], "chip": null},
-  {"say": "Épreuve numéro un : le stage de lenteur. Ici, on roule à cinquante. Et moi, je dis : « comme sur le périph' ! » Alarme.", "shots": ["slow_car", "sign50_close", "alarm_face3"], "chip": null},
-  {"say": "Eh oui : depuis octobre 2024, le périphérique parisien est limité à cinquante kilomètres-heure.", "shots": ["periph_board", "cars_jam", "guard_face3"], "chip": null},
-  {"say": "Épreuve numéro deux : l'apéro. Interdit de dire « en vrai ». Je tiens vingt-sept minutes.", "shots": ["apero_wide", "apero_me", "envrai_alarm"], "chip": null},
-  {"say": "Épreuve numéro trois : le village n'a pas oublié 2020. Au premier confinement, onze pour cent des habitants de Paris étaient partis.", "shots": ["exode_board", "baker_face3", "folk_stare"], "chip": null},
-  {"say": "Et ce soir, au conseil municipal, on vote la surtaxe des résidences secondaires. Depuis 2024, près de trois mille sept cents communes peuvent la monter jusqu'à soixante pour cent.", "shots": ["council_wide", "surtaxe_board", "mayor_face3", "me_sweat"], "chip": null},
-  {"say": "Le maire me fixe : « Et toi, tu as une résidence secondaire ? » Je réponds : « Non. Juste un studio de neuf mètres carrés à Paris. »", "shots": ["mayor_ask", "folk_wait", "me_answer"], "chip": null},
-  {"say": "Silence. Puis tout le village éclate de rire. Neuf mètres carrés ? C'est la taille du poulailler. Je suis adopté.", "shots": ["laugh_wide", "coop_close", "me_happy3"], "chip": null},
-  {"say": "Et toi : faut-il surtaxer les résidences secondaires ? Oui ou non ? Dis-le en commentaire.", "shots": ["q3", "end_card"], "chip": null}
+  {
+   "say": "Partie trois. Le village m'a gardé, à une voix près. Mais j'ai une période d'essai : trente jours pour prouver que je ne suis plus parisien.",
+   "shots": [
+    "essai_board",
+    "me_face3",
+    "detector3"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Épreuve numéro un : le stage de lenteur. Ici, on roule à cinquante. Et moi, je dis : « comme sur le périph' ! » Alarme.",
+   "shots": [
+    "slow_car",
+    "sign50_close",
+    "alarm_face3"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Eh oui : depuis octobre 2024, le périphérique parisien est limité à cinquante kilomètres-heure.",
+   "shots": [
+    "periph_board",
+    "cars_jam",
+    "guard_face3"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Épreuve numéro deux : l'apéro. Interdit de dire « en vrai ». Je tiens vingt-sept minutes.",
+   "shots": [
+    "apero_wide",
+    "apero_me",
+    "envrai_alarm"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Épreuve numéro trois : le village n'a pas oublié 2020. Au premier confinement, onze pour cent des habitants de Paris étaient partis.",
+   "shots": [
+    "exode_board",
+    "baker_face3",
+    "folk_stare"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Et ce soir, au conseil municipal, on vote la surtaxe des résidences secondaires. Depuis 2024, près de trois mille sept cents communes peuvent la monter jusqu'à soixante pour cent.",
+   "shots": [
+    "council_wide",
+    "surtaxe_board",
+    "mayor_face3",
+    "council_vote",
+    "me_sweat"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Le maire me fixe : « Et toi, tu as une résidence secondaire ? » Je réponds : « Non. Juste un studio de neuf mètres carrés à Paris. »",
+   "shots": [
+    "mayor_ask",
+    "folk_wait",
+    "me_answer"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Silence. Puis tout le village éclate de rire. Neuf mètres carrés ? C'est la taille du poulailler. Je suis adopté.",
+   "shots": [
+    "laugh_wide",
+    "coop_close",
+    "hen_close",
+    "me_happy3"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Et toi : faut-il surtaxer les résidences secondaires ? Oui ou non ? Dis-le en commentaire.",
+   "shots": [
+    "q3",
+    "end_card"
+   ],
+   "chip": null
+  }
  ]
 }
