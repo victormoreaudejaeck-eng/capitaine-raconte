@@ -1,0 +1,19 @@
+{
+ "film": "film_tristan.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "vrai_tr",
+ "caption": {"color": "#ffffff", "y": 1500, "size": 76, "stroke": 12},
+ "thumb": {"time": 3.0, "lines": ["L'ÎLE LA PLUS", "ISOLÉE DU MONDE", "(ET C'EST VRAI)"], "hl": 1, "top": 1020, "arrow": [960, 980, 720, 760], "emoji": "🌋", "emoji_pos": [40, 760]},
+ "beats": [
+  {"say": "Dans ce village, il n'y a pas d'aéroport. Pour y arriver, il faut environ une semaine de bateau depuis Le Cap.", "shots": ["tr_aerial", "ship_sea", "local_face"]},
+  {"say": "Bienvenue à Tristan da Cunha, au milieu de l'Atlantique Sud : l'île habitée la plus isolée du monde.", "shots": ["map_doc", "island_wide"]},
+  {"say": "Un seul village, Edinburgh of the Seven Seas, et environ deux cent cinquante habitants, qui se partagent une poignée de noms de famille.", "shots": ["village_street", "villagers_group", "names_doc"]},
+  {"say": "Mais en octobre 1961, le volcan se réveille, juste à côté du village.", "shots": ["vent_erupt", "shock_face", "vrai_tr"]},
+  {"say": "Toute l'île est évacuée : deux cent soixante-quatre habitants, jusqu'en Angleterre.", "shots": ["evac_doc", "liner_sea", "deck_group"]},
+  {"say": "On les installe à Calshot, près de Southampton. Les enfants vont à l'école, les adultes trouvent du travail.", "shots": ["calshot_street", "kid_face", "work_group"]},
+  {"say": "Mais en 1963, la plupart choisissent… de rentrer sur leur île.", "shots": ["return_boat", "smile_face", "island_return"]},
+  {"say": "Et aujourd'hui, le port de Tristan porte le nom de leur exil : Calshot Harbour.", "shots": ["harbour_sign", "harbour_wide", "elder_face"]},
+  {"say": "Et toi : tu quitterais tout pour vivre sur l'île la plus isolée du monde ? Dis-le en commentaire.", "shots": ["q_face", "brand_tr"]}
+ ]
+}
