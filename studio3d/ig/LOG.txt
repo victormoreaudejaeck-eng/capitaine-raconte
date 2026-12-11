@@ -31,3 +31,4 @@
 2026-12-10 ville_lr
 2026-12-11 ville_lfi_3
 2026-12-11 vrai_coober_pedy
+2026-12-11 ville_parisiens_2
