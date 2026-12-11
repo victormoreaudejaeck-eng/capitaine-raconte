@@ -21,7 +21,10 @@ Prends la première ligne non cochée de la liste demandée, puis coche-la avec 
 - [x] vrai_point_roberts (fait le 08/12, YouTube jeu. 10/12 à 12:01) : Point Roberts (Washington). Un bout des États-Unis qu'on ne peut rejoindre par la route qu'en traversant le Canada (vérifier : 49e parallèle, traité de l'Oregon 1846, école, frontière).
 - [x] vrai_llanfair (fait le 09/12, YouTube ven. 11/12 à 12:01) : Llanfairpwllgwyngyll (Anglesey) ; nom rallongé dans les années 1860 pour les voyageurs du train (58 lettres) ; inventeur inconnu ; pancarte de près de 6 m au Science Museum Group ; « Llanfair PG » ; premier Women's Institute britannique en 1915.
 - [x] vrai_hum (fait le 10/12, publication YouTube sam. 12/12 12:01) : Hum (Croatie). « La plus petite ville du monde », une vingtaine d'habitants derrière ses remparts (vérifier population et statut).
-- [ ] vrai_tristan : Tristan da Cunha. L'île habitée la plus isolée du monde, ~250 habitants, accessible seulement par bateau ; évacuation lors de l'éruption de 1961 et retour en 1963 (vérifier).
+- [x] vrai_tristan : FAIT 11/12 (Tristan da Cunha : pas d'aéroport, ~1 semaine de bateau depuis Le Cap ; un seul village, ~250 habitants ; éruption d'octobre 1961, 264 habitants évacués jusqu'en Angleterre (Calshot) ; retour en 1963 ; port rebaptisé Calshot Harbour). Publication YouTube dim. 13/12 12:01.
+- [ ] vrai_centralia : Centralia (Pennsylvanie). Un feu de mine brûle sous la ville depuis 1962 ; la ville a été presque entièrement évacuée, la route 61 fissurée (« Graffiti Highway »). Vérifier les dates et le nombre d'habitants restants sur 2 sources.
+- [ ] vrai_rjukan : Rjukan (Norvège). Ville privée de soleil l'hiver ; en 2013, des miroirs géants installés sur la montagne renvoient la lumière sur la place. Vérifier dates, idée de 1913 (Sam Eyde), surface éclairée.
+- [ ] vrai_alert : Alert (Nunavut, Canada). Lieu habité en permanence le plus au nord du monde (station militaire, à ~817 km du pôle Nord). Vérifier distance, population, panneau des distances.
 
 ## Liste VILLE : « Dans cette ville… » (satire débile, fiction humoristique)
 
