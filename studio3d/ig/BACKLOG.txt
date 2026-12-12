@@ -59,3 +59,4 @@ ville_lfi_4
 vrai_tristan
 ville_parisiens_3
 ville_melenchon_3
+vrai_centralia
