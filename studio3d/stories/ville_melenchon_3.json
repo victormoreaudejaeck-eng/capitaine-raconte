@@ -3,17 +3,119 @@
  "title1": "",
  "title2": "",
  "resolve_shot": "senat_board",
- "caption": {"color": "#f2ff4d", "y": 1390, "size": 92, "stroke": 16},
- "thumb": {"time": 3.0, "lines": ["LES MILLIARDAIRES", "VÉRIFIENT", "L'EXIT TAX"], "hl": 2, "top": 1020, "arrow": [960, 980, 720, 760], "emoji": "🚌", "emoji_pos": [40, 760]},
+ "caption": {
+  "color": "#f2ff4d",
+  "y": 1390,
+  "size": 92,
+  "stroke": 16
+ },
+ "thumb": {
+  "time": 3.0,
+  "lines": [
+   "LES MILLIARDAIRES",
+   "VÉRIFIENT",
+   "L'EXIT TAX"
+  ],
+  "hl": 2,
+  "top": 1020,
+  "arrow": [
+   960,
+   980,
+   720,
+   760
+  ],
+  "emoji": "🚌",
+  "emoji_pos": [
+   40,
+   760
+  ]
+ },
  "beats": [
-  {"say": "Partie trois. Bernard est taxé partout : chez les pauvres parce qu'il est riche, chez les riches parce qu'il est pauvre. Alors il fonde sa ville : la ville « juste au milieu ». Ici, chacun paie selon ses moyens.", "shots": ["town_wide3", "bern_tired", "sign_plant", "bern_proud"], "chip": null},
-  {"say": "Premier jour : un bus de milliardaires arrive. Il y a du monde : selon Challenges, la France compte cent cinquante-trois familles milliardaires en 2026, huit de plus en un an.", "shots": ["bus_arrive", "bus_door", "challenges_board", "tops_smug"], "chip": null},
-  {"say": "Mais ils ne viennent pas habiter. Ils viennent vérifier une seule chose : ici, il y a une exit tax ?", "shots": ["top_face", "bern_puzzled", "tops_inspect"], "chip": null},
-  {"say": "Bernard explique : en France, oui. Mais depuis 2019, si tu pars, elle s'efface au bout de deux ans. Cinq pour les gros portefeuilles. Avant, c'était quinze.", "shots": ["bern_explain", "exit_board", "tops_cheer"], "chip": null},
-  {"say": "Les milliardaires applaudissent. Alors Bernard ajoute : ici, deux pour cent par an au-delà de cent millions. La taxe Zucman.", "shots": ["tops_clap", "bern_add", "zucman_board", "calc_close"], "chip": null},
-  {"say": "Silence. Au Sénat, le 12 juin 2025, elle a été rejetée : cent quatre-vingt-huit voix contre cent vingt-neuf. À l'Assemblée aussi, avec les voix du RN.", "shots": ["tops_silence", "senat_board", "top_smirk"], "chip": null},
-  {"say": "Les milliardaires remontent dans le bus. Destination : le Sénat, là où la taxe Zucman a été refusée plusieurs fois. Seul le chauffeur descend.", "shots": ["tops_board_bus", "bus_dest", "bus_leave"], "chip": null},
-  {"say": "Il reste au milieu, avec Bernard, la boulangère et l'infirmière. Eux ne partent jamais. Eux, ils paient.", "shots": ["trio_wide", "driver_face", "bern_happy"], "chip": null},
-  {"say": "Et toi : une exit tax qui s'efface au bout de deux ans, faut-il la durcir ? Oui ou non ? Dis-le en commentaire.", "shots": ["q_board", "end_card"], "chip": null}
+  {
+   "say": "Partie trois. Bernard est taxé partout : chez les pauvres parce qu'il est riche, chez les riches parce qu'il est pauvre. Alors il fonde sa ville : la ville « juste au milieu ». Ici, chacun paie selon ses moyens.",
+   "shots": [
+    "town_wide3",
+    "bern_tired",
+    "bern_office",
+    "sign_plant",
+    "bern_proud"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Premier jour : un bus de milliardaires arrive. Il y a du monde : selon Challenges, la France compte cent cinquante-trois familles milliardaires en 2026, huit de plus en un an.",
+   "shots": [
+    "bus_arrive",
+    "bus_door",
+    "challenges_board",
+    "tops_smug"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Mais ils ne viennent pas habiter. Ils viennent vérifier une seule chose : ici, il y a une exit tax ?",
+   "shots": [
+    "top_face",
+    "bern_puzzled",
+    "tops_inspect"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Bernard explique : en France, oui. Mais depuis 2019, si tu pars, elle s'efface au bout de deux ans. Cinq pour les gros portefeuilles. Avant, c'était quinze.",
+   "shots": [
+    "bern_explain",
+    "exit_board",
+    "tops_cheer",
+    "tops_whisper"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Les milliardaires applaudissent. Alors Bernard ajoute : ici, deux pour cent par an au-delà de cent millions. La taxe Zucman.",
+   "shots": [
+    "tops_clap",
+    "bern_add",
+    "zucman_board",
+    "calc_close"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Silence. Au Sénat, le 12 juin 2025, elle a été rejetée : cent quatre-vingt-huit voix contre cent vingt-neuf. À l'Assemblée aussi, avec les voix du RN.",
+   "shots": [
+    "tops_silence",
+    "senat_board",
+    "top_smirk",
+    "bern_sigh"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Les milliardaires remontent dans le bus. Destination : le Sénat, là où la taxe Zucman a été refusée plusieurs fois. Seul le chauffeur descend.",
+   "shots": [
+    "tops_board_bus",
+    "bus_dest",
+    "bus_leave"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Il reste au milieu, avec Bernard, la boulangère et l'infirmière. Eux ne partent jamais. Eux, ils paient.",
+   "shots": [
+    "trio_wide",
+    "driver_face",
+    "bern_happy"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Et toi : une exit tax qui s'efface au bout de deux ans, faut-il la durcir ? Oui ou non ? Dis-le en commentaire.",
+   "shots": [
+    "q_board",
+    "end_card"
+   ],
+   "chip": null
+  }
  ]
 }

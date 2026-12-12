@@ -12,6 +12,7 @@ const SHOTS = {
   bern_tired(t, p){ M0(rich); cu(rich, t, p, 'scared'); return {bubble: 'TAXÉ PARTOUT…'}; },
   sign_plant(t, p){ M0(milieu, rich); milieu.position.set(0, 0, 20); milieu.rotation.y = 0; place(rich, 3.6, 22.5, -.5, 'happy'); rich.userData.armL.rotation.x = -2.6; cam(V(1, 5, 37.5 - p), V(.6, 4.8, 20), 40); sunFollow(V(0, 0, 21)); return {}; },
   bern_proud(t, p){ M0(rich); cu(rich, t, p, 'happy'); rich.userData.armR.rotation.x = -1.4; return {bubble: 'CHACUN SELON SES MOYENS !'}; },
+  bern_office(t, p){ M0(taxOffice, rich); place(rich, -1.6, -44 + p * .5, .3, 'scared'); cam(V(2, 4.6, -30 - p), V(0, 4.4, -52), 42); sunFollow(V(0, 0, -50)); return {stamp: 'TAXÉ'}; },
   // 2 — le bus des milliardaires
   bus_arrive(t, p){ M0(bus); busAt(76 - p * 24); bus.rotation.y = Math.PI; cam(V(-3.5, 4.2, 30), V(1.5, 2.6, 56), 42); sunFollow(V(0, 0, 50)); return {chipOverride: '🚌 PREMIER JOUR'}; },
   bus_door(t, p){ M0(bus, ...tops.slice(0, 3)); busAt(46); tops.slice(0, 3).forEach((b, i) => { place(b, -.4 - i * 1.9, 50.5 - i * .3 + p * .6, -.3, 'smug'); bWalk(b, t + i, .6); }); cam(V(-7, 4.6, 64 - p), V(-1.2, 3.2, 49), 42); sunFollow(V(0, 0, 50)); return {}; },
@@ -25,6 +26,7 @@ const SHOTS = {
   bern_explain(t, p){ M0(rich, ...tops.slice(0, 2)); place(rich, 0, 20, 0, 'neutral'); rich.userData.armR.rotation.x = -1.6 + Math.sin(t * 5) * .2; place(tops[0], -2.4, 22.5, Math.PI - .6, 'side'); place(tops[1], 2.4, 22.5, Math.PI + .6, 'side'); cam(V(.6, 4.6, 33 - p), V(0, 3.6, 21), 40); sunFollow(V(0, 0, 21)); return {}; },
   exit_board(t, p){ M0(board3); brd('exit', p); return {}; },
   tops_cheer(t, p){ M0(...tops); topsAt(6, 0, 18.5, 0, 'happy'); tops.forEach((b, i) => { b.position.y = Math.abs(Math.sin(t * 8 + i)) * .5; b.userData.armL.rotation.x = b.userData.armR.rotation.x = -2.8; }); cam(V(0, 4.6, 31 - p * .8), V(0, 3.6, 19.5), 40); sunFollow(V(0, 0, 20)); return {chipOverride: '🥳 DEUX ANS SEULEMENT'}; },
+  tops_whisper(t, p){ M0(tops[4], tops[5]); place(tops[4], -1.1, 20, .5, 'smug'); place(tops[5], 1.1, 20, -.5, 'happy'); tops[4].userData.head.rotation.y = .3; cam(V(.3, 4.3, 28.4 - p * .4), V(0, 3.9, 20), 40); sunFollow(V(0, 0, 20)); return {bubble: 'DEUX ANS, ÇA PASSE VITE…'}; },
   // 5 — la taxe Zucman
   tops_clap(t, p){ M0(tops[1]); cu(tops[1], t, p, 'happy', 0, 20, 6.6); tops[1].userData.armL.rotation.x = tops[1].userData.armR.rotation.x = -1.4; tops[1].userData.armL.rotation.z = -.4 - Math.abs(Math.sin(t * 12)) * .3; tops[1].userData.armR.rotation.z = .4 + Math.abs(Math.sin(t * 12)) * .3; return {}; },
   bern_add(t, p){ M0(rich); cu(rich, t, p, 'smug'); rich.userData.armR.rotation.x = -2.6; return {bubble: 'ICI : 2 % AU-DESSUS DE 100 M€'}; },
@@ -34,6 +36,7 @@ const SHOTS = {
   tops_silence(t, p){ M0(...tops); topsAt(6, 0, 18.5, 0, 'shock'); cam(V(0, 4.6, 30 - p * .4), V(0, 3.6, 19.5), 40); sunFollow(V(0, 0, 20)); return {chipOverride: '🤐 SILENCE'}; },
   senat_board(t, p){ M0(board3); brd('senat', p); return {chipOverride: '✅ C\'EST VRAI'}; },
   top_smirk(t, p){ M0(tops[3]); cu(tops[3], t, p, 'smug', 0, 20, 6.4); return {bubble: 'ET LE RN A VOTÉ CONTRE AUSSI'}; },
+  bern_sigh(t, p){ M0(rich); cu(rich, t, p, 'side'); return {bubble: 'ÉVIDEMMENT…'}; },
   // 7 — départ
   tops_board_bus(t, p){ M0(bus, ...tops.slice(0, 4)); busAt(30); tops.slice(0, 4).forEach((b, i) => { place(b, -.2 - i * 1.6, 34 - p * 2 + i * .8, Math.PI / 2 + .3, 'smug'); bWalk(b, t + i, .8); }); cam(V(-10, 5, 47 - p), V(0, 3, 33), 42); sunFollow(V(0, 0, 33)); return {}; },
   bus_dest(t, p){ M0(bus); busAt(20); setDest('senat'); cam(V(1.4, 3.9, 33 - p * .6), V(2.2, 3.2, 25), 40); sunFollow(V(2, 0, 25)); return {stamp: 'DIRECTION SÉNAT'}; },
