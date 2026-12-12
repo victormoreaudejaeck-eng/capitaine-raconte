@@ -6,3 +6,4 @@ ville_parisiens
 ville_lfi
 lusitania
 ville_chocolatine
+ville_retailleau
