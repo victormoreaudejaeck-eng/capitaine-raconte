@@ -1,0 +1,18 @@
+{
+ "film": "film_choc4.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "cafe_board",
+ "caption": {"color": "#f2ff4d", "y": 1390, "size": 92, "stroke": 16},
+ "thumb": {"time": 3.0, "lines": ["CHOCOLATINE", "PAIN AU CHOCOLAT", "ET… COUQUE ?!"], "hl": 2, "top": 1020, "arrow": [960, 980, 720, 760], "emoji": "☕", "emoji_pos": [40, 760]},
+ "beats": [
+  {"say": "Partie quatre. La paix « pain au chocolatine » tient trois jours. Puis une troisième ville débarque : la ville Couque au chocolat. Comme en Belgique.", "shots": ["couque_sign", "face_b", "face_c4", "face_p4"], "chip": null},
+  {"say": "Sommet à trois, règle de l'unanimité. Comme les vingt-sept de l'Union européenne sur les sujets sensibles.", "shots": ["summit3_wide", "unanim_board", "me_worried"], "chip": null},
+  {"say": "Mauvaise nouvelle : en 2010 et 2011, la Belgique est restée cinq cent quarante et un jours sans gouvernement. Record du monde.", "shots": ["record_board", "mayors_wait", "face_b2"], "chip": null},
+  {"say": "Et chez eux, un seul quartier peut tout bloquer. Comme la Wallonie en octobre 2016, contre le traité entre l'Europe et le Canada.", "shots": ["quarter_non", "ceta_board", "face_c_angry", "folk_non"], "chip": null},
+  {"say": "Après quatre jours et quatre nuits, comme au sommet européen de juillet 2020, on trouve la solution : envoyer celui qui bloque prendre un café. Comme Viktor Orbán en décembre 2023, quand on a décidé sans lui pour l'Ukraine.", "shots": ["s2020_board", "mayors_tired", "coffee_idea", "mayorB_coffee", "cafe_board"], "chip": null},
+  {"say": "Le traité est signé à l'aube : on dira « viennoiserie ». Personne n'est content.", "shots": ["sign_dawn", "treaty4_board", "all_unhappy"], "chip": null},
+  {"say": "Le maire du café finit battu par sa ville, comme Orbán en avril 2026. Mais il garde des amis : au Parlement européen, son parti siège dans le groupe présidé par Jordan Bardella.", "shots": ["vote_out", "hu_board", "pfe_board", "face_b_smug"], "chip": null},
+  {"say": "Et toi : faut-il supprimer l'unanimité en Europe ? Oui ou non ? Dis-le en commentaire.", "shots": ["q4", "end_card"], "chip": null}
+ ]
+}
