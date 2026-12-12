@@ -1,0 +1,18 @@
+{
+ "film": "film_centralia.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "vrai_cen",
+ "caption": {"color": "#ffffff", "y": 1500, "size": 76, "stroke": 12},
+ "thumb": {"time": 3.0, "lines": ["CETTE VILLE BRÛLE", "SOUS TERRE", "(ET C'EST VRAI)"], "hl": 1, "top": 1020, "arrow": [960, 980, 720, 760], "emoji": "🔥", "emoji_pos": [40, 760]},
+ "beats": [
+  {"say": "Dans cette ville, le sol fume depuis plus de soixante ans. Et c'est vrai.", "shots": ["aerial_smoke", "vent_close", "resident_face"]},
+  {"say": "Centralia, en Pennsylvanie. En mai 1962, un incendie gagne les anciennes galeries de charbon, sous la ville. Il n'a jamais été éteint.", "shots": ["map_doc", "mine_cut", "fire_close", "danger_sign"]},
+  {"say": "Le 14 février 1981, Todd, douze ans, voit le sol s'ouvrir sous ses pieds dans un jardin. Son cousin le rattrape et le sort du trou.", "shots": ["garden_1981", "todd_face", "cousin_pull"]},
+  {"say": "En 1983, le Congrès débloque quarante-deux millions de dollars pour racheter les maisons. Plus de mille habitants partent. Les maisons sont démolies, il ne reste que les rues.", "shots": ["buy_doc", "family_leave", "mom_face", "empty_lots"]},
+  {"say": "En 2002, la ville perd même son code postal.", "shots": ["zip_doc"]},
+  {"say": "La route 61, fissurée par la chaleur, est fermée. Les visiteurs la couvrent de graffitis… jusqu'en 2020, quand elle est enterrée sous la terre.", "shots": ["road_wide", "graffiti_close", "visitor_face", "road_buried"]},
+  {"say": "Au recensement de 2020, Centralia compte cinq habitants. Et sous leurs pieds, le feu brûle toujours.", "shots": ["census_doc", "vrai_cen", "last_house"]},
+  {"say": "Et toi : tu resterais vivre au-dessus du feu, ou tu partirais ?", "shots": ["q_face", "brand_cen"]}
+ ]
+}
