@@ -1,0 +1,118 @@
+{
+ "film": "film_retail3.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "dinner_end",
+ "caption": {
+  "color": "#f2ff4d",
+  "y": 1390,
+  "size": 92,
+  "stroke": 16
+ },
+ "thumb": {
+  "time": 3.0,
+  "lines": [
+   "LA CHAISE",
+   "VIDE",
+   "GAGNE"
+  ],
+  "hl": 1,
+  "top": 1020,
+  "arrow": [
+   960,
+   980,
+   720,
+   760
+  ],
+  "emoji": "🪑",
+  "emoji_pos": [
+   40,
+   760
+  ]
+ },
+ "beats": [
+  {
+   "say": "Partie 3. Dans cette ville, tout le monde vote Retailleau. Mais depuis que la doudoune s'est déchirée, il refait moins quinze.",
+   "shots": [
+    "town_freeze",
+    "shiver_face",
+    "thermo3"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Alors, pour recoudre la droite, le maire propose une primaire : le trente et un janvier et le sept février. Ça, c'est vrai.",
+   "shots": [
+    "retail_idea",
+    "dates_board",
+    "retail_hope"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Autour de la table : les équipes d'Attal, de Retailleau, de Lisnard… et une chaise vide, laissée pour Édouard Philippe, au cas où. Vrai aussi.",
+   "shots": [
+    "table_wide",
+    "empty_chair",
+    "attal_glance",
+    "lisnard_glance"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Le vote coûterait deux euros, surtout en ligne. Deux euros : même pas le prix d'un bonnet.",
+   "shots": [
+    "price_board",
+    "coin_face",
+    "bonnet_tag"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Puis on frappe à la porte. Lisnard veut ouvrir la primaire jusqu'au parti d'Éric Zemmour. Attal et Retailleau refusent.",
+   "shots": [
+    "door_knock",
+    "lisnard_open",
+    "attal_no",
+    "retail_no",
+    "zem_board"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Gérard Larcher les invite tous à dîner, Philippe compris. Résultat : un dîner qui ne débouche sur rien.",
+   "shots": [
+    "dinner_wide",
+    "larcher_face",
+    "philippe_eat",
+    "dinner_end"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Pendant ce temps, dans les sondages, Retailleau tombe autour de quatre pour cent. Et celui qui n'est pas à table fait deux fois mieux.",
+   "shots": [
+    "poll3_board",
+    "retail_sad3",
+    "chair_glow"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Et bien au chaud, loin devant, le RN attend que la droite finisse de se disputer… la chaise.",
+   "shots": [
+    "rn_house",
+    "chair_tug"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Une primaire sans Philippe, ça sert à quelque chose ? Oui ou non ? Dis-le en commentaire.",
+   "shots": [
+    "q_face",
+    "end_card"
+   ],
+   "chip": null
+  }
+ ]
+}
