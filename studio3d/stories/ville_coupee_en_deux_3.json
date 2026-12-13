@@ -1,0 +1,109 @@
+{
+ "film": "film_mur3.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "baker_knob",
+ "caption": {
+  "color": "#f2ff4d",
+  "y": 1390,
+  "size": 92,
+  "stroke": 16
+ },
+ "thumb": {
+  "time": 3.0,
+  "lines": [
+   "FUMÉE NOIRE",
+   "POUR LE",
+   "FOUR"
+  ],
+  "hl": 1,
+  "top": 1020,
+  "arrow": [
+   960,
+   980,
+   720,
+   760
+  ],
+  "emoji": "⚫",
+  "emoji_pos": [
+   40,
+   760
+  ]
+ },
+ "beats": [
+  {
+   "say": "Partie 3. Dans la ville coupée en deux, plus personne n'a de pain : le four est pile sur la frontière, et pour l'allumer, il faut un accord.",
+   "shots": [
+    "queue3",
+    "baker_sad",
+    "oven_cold"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Alors on fait comme François Bayrou en 2025, pour les retraites : un conclave. On enferme tout le monde dans la boulangerie jusqu'à un accord.",
+   "shots": [
+    "lock_door",
+    "padlock_close",
+    "smoke_black"
+   ],
+   "chip": null
+  },
+  {
+   "say": "En 2025, ça avait mal fini : Force ouvrière part dès le premier jour, la CGT et le patronat des artisans en mars, et le 23 juin, c'est l'échec. Ça, c'est vrai.",
+   "shots": [
+    "conf_board",
+    "delegate_leave",
+    "mayorL_face",
+    "mayorR_face"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Plan B : une commission mixte paritaire. Sept d'un côté, sept de l'autre, comme les députés et les sénateurs.",
+   "shots": [
+    "cmp_board",
+    "cmp_wide",
+    "delL_face",
+    "delR_face"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Au Parlement, celle du budget 2026 avait échoué en une trentaine de minutes. Et le 9 décembre dernier, celle du budget 2027 aussi. Ici, record battu : trois minutes.",
+   "shots": [
+    "cmp26_board",
+    "cmp27_board",
+    "chrono_close",
+    "rec_board"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Alors le boulanger en a marre. Il fait comme le gouvernement avec le budget : un 49.3. Il tourne le bouton tout seul.",
+   "shots": [
+    "baker_mad",
+    "baker_knob",
+    "oven_on"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Le four s'allume, fumée blanche… et les deux maires crient au déni de démocratie.",
+   "shots": [
+    "smoke_white",
+    "mayors_shout",
+    "bread_back"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Quand personne ne s'entend, passer en force avec le 49.3 : utile, ou antidémocratique ? Dis-le en commentaire.",
+   "shots": [
+    "q_face",
+    "end_card"
+   ],
+   "chip": null
+  }
+ ]
+}

@@ -63,3 +63,4 @@ vrai_centralia
 ville_chocolatine_4
 ville_retailleau_3
 vrai_rjukan
+ville_coupee_en_deux_3
