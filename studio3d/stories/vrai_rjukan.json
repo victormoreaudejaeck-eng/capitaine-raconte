@@ -1,0 +1,101 @@
+{
+ "film": "film_rjukan.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "vrai_rj",
+ "caption": {
+  "color": "#ffffff",
+  "y": 1500,
+  "size": 76,
+  "stroke": 12
+ },
+ "thumb": {
+  "time": 3.0,
+  "lines": [
+   "DES MIROIRS GÉANTS",
+   "POUR VOIR LE SOLEIL",
+   "(ET C'EST VRAI)"
+  ],
+  "hl": 1,
+  "top": 1020,
+  "arrow": [
+   960,
+   980,
+   720,
+   760
+  ],
+  "emoji": "☀️",
+  "emoji_pos": [
+   40,
+   760
+  ]
+ },
+ "beats": [
+  {
+   "say": "Dans cette ville, le soleil disparaît six mois par an. Et c'est vrai.",
+   "shots": [
+    "valley_aerial",
+    "shade_square",
+    "look_up_face"
+   ]
+  },
+  {
+   "say": "Rjukan, en Norvège. Une ville construite au fond d'une vallée si étroite que, de septembre à mars, les montagnes cachent le soleil.",
+   "shots": [
+    "map_doc",
+    "valley_side",
+    "peaks_lit",
+    "cal_doc"
+   ]
+  },
+  {
+   "say": "En 1913 déjà, le fondateur de la ville, l'industriel Sam Eyde, rêve d'un miroir géant pour renvoyer la lumière en bas.",
+   "shots": [
+    "eyde_1913",
+    "eyde_face",
+    "sketch_close"
+   ]
+  },
+  {
+   "say": "Mais à l'époque, impossible de le construire. Alors, en 1928, son entreprise, Norsk Hydro, construit un téléphérique : pour voir le soleil, les habitants montent le chercher.",
+   "shots": [
+    "cable_wide",
+    "gondola_close",
+    "workers_sun",
+    "worker_face"
+   ]
+  },
+  {
+   "say": "Presque un siècle plus tard, en 2005, un artiste de la ville, Martin Andersen, relance l'idée.",
+   "shots": [
+    "artist_wide",
+    "artist_face"
+   ]
+  },
+  {
+   "say": "Fin octobre 2013, c'est fait : trois miroirs de dix-sept mètres carrés, à quatre cent cinquante mètres au-dessus de la place. Pilotés par ordinateur, ils suivent le soleil.",
+   "shots": [
+    "mirror_wide",
+    "mirror_close",
+    "mirror_doc",
+    "beam_wide"
+   ]
+  },
+  {
+   "say": "Et en plein hiver, une tache de soleil apparaît sur la place. Les habitants viennent s'y mettre au soleil.",
+   "shots": [
+    "patch_square",
+    "patch_face",
+    "kid_face",
+    "vrai_rj"
+   ]
+  },
+  {
+   "say": "Et toi : six mois sans soleil, tu tiendrais ? Dis-le en commentaire.",
+   "shots": [
+    "q_face",
+    "brand_rj"
+   ]
+  }
+ ]
+}
