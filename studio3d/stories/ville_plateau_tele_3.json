@@ -1,0 +1,116 @@
+{
+ "film": "film_plat3.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "chron_cut",
+ "caption": {
+  "color": "#f2ff4d",
+  "y": 1390,
+  "size": 92,
+  "stroke": 16
+ },
+ "thumb": {
+  "time": 2.5,
+  "lines": [
+   "LE PODCAST",
+   "VEUT SA CHAÎNE",
+   "SUR LA TNT"
+  ],
+  "hl": 1,
+  "top": 1020,
+  "arrow": [
+   960,
+   980,
+   720,
+   760
+  ],
+  "emoji": "📺",
+  "emoji_pos": [
+   40,
+   760
+  ]
+ },
+ "beats": [
+  {
+   "say": "Partie 3. Le podcast de la boulangerie fête son épisode 400. Prochaine étape : sa propre chaîne de télé.",
+   "shots": [
+    "pod_wide3",
+    "chron_face3",
+    "pod_board3"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Ça tombe bien. Le 8 octobre, l'Arcom a remis en jeu six fréquences de la TNT. Dossiers à déposer avant le 15 décembre, à midi.",
+   "shots": [
+    "aac_board",
+    "deadline_board",
+    "clock_close"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Onze heures cinquante-neuf. Les chroniqueurs déposent leur dossier : quatre mille pages, toutes sur la baguette.",
+   "shots": [
+    "run_dossier",
+    "dossier_close",
+    "arcom_desk",
+    "clerk_face"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Ils ne sont pas seuls : en 2024, pour quinze fréquences, l'Arcom avait auditionné vingt-cinq candidats.",
+   "shots": [
+    "queue_cands",
+    "cand_board"
+   ],
+   "chip": null
+  },
+  {
+   "say": "L'audition commence. Première question : le pluralisme. Depuis une décision du Conseil d'État de février 2024, on ne compte plus seulement le temps de parole des politiques, mais les points de vue de tous les intervenants.",
+   "shots": [
+    "panel_wide",
+    "panel_face",
+    "cand_face",
+    "ce_board"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Gros silence. Dans le podcast, tout le monde est pour la baguette bien cuite. Alors ils invitent en urgence un défenseur de la baguette pas cuite : moi.",
+   "shots": [
+    "stat_board",
+    "me_invited",
+    "me_board",
+    "me_talk"
+   ],
+   "chip": null
+  },
+  {
+   "say": "J'ouvre la bouche. Trois secondes plus tard, ils me coupent la parole. Par réflexe.",
+   "shots": [
+    "chron_cut",
+    "red_cut",
+    "me_shock3"
+   ],
+   "chip": null
+  },
+  {
+   "say": "La décision de l'Arcom ? Dans plusieurs mois. En attendant, le podcast enchaîne : épisode 401, « l'Arcom contre la baguette ».",
+   "shots": [
+    "pod_late3",
+    "smug_face3"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Une chaîne où tout le monde pense pareil : elle mérite une fréquence ? Dis-le en commentaire.",
+   "shots": [
+    "q_face",
+    "end_card"
+   ],
+   "chip": null
+  }
+ ]
+}
