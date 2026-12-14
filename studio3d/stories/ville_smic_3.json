@@ -1,0 +1,108 @@
+{
+ "film": "film_smic3.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "jo_page",
+ "caption": {
+  "color": "#f2ff4d",
+  "y": 1390,
+  "size": 92,
+  "stroke": 16
+ },
+ "thumb": {
+  "time": 2.0,
+  "lines": [
+   "SMIC",
+   "3 HAUSSES EN 1 AN",
+   "ET DE QUATRE ?"
+  ],
+  "hl": 1,
+  "top": 1020,
+  "arrow": [
+   960,
+   980,
+   720,
+   760
+  ],
+  "emoji": "⛺",
+  "emoji_pos": [
+   40,
+   760
+  ]
+ },
+ "beats": [
+  {
+   "say": "Partie 3. Dans cette ville, le SMIC augmente si souvent qu'on campe devant le Journal officiel.",
+   "shots": [
+    "jo_wide",
+    "me_tent",
+    "jo_sign"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Janvier 2026 : 12 euros 02 de l'heure. Juin : l'inflation dépasse 2 %, hausse automatique, 12 euros 31. Décembre : coup de pouce, 12 euros 51.",
+   "shots": [
+    "cal_jan",
+    "cal_jun",
+    "cal_dec",
+    "me_party3"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Trois hausses en un an. Notre héros attend la quatrième : celle du premier janvier, prévue chaque année par la loi. Toute la ville plante sa tente.",
+   "shots": [
+    "me_count",
+    "law_board",
+    "tent_queue"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Arrive le groupe d'experts sur le SMIC. Son avis : pas de coup de pouce. Et il voudrait revoir la formule de calcul.",
+   "shots": [
+    "experts_walk",
+    "expert_face",
+    "formula_board"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Gérard, lui, est payé juste au-dessus du SMIC. Le SMIC monte, son salaire ne bouge pas. Le voilà rattrapé : c'est le tassement des salaires.",
+   "shots": [
+    "gerard_face",
+    "gauge_race",
+    "gerard_caught"
+   ],
+   "chip": null
+  },
+  {
+   "say": "31 décembre, minuit. Notre héros ouvre enfin le Journal officiel.",
+   "shots": [
+    "fireworks3",
+    "me_open",
+    "jo_page"
+   ],
+   "chip": null
+  },
+  {
+   "say": "La hausse de janvier ? Il l'a déjà touchée : le coup de pouce de décembre l'avait avancée d'un mois. Son cadeau du Nouvel An, il l'avait ouvert à Noël.",
+   "shots": [
+    "me_shock3",
+    "gift_open",
+    "gift_board",
+    "me_sad3"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Coup de pouce au SMIC : il en faut plus, ou c'est déjà trop ? Dis-le en commentaire.",
+   "shots": [
+    "q_face",
+    "end_card"
+   ],
+   "chip": null
+  }
+ ]
+}
