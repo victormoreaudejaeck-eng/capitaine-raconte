@@ -1,0 +1,101 @@
+{
+ "film": "film_alert.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "vrai_al",
+ "caption": {
+  "color": "#ffffff",
+  "y": 1500,
+  "size": 76,
+  "stroke": 12
+ },
+ "thumb": {
+  "time": 3.0,
+  "lines": [
+   "0 HABITANT…",
+   "ET TOUJOURS DU MONDE",
+   "(ET C'EST VRAI)"
+  ],
+  "hl": 1,
+  "top": 1020,
+  "arrow": [
+   960,
+   980,
+   720,
+   760
+  ],
+  "emoji": "🧊",
+  "emoji_pos": [
+   40,
+   760
+  ]
+ },
+ "beats": [
+  {
+   "say": "Dans cette ville, le recensement compte zéro habitant… et pourtant, il y a toujours quelqu'un.",
+   "shots": [
+    "aerial_al",
+    "crew_walk",
+    "crew_face"
+   ]
+  },
+  {
+   "say": "Alert, au Canada. À 817 kilomètres du pôle Nord, c'est le lieu habité en permanence le plus au nord du monde. Ottawa ? À 4 151 kilomètres, dit le panneau.",
+   "shots": [
+    "map_doc",
+    "sign_wide",
+    "sign_close"
+   ]
+  },
+  {
+   "say": "Son nom vient d'un navire britannique, le HMS Alert, qui a passé l'hiver 1875 pris dans les glaces, à une dizaine de kilomètres de là.",
+   "shots": [
+    "ship_wide",
+    "sailor_face",
+    "ship_close"
+   ]
+  },
+  {
+   "say": "En 1950, on y installe une station météo. En 1958, elle devient une station militaire canadienne.",
+   "shots": [
+    "wx_1950",
+    "meteo_face",
+    "balloon_up",
+    "station_1958"
+   ]
+  },
+  {
+   "say": "Officiellement : zéro habitant. Mais sur place vivent quelques dizaines de militaires, de météorologues et de techniciens, relevés tous les six mois environ.",
+   "shots": [
+    "pop_doc",
+    "crew_group",
+    "crew_face2"
+   ]
+  },
+  {
+   "say": "D'octobre à février, le soleil ne se lève pas. Et en été, il ne se couche plus.",
+   "shots": [
+    "sun_doc",
+    "midnight_sun",
+    "sun_face"
+   ]
+  },
+  {
+   "say": "Aucune route ne mène à Alert. Deux fois par an, des avions font la navette depuis le Groenland, jour et nuit pendant deux semaines : plus d'un million de litres de carburant au printemps. Et c'est vrai.",
+   "shots": [
+    "plane_land",
+    "box_doc",
+    "drums_wide",
+    "crew_face3",
+    "vrai_al"
+   ]
+  },
+  {
+   "say": "Et toi : six mois à Alert, au bout du monde… tu signes ? Dis-le en commentaire.",
+   "shots": [
+    "q_face",
+    "brand_al"
+   ]
+  }
+ ]
+}

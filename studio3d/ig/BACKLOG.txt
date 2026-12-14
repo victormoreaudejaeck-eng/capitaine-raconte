@@ -65,3 +65,4 @@ ville_retailleau_3
 vrai_rjukan
 ville_coupee_en_deux_3
 ville_smic_3
+vrai_alert
