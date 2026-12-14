@@ -8,3 +8,4 @@ lusitania
 ville_chocolatine
 ville_retailleau
 vrai_longyearbyen
+ville_lfi_2
