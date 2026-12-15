@@ -1,0 +1,102 @@
+{
+ "film": "film_gib.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "vrai_gib",
+ "caption": {
+  "color": "#ffffff",
+  "y": 1500,
+  "size": 76,
+  "stroke": 12
+ },
+ "thumb": {
+  "time": 3.0,
+  "lines": [
+   "LA ROUTE",
+   "TRAVERSE LA PISTE",
+   "(ET C'EST VRAI)"
+  ],
+  "hl": 1,
+  "top": 1020,
+  "arrow": [
+   960,
+   980,
+   720,
+   760
+  ],
+  "emoji": "✈️",
+  "emoji_pos": [
+   40,
+   760
+  ]
+ },
+ "beats": [
+  {
+   "say": "Dans cette ville, pour aller en Espagne, il faut traverser… une piste d'aéroport. Et c'est vrai.",
+   "shots": [
+    "aerial_gib",
+    "road_wide",
+    "ped_face"
+   ]
+  },
+  {
+   "say": "Gibraltar : territoire britannique depuis 1713, au bout de l'Espagne. Moins de sept kilomètres carrés… dont un rocher géant.",
+   "shots": [
+    "map_doc",
+    "rock_wide",
+    "area_doc"
+   ]
+  },
+  {
+   "say": "Pas de place pour un aéroport. Alors, pendant la Seconde Guerre mondiale, les Britanniques creusent des tunnels dans le Rocher… et versent la roche dans la mer.",
+   "shots": [
+    "ww2_tunnel",
+    "worker_face",
+    "truck_dump",
+    "pier_sea"
+   ]
+  },
+  {
+   "say": "La piste s'allonge sur la baie : aujourd'hui, un tiers de ses 1,8 kilomètre avance dans la mer.",
+   "shots": [
+    "run_doc",
+    "sea_end"
+   ]
+  },
+  {
+   "say": "Mais la grande avenue vers la frontière coupe la piste en deux. À chaque avion : feu rouge, barrière, et tout le monde attend.",
+   "shots": [
+    "light_red",
+    "barrier_down",
+    "cars_wait",
+    "driver_face"
+   ]
+  },
+  {
+   "say": "L'avion se pose sous les yeux des passants. Puis la barrière se lève… et on traverse la piste.",
+   "shots": [
+    "jet_land",
+    "crowd_watch",
+    "barrier_up",
+    "cross_walk"
+   ]
+  },
+  {
+   "say": "Le 31 mars 2023, un tunnel ouvre enfin pour les voitures. Mais les piétons et les vélos, eux, traversent toujours la piste.",
+   "shots": [
+    "tunnel_doc",
+    "tunnel_cars",
+    "bike_cross",
+    "bike_face"
+   ]
+  },
+  {
+   "say": "Et toi : tu traverserais une piste d'atterrissage pour aller faire tes courses ? Dis-le en commentaire.",
+   "shots": [
+    "q_face",
+    "vrai_gib",
+    "brand_gib"
+   ]
+  }
+ ]
+}
