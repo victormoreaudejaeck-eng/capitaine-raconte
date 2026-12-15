@@ -1,0 +1,18 @@
+{
+ "film": "film_retr3.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "doyen_face",
+ "caption": {"color": "#f2ff4d", "y": 1390, "size": 92, "stroke": 16},
+ "thumb": {"time": 3.5, "lines": ["103 ANS", "IL VEUT UN", "RÉFÉRENDUM"], "hl": 2, "top": 1020, "arrow": [960, 980, 720, 760], "emoji": "🗳️", "emoji_pos": [40, 760]},
+ "beats": [
+  {"say": "Dans cette ville, le doyen a cent trois ans. Il en a assez d'attendre les candidats : il veut un référendum sur la retraite.", "shots": ["town_r3", "doyen_sign", "doyen_face", "mayor_laugh"], "chip": null},
+  {"say": "Le maire lui explique le RIP : un cinquième des parlementaires, plus un électeur sur dix. Près de cinq millions de signatures.", "shots": ["mayor_rip", "rip_board", "doyen_shock"], "chip": null},
+  {"say": "En 2023, la gauche a essayé deux fois contre la réforme. Le Conseil constitutionnel a rejeté les deux RIP, le 14 avril et le 3 mai.", "shots": ["court_wide", "judge_face", "stamp_rejet", "rej_board"], "chip": null},
+  {"say": "Le premier RIP de l'histoire, sur les aéroports de Paris, a récolté un million quatre-vingt-treize mille signatures. Il en fallait quatre virgule sept millions.", "shots": ["adp_board", "doyen_desk", "petition_close", "count_close"], "chip": null},
+  {"say": "Alors le doyen fait du porte-à-porte. Cent trois ans, quatre étages, pas d'ascenseur.", "shots": ["stairs_low", "stairs_climb", "doyen_tired", "door_knock", "door_close"], "chip": null},
+  {"say": "Pendant ce temps, l'âge légal reste gelé à soixante-deux ans et neuf mois, jusqu'en 2028.", "shots": ["law_board3", "mayor_shrug3"], "chip": null},
+  {"say": "Le dernier référendum national ? En 2005. Le doyen n'avait que quatre-vingt-deux ans.", "shots": ["urn_2005", "ref_board", "doyen_laugh"], "chip": null},
+  {"say": "Et toi : l'âge de la retraite, c'est au peuple de le décider par référendum ? Oui ou non ?", "shots": ["question_r3", "end_card"], "chip": null}
+ ]
+}
