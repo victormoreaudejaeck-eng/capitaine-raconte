@@ -1,0 +1,111 @@
+{
+ "film": "film_q4933.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "stamp_rise",
+ "caption": {
+  "color": "#f2ff4d",
+  "y": 1390,
+  "size": 92,
+  "stroke": 16
+ },
+ "thumb": {
+  "time": 3.0,
+  "lines": [
+   "ON ENTERRE",
+   "LE 49.3…",
+   "POUR DE BON ?"
+  ],
+  "hl": 0,
+  "top": 1020,
+  "arrow": [
+   960,
+   980,
+   720,
+   760
+  ],
+  "emoji": "⚰️",
+  "emoji_pos": [
+   40,
+   760
+  ]
+ },
+ "beats": [
+  {
+   "say": "Partie 3. Dans cette ville, le maire jure qu'il va enterrer le tampon 49.3. Pour de bon. Avec cercueil et fanfare.",
+   "shots": [
+    "cem_wide",
+    "mayor_vow",
+    "coffin_close",
+    "grave_lower"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Juré, comme Sébastien Lecornu début octobre 2025 : plus de 49.3. En janvier 2026, pour le budget, il l'a dégainé trois fois.",
+   "shots": [
+    "lec_board",
+    "jan_board",
+    "doubt_face",
+    "tomb_close"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Pour se rassurer, la ville relit la Constitution. Depuis 2008 : un seul 49.3 par session… sauf pour les budgets.",
+   "shots": [
+    "book_read",
+    "rule_board",
+    "me_shock"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Le maire sourit. Dès demain, tout s'appelle « budget ». Le budget cantine. Le budget des rues.",
+   "shots": [
+    "mayor_grin",
+    "canteen_sign",
+    "street_sign"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Alors un élu propose la censure constructive, à l'allemande : pour renverser le maire, il faut nommer son remplaçant. Le MoDem l'a proposée cet automne à l'Assemblée. Résultat : quatorze candidats, zéro accord.",
+   "shots": [
+    "elu_propose",
+    "cc_board",
+    "cc_face",
+    "cands_wide",
+    "cand_face"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Et l'opposition qui jure de tout bloquer ? Elle ne censure pas. Comme le RN, qui a refusé de censurer le budget de la Sécu en décembre.",
+   "shots": [
+    "opp_wide",
+    "opp_face",
+    "rn_board"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Car le 8 décembre 2026, pour le budget 2027, le 49.3 est revenu. La nuit, le maire retourne au cimetière… avec une pelle.",
+   "shots": [
+    "dec_board",
+    "night_walk",
+    "dig_close",
+    "stamp_rise"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Et toi : faut-il supprimer le 49.3 pour de bon, même si plus aucun budget ne passe ? Dis-le en commentaire.",
+   "shots": [
+    "q_face",
+    "end_card"
+   ],
+   "chip": null
+  }
+ ]
+}
