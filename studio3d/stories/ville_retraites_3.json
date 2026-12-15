@@ -4,7 +4,7 @@
  "title2": "",
  "resolve_shot": "doyen_face",
  "caption": {"color": "#f2ff4d", "y": 1390, "size": 92, "stroke": 16},
- "thumb": {"time": 3.5, "lines": ["103 ANS", "IL VEUT UN", "RÉFÉRENDUM"], "hl": 2, "top": 1020, "arrow": [960, 980, 720, 760], "emoji": "🗳️", "emoji_pos": [40, 760]},
+ "thumb": {"time": 5.0, "lines": ["103 ANS", "IL VEUT UN", "RÉFÉRENDUM"], "hl": 2, "top": 1020, "arrow": [960, 980, 720, 760], "emoji": "🗳️", "emoji_pos": [40, 760]},
  "beats": [
   {"say": "Dans cette ville, le doyen a cent trois ans. Il en a assez d'attendre les candidats : il veut un référendum sur la retraite.", "shots": ["town_r3", "doyen_sign", "doyen_face", "mayor_laugh"], "chip": null},
   {"say": "Le maire lui explique le RIP : un cinquième des parlementaires, plus un électeur sur dix. Près de cinq millions de signatures.", "shots": ["mayor_rip", "rip_board", "doyen_shock"], "chip": null},
