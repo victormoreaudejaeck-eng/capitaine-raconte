@@ -1,0 +1,101 @@
+{
+ "film": "film_kol.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "vrai_kol",
+ "caption": {
+  "color": "#ffffff",
+  "y": 1500,
+  "size": 76,
+  "stroke": 12
+ },
+ "thumb": {
+  "time": 3.0,
+  "lines": [
+   "LE SABLE",
+   "A AVALÉ LA VILLE",
+   "(ET C'EST VRAI)"
+  ],
+  "hl": 1,
+  "top": 1020,
+  "arrow": [
+   960,
+   980,
+   720,
+   760
+  ],
+  "emoji": "🏜️",
+  "emoji_pos": [
+   40,
+   760
+  ]
+ },
+ "beats": [
+  {
+   "say": "Dans cette ville, le sable est entré dans les maisons… jusqu'à remplir les chambres. Et c'est vrai.",
+   "shots": [
+    "aerial_kol",
+    "sand_room",
+    "visitor_face"
+   ]
+  },
+  {
+   "say": "Kolmanskop, en Namibie, en plein désert du Namib. En avril 1908, un ouvrier du chemin de fer, Zacharias Lewala, ramasse une pierre qui brille… un diamant.",
+   "shots": [
+    "map_doc",
+    "rail_wide",
+    "lewala_face",
+    "diamond_close"
+   ]
+  },
+  {
+   "say": "Il la montre à son chef, August Stauch. Et c'est la ruée vers le diamant.",
+   "shots": [
+    "stauch_face",
+    "find_doc",
+    "rush_dig"
+   ]
+  },
+  {
+   "say": "Au milieu du sable, une petite ville à l'allemande sort de terre : école, boulangerie, salle de bal, théâtre, piste de quilles… et un hôpital équipé de rayons X.",
+   "shots": [
+    "town_wide",
+    "kasino",
+    "town_doc",
+    "nurse_face"
+   ]
+  },
+  {
+   "say": "Dans les années 1920, plus de mille habitants. Une usine fabrique même de la glace : un bloc livré chaque jour dans chaque maison.",
+   "shots": [
+    "peak_doc",
+    "ice_deliver",
+    "kid_face"
+   ]
+  },
+  {
+   "say": "Mais en 1928, on trouve des diamants bien plus riches plus au sud. Les habitants partent un à un. En 1956, les derniers s'en vont.",
+   "shots": [
+    "end_doc",
+    "train_leave",
+    "empty_street"
+   ]
+  },
+  {
+   "say": "Depuis, le désert reprend tout : le sable passe les portes et remplit les pièces. Aujourd'hui, on la visite… avec un permis.",
+   "shots": [
+    "dune_door",
+    "sand_room2",
+    "tourist_walk"
+   ]
+  },
+  {
+   "say": "Et toi : tu dormirais une nuit dans une maison remplie de sable ? Dis-le en commentaire.",
+   "shots": [
+    "q_face",
+    "vrai_kol",
+    "brand_kol"
+   ]
+  }
+ ]
+}
