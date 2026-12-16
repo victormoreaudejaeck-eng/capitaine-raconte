@@ -1,0 +1,105 @@
+{
+ "film": "film_dub3.html",
+ "title1": "",
+ "title2": "",
+ "caption": {
+  "color": "#f2ff4d",
+  "y": 1390,
+  "size": 92,
+  "stroke": 16
+ },
+ "thumb": {
+  "time": 4.0,
+  "lines": [
+   "LE MAIRE REVIENT",
+   "LA VILLE N'EN VEUT PLUS",
+   "(ELLE SE GÈRE SEULE)"
+  ],
+  "hl": 1,
+  "top": 1020,
+  "arrow": [
+   960,
+   980,
+   720,
+   760
+  ],
+  "emoji": "😎",
+  "emoji_pos": [
+   40,
+   760
+  ]
+ },
+ "beats": [
+  {
+   "say": "Dans cette ville, le maire-influenceur revient de Dubaï. Bronzé, valise dorée… c'est bientôt les élections.",
+   "shots": [
+    "town_d3",
+    "jet_back",
+    "mayor_back",
+    "mayor_face3"
+   ]
+  },
+  {
+   "say": "Surprise : pendant son absence, la ville s'est gérée toute seule. Le boulanger, l'infirmière et l'éboueur ont monté un « conseil des métiers ».",
+   "shots": [
+    "council_wide",
+    "mayor_shock",
+    "baker_face3"
+   ]
+  },
+  {
+   "say": "Et ce n'est pas si fou : depuis une loi de 2002, les villes de plus de 80 000 habitants doivent avoir des conseils de quartier.",
+   "shots": [
+    "law02_board",
+    "nurse_face3"
+   ]
+  },
+  {
+   "say": "À Paris, depuis 2014, 5 % du budget d'investissement sont décidés par les habitants. C'est le budget participatif.",
+   "shots": [
+    "bp_board",
+    "citizens_vote",
+    "voter_face"
+   ]
+  },
+  {
+   "say": "Alors le maire lance sa campagne : affiches, filtres, live depuis le balcon. Trois spectateurs.",
+   "shots": [
+    "poster_mayor",
+    "live_phone",
+    "mayor_sad3"
+   ]
+  },
+  {
+   "say": "Il faut dire qu'aux municipales de mars 2026, près de 43 % des électeurs ne sont pas allés voter.",
+   "shots": [
+    "abst_board",
+    "empty_booths",
+    "citizen_shrug"
+   ]
+  },
+  {
+   "say": "Il propose un deal : il reste maire, et le conseil fait tout le travail. Réponse du conseil : non merci.",
+   "shots": [
+    "mayor_deal",
+    "council_no",
+    "binman_face3"
+   ]
+  },
+  {
+   "say": "Le maire réfléchit… et lance une nouvelle formation.",
+   "shots": [
+    "mayor_think",
+    "course3_board"
+   ]
+  },
+  {
+   "say": "Et toi : une ville gérée par ceux qui la font tourner… tu votes pour, ou c'est le chaos ? Dis-le en commentaire.",
+   "shots": [
+    "question_d3",
+    "end_card"
+   ]
+  }
+ ],
+ "resolve_shot": "council_no"
+}
