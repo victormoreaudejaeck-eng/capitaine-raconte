@@ -10,3 +10,4 @@ ville_retailleau
 vrai_longyearbyen
 ville_lfi_2
 ville_plateau_tele
+ville_coupee_en_deux
