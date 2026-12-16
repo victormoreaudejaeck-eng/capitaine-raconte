@@ -1,0 +1,18 @@
+{
+ "film": "film_imp3.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "rich_face3",
+ "caption": {"color": "#f2ff4d", "y": 1390, "size": 92, "stroke": 16},
+ "thumb": {"time": 9.0, "lines": ["LES MILLIARDAIRES", "VEULENT REVENIR", "SANS PAYER"], "hl": 2, "top": 1020, "arrow": [960, 980, 720, 760], "emoji": "🧳", "emoji_pos": [40, 760]},
+ "beats": [
+  {"say": "Dans la ville d'à côté, les milliardaires ne paient plus d'impôts. Mais plus d'école, plus de boulangerie, et des nids-de-poule partout.", "shots": ["town_i3", "school_shut", "bakery_shut", "hole_car", "rich_bench"], "chip": null},
+  {"say": "Alors ils veulent revenir. Sans payer, évidemment.", "shots": ["rich_face3", "truck_back"], "chip": null},
+  {"say": "Et en vrai, ça arrive : depuis la fin de l'ISF en 2018, plus de foyers à l'IFI reviennent en France qu'ils n'en partent. Trois cent quatre-vingts retours par an, contre deux cent soixante départs.", "shots": ["welcome_back", "board_ifi", "me_shock3"], "chip": null},
+  {"say": "Le maire en profite : il veut remettre un impôt sur la fortune. Panique chez les milliardaires.", "shots": ["mayor_isf", "board_isf", "citizens_cheer", "rich_panic"], "chip": null},
+  {"say": "Sauf que d'après le Conseil d'analyse économique, une hausse d'impôt sur les plus riches n'en ferait partir qu'entre zéro virgule zéro deux et zéro virgule vingt-trois pour cent.", "shots": ["board_cae", "rich_doubt", "mayor_smile3"], "chip": null},
+  {"say": "Contre-proposition : pas d'impôt, mais un don. Ils offrent la nouvelle boulangerie… avec soixante-six pour cent de réduction d'impôt.", "shots": ["rich_check", "check_close", "board_don"], "chip": null},
+  {"say": "Résultat : leur nom en lettres d'or sur la vitrine. Et les deux tiers, c'est l'État qui paie. Donc moi.", "shots": ["bakery_gold", "rich_proud", "taxman_me", "me_face3"], "chip": null},
+  {"say": "Et toi : les milliardaires qui reviennent, tapis rouge… ou facture ? Dis-le en commentaire.", "shots": ["carpet_q", "end_card"], "chip": null}
+ ]
+}
