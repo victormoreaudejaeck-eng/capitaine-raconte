@@ -49,3 +49,4 @@
 2026-12-16 ville_dubai_2
 2026-12-17 ville_hidalgo_velo_2
 2026-12-17 vrai_point_roberts
+2026-12-17 ville_bayrou_centre_2
