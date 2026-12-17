@@ -1,0 +1,18 @@
+{
+ "film": "film_oym.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "tourist_photo",
+ "caption": {"color": "#ffffff", "y": 1500, "size": 76, "stroke": 12},
+ "thumb": {"time": 2.0, "lines": ["−67,7 °C", "ET L'ÉCOLE EST OUVERTE", "(ET C'EST VRAI)"], "hl": 1, "top": 1020, "arrow": [960, 980, 720, 760], "emoji": "🥶", "emoji_pos": [40, 760]},
+ "beats": [
+  {"say": "Dans cette ville, il fait si froid que les cils gèlent dehors. Et c'est vrai.", "shots": ["aerial_oym", "lashes_face", "breath_street"]},
+  {"say": "Oïmiakon, en Iakoutie, au fin fond de la Sibérie. Environ cinq cents habitants, dans ce qu'on présente souvent comme le village habité le plus froid du monde.", "shots": ["map_doc", "village_wide", "elder_face"]},
+  {"say": "Le 6 février 1933, la station météo d'Oïmiakon relève moins soixante-sept virgule sept degrés.", "shots": ["station_wide", "thermo_close", "record_doc"]},
+  {"say": "En hiver, il fait autour de moins cinquante. Alors beaucoup laissent tourner le moteur de leur voiture toute la journée… sinon, il gèle.", "shots": ["winter_doc", "car_running", "driver_face"]},
+  {"say": "Et l'école ? Elle ne ferme que vers moins cinquante-deux. À moins quarante… on y va.", "shots": ["school_ext", "kids_walk", "kid_face", "school_doc"]},
+  {"say": "Le plus drôle ? Oïmiakon voudrait dire « l'eau qui ne gèle pas », à cause d'une source chaude où les éleveurs menaient boire leurs rennes.", "shots": ["name_doc", "spring", "reindeer", "herder_face"]},
+  {"say": "Aujourd'hui, des touristes viennent exprès pour sentir ce froid… et repartir avec la photo.", "shots": ["tourist_photo", "tourist_face"]},
+  {"say": "Et toi : tu irais à l'école à moins cinquante ? Dis-le en commentaire.", "shots": ["q_face", "vrai_oym", "brand_oym"]}
+ ]
+}
