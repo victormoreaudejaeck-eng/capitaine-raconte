@@ -1,0 +1,113 @@
+{
+ "film": "film_bc3.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "seesaw_tip",
+ "caption": {
+  "color": "#f2ff4d",
+  "y": 1390,
+  "size": 92,
+  "stroke": 16
+ },
+ "thumb": {
+  "time": 10.3,
+  "lines": [
+   "IL CHERCHE UNE VILLE",
+   "PILE AU CENTRE",
+   "(INTROUVABLE)"
+  ],
+  "hl": 1,
+  "top": 1020,
+  "arrow": [
+   960,
+   980,
+   720,
+   760
+  ],
+  "emoji": "⚖️",
+  "emoji_pos": [
+   40,
+   760
+  ]
+ },
+ "beats": [
+  {
+   "say": "Dans cette ville, l'ancien maire du centre a perdu sa mairie. Alors il cherche une nouvelle ville… qui veut bien de lui.",
+   "shots": [
+    "road_bc3",
+    "mayor_walk3",
+    "mayor_face3"
+   ]
+  },
+  {
+   "say": "Première ville : tout penche à gauche. Il repart.",
+   "shots": [
+    "town_left",
+    "mayor_tilt_l"
+   ]
+  },
+  {
+   "say": "Deuxième ville : tout penche à droite. Il repart aussi.",
+   "shots": [
+    "town_right",
+    "mayor_tilt_r"
+   ]
+  },
+  {
+   "say": "Lui, il veut une ville bien droite, pile au milieu. Il la trouve… mais il n'y a personne.",
+   "shots": [
+    "flat_field",
+    "mayor_alone",
+    "field_aerial"
+   ]
+  },
+  {
+   "say": "Alors il a une idée : une grande primaire. Comme Bayrou cet été, qui voulait une primaire de tous ceux qui rejettent les extrêmes, fin janvier ou début février.",
+   "shots": [
+    "mayor_idea",
+    "primaire_board",
+    "citizens_look",
+    "board_crowd"
+   ]
+  },
+  {
+   "say": "Il cite même des noms : Cazeneuve, Barnier, Bertrand, Le Maire, Baroin, Braun-Pivet… Et il pense à Thierry Breton.",
+   "shots": [
+    "names_board",
+    "names_close",
+    "mayor_proud"
+   ]
+  },
+  {
+   "say": "Breton se dit « très honoré »… mais il ne sera pas candidat.",
+   "shots": [
+    "letter_read",
+    "letter_close",
+    "mayor_sad3"
+   ]
+  },
+  {
+   "say": "Le 13 décembre, sur LCI, il promet : son candidat, ce sera « d'ici quelques semaines ».",
+   "shots": [
+    "tv_room",
+    "tv_close",
+    "viewer_face"
+   ]
+  },
+  {
+   "say": "En attendant, il s'assoit pile au centre… et ça penche quand même.",
+   "shots": [
+    "seesaw_wide",
+    "seesaw_close",
+    "seesaw_tip"
+   ]
+  },
+  {
+   "say": "Et toi : une grande primaire contre les extrêmes en 2027… bonne idée ou pas ? Dis-le en commentaire.",
+   "shots": [
+    "question_bc3",
+    "end_card"
+   ]
+  }
+ ]
+}
