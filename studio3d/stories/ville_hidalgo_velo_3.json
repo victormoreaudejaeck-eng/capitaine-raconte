@@ -1,0 +1,106 @@
+{
+ "film": "film_velo3.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "crowd_cheer",
+ "caption": {
+  "color": "#f2ff4d",
+  "y": 1390,
+  "size": 92,
+  "stroke": 16
+ },
+ "thumb": {
+  "time": 4.0,
+  "lines": [
+   "VOITURES À PÉDALES",
+   "CONTRE VÉLOS",
+   "(LA COURSE)"
+  ],
+  "hl": 1,
+  "top": 1020,
+  "arrow": [
+   960,
+   980,
+   720,
+   760
+  ],
+  "emoji": "🏁",
+  "emoji_pos": [
+   40,
+   760
+  ]
+ },
+ "beats": [
+  {
+   "say": "Dans cette ville, le RN revient avec sa loi pour supprimer les zones à faibles émissions. Objectif : rendre la rue au vieux diesel.",
+   "shots": [
+    "town_v3",
+    "loi_board",
+    "deputy_face3"
+   ]
+  },
+  {
+   "say": "Petit rappel : en mai 2026, le Conseil constitutionnel avait déjà censuré la suppression. Elle n'avait rien à faire dans cette loi.",
+   "shots": [
+    "cc_board3",
+    "deputy_grr"
+   ]
+  },
+  {
+   "say": "Le 8 octobre, deuxième essai, pendant la journée réservée au RN à l'Assemblée. Amendements, suspensions de séance… minuit sonne : pas de vote.",
+   "shots": [
+    "hemi_v3",
+    "niche_board",
+    "clock_mid",
+    "deputy_shock3"
+   ]
+  },
+  {
+   "say": "Alors la ville tranche à sa façon : une course. Voitures à pédales contre vélos.",
+   "shots": [
+    "race_line",
+    "race_start",
+    "pcar_face3"
+   ]
+  },
+  {
+   "say": "Les voitures à pédales partent fort… puis bouchonnent au premier carrefour.",
+   "shots": [
+    "pjam3",
+    "pjam_aerial3",
+    "sweat_face3"
+   ]
+  },
+  {
+   "say": "Les vélos, eux, filent sur la piste. Comme à Paris, où le nouveau plan vélo promet cent quarante kilomètres de pistes en plus d'ici 2032.",
+   "shots": [
+    "bikes_pass",
+    "plan_board",
+    "rider_face3",
+    "bike_lane_aerial"
+   ]
+  },
+  {
+   "say": "Arrivée : les vélos gagnent. Et devant tout le monde ? Le vieux diesel… sur son vélo.",
+   "shots": [
+    "finish_bikes",
+    "driver_win",
+    "crowd_cheer"
+   ]
+  },
+  {
+   "say": "Le député RN conteste et demande un recomptage. Au chronomètre.",
+   "shots": [
+    "deputy_recount",
+    "watch_close"
+   ]
+  },
+  {
+   "say": "Et toi : en ville, priorité au vélo… ou à la voiture ? Dis-le en commentaire.",
+   "shots": [
+    "question_v3",
+    "end_card"
+   ]
+  }
+ ]
+}
