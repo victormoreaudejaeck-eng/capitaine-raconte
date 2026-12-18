@@ -1,0 +1,17 @@
+{
+ "film": "film_mac3.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "coin_edge",
+ "caption": {"color": "#f2ff4d", "y": 1390, "size": 92, "stroke": 16},
+ "thumb": {"time": 6.2, "lines": ["DEUX HÉRITIERS", "AUCUN NE SE RETIRE", "(ALORS : PILE OU FACE)"], "hl": 1, "top": 1020, "arrow": [960, 980, 720, 760], "emoji": "🪙", "emoji_pos": [40, 760]},
+ "beats": [
+  {"say": "Dans cette ville, les deux héritiers du maire « en même temps » doivent décider qui se retire. Problème : aucun des deux ne veut.", "shots": ["town_m3", "heirs_face_off", "old_face3", "young_face3"]},
+  {"say": "Alors on organise un grand dîner pour trancher. Comme chez Gérard Larcher, le 30 novembre, avec Philippe, Attal, Retailleau et Lisnard.", "shots": ["dinner_sign", "dinner_wide", "dinner_guests"]},
+  {"say": "Le bilan, selon Bruno Retailleau : « un dîner qui n'a débouché sur rien du tout ».", "shots": ["plates_close", "quote_retailleau", "guest_face"]},
+  {"say": "Le jeune veut une primaire. L'ancien n'en veut pas. Et le 2 décembre, Attal prévient : sans Édouard Philippe… pas de primaire.", "shots": ["primary_board", "old_no", "young_shrug", "quote_attal"]},
+  {"say": "Le 14 décembre, il en prend acte : pour lui, « les ego ont tué la primaire ». Et il reste candidat.", "shots": ["ego_balloons", "urn_squash", "ego_close", "young_stays"]},
+  {"say": "Alors la ville tente le pile ou face. La pièce tourne… et retombe sur la tranche. En même temps.", "shots": ["coin_flip", "coin_air", "coin_edge", "heirs_shock3"]},
+  {"say": "Et toi : pour départager les héritiers, une primaire… ou chacun tente sa chance au premier tour ? Dis-le en commentaire.", "shots": ["question_m3", "end_card"]}
+ ]
+}

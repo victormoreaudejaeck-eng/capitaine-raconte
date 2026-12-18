@@ -76,3 +76,4 @@ ville_dubai_3
 ville_hidalgo_velo_3
 vrai_oymyakon
 ville_bayrou_centre_3
+ville_macron_3
