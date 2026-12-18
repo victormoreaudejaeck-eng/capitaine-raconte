@@ -1,0 +1,93 @@
+{
+ "film": "film_eco3.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "future",
+ "caption": {
+  "color": "#f2ff4d",
+  "y": 1390,
+  "size": 92,
+  "stroke": 16
+ },
+ "thumb": {
+  "time": 9.6,
+  "lines": [
+   "LEUR SAPIN DE NOËL",
+   "FAIT 80 CM",
+   "(MAIS IL EST VIVANT)"
+  ],
+  "hl": 1,
+  "top": 1020,
+  "arrow": [
+   960,
+   980,
+   720,
+   760
+  ],
+  "emoji": "🌱",
+  "emoji_pos": [
+   40,
+   760
+  ]
+ },
+ "beats": [
+  {
+   "say": "Dans la ville écolo, les enfants et le Père Noël sont partis voir le grand sapin d'à côté. Alors la ville contre-attaque.",
+   "shots": [
+    "eco_empty",
+    "gate_both",
+    "ecomayor_face3",
+    "mayor_plan"
+   ]
+  },
+  {
+   "say": "Son arme secrète : un sapin vivant… en pot. Quatre-vingts centimètres.",
+   "shots": [
+    "pot_reveal",
+    "pot_close",
+    "citizen_face3"
+   ]
+  },
+  {
+   "say": "En face, comme à Bordeaux, le grand sapin de Corrèze s'est allumé le 4 décembre. Avec une patinoire au pied de la cathédrale.",
+   "shots": [
+    "big_tree_lit",
+    "rink_wide",
+    "skater_face",
+    "kids_rink"
+   ]
+  },
+  {
+   "say": "Alors la ville écolo organise une fête de quartier : soupe de potiron, chorale… et le petit sapin au milieu.",
+   "shots": [
+    "party_wide",
+    "soup_close",
+    "choir",
+    "pot_center"
+   ]
+  },
+  {
+   "say": "Argument choc : après les fêtes, on le replante. Et dans trente ans, il sera aussi grand que celui d'à côté.",
+   "shots": [
+    "replant_board",
+    "growth",
+    "ecomayor_proud"
+   ]
+  },
+  {
+   "say": "Les enfants font le calcul : dans trente ans, ils seront parents.",
+   "shots": [
+    "kids_calc",
+    "future",
+    "future_face"
+   ]
+  },
+  {
+   "say": "Et toi : pour Noël, sapin coupé… ou sapin en pot ? Dis-le en commentaire.",
+   "shots": [
+    "question_e3",
+    "end_card"
+   ]
+  }
+ ]
+}
