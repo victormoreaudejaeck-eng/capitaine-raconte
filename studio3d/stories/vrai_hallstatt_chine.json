@@ -1,0 +1,18 @@
+{
+ "film": "film_hal.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "tourists_orig",
+ "caption": {"color": "#ffffff", "y": 1500, "size": 76, "stroke": 12},
+ "thumb": {"time": 2.0, "lines": ["ILS ONT COPIÉ", "TOUT LE VILLAGE", "(ET C'EST VRAI)"], "hl": 1, "top": 1020, "arrow": [960, 980, 720, 760], "emoji": "🏔️", "emoji_pos": [40, 760]},
+ "beats": [
+  {"say": "Dans cette ville, il y a la copie exacte d'un village autrichien… en Chine. Et c'est vrai.", "shots": ["aerial_copy", "sign_copy", "tourist_face"]},
+  {"say": "L'original, c'est Hallstatt : un village au bord d'un lac, dans les Alpes autrichiennes, classé par l'UNESCO. Moins de mille habitants.", "shots": ["map_doc", "aerial_orig", "church_lake", "resident_face"]},
+  {"say": "En juin 2011, les habitants découvrent la nouvelle : un promoteur chinois est en train de copier leur village.", "shots": ["news_doc", "residents_read", "resident_shock"]},
+  {"say": "Le maire, Alexander Scheutz, est surpris : pour lui, une culture de plusieurs siècles, ça ne se copie pas.", "shots": ["mayor_face", "mayor_square"]},
+  {"say": "Pourtant, à Boluo, près de Huizhou, dans le sud de la Chine, tout est là : le lac, l'église, la place, les maisons colorées.", "shots": ["copy_wide", "copy_church", "copy_houses"]},
+  {"say": "En juin 2012, la copie est inaugurée. Et le maire fait le voyage : il signe un accord d'échange culturel… et se dit très fier.", "shots": ["open_doc", "ribbon", "mayor_proud", "accord_close"]},
+  {"say": "Depuis, de plus en plus de touristes chinois viennent visiter… l'original.", "shots": ["tourists_orig", "tourist_selfie"]},
+  {"say": "Et toi : tu irais visiter la copie… ou seulement l'original ? Dis-le en commentaire.", "shots": ["q_face", "vrai_hal", "brand_hal"]}
+ ]
+}
