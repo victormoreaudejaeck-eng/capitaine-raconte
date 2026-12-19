@@ -79,3 +79,4 @@ ville_bayrou_centre_3
 ville_macron_3
 vrai_hallstatt_chine
 ville_ecolo_velo_3
+ville_glucksmann_4
