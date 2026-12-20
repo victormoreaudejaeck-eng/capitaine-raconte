@@ -19,6 +19,8 @@ const SHOTS = {
   // 4 — le voisin refuse
   no_prim(t, p){ L0(noPrim, nextMayorL); noPrim.position.set(0, 5.6, -2); place(nextMayorL, 3.4, 0, -.4, 'angry'); nextMayorL.userData.armR.rotation.x = -1.6; cam(V(.3, 4.8, 15 - p * .6), V(0, 4.6, -2), 42); sunFollow(V(0, 0, 0)); return {chipOverride: '🙅 COMME ÉDOUARD PHILIPPE'}; },
   next_face(t, p){ L0(nextMayorL); closeL(nextMayorL, t, p, 'angry'); nextMayorL.userData.armR.rotation.x = -1.6; nextMayorL.userData.armR.rotation.z = Math.sin(t * 8) * .3; return {bubble: 'PAS DE PRIMAIRE !'}; },
+  next_smug(t, p){ L0(nextMayorL, centreMayorL); place(nextMayorL, -1.1, 0, .2, 'smug'); place(centreMayorL, 1.1, .3, -.2, 'side'); nextMayorL.userData.armL.rotation.x = -1.2; cam(V(0, 3.8, 8.4 - p * .4), V(0, 3.2, 0), 40); sunFollow(V(0, 0, 0)); return {bubble: 'JE DÉCIDERAI EN FÉVRIER'}; },
+  elder_sad(t, p){ L0(elderL); closeL(elderL, t, p, 'scared'); return {bubble: 'DESSERT, QUELQU\'UN ?'}; },
   // 5 — rien du tout
   empty_plates(t, p){ const ds = [nextMayorL, M1, elderL, lrMayors[1], centreMayorL]; L0(l3Table, ...ds); l3Table.position.set(0, 0, -1); ds.forEach((d, i) => { place(d, -4 + i * 2, -3.2, 0, 'side'); sitL(d); }); cam(V(.4, 3.8, 3.8 - p * .3), V(0, 2.6, -1.6), 40); sunFollow(V(0, 0, -2)); return {stamp: 'RIEN DU TOUT'}; },
   quote_ret3(t, p){ L0(quoteRetL); quoteRetL.position.set(0, 5.6, -2); cam(V(0, 5.4, 15 - p * .6), V(0, 5.4, -2), 40); sunFollow(V(0, 0, 0)); return {}; },

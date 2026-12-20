@@ -3,16 +3,92 @@
  "title1": "",
  "title2": "",
  "resolve_shot": "rn_wait",
- "caption": {"color": "#f2ff4d", "y": 1390, "size": 92, "stroke": 16},
- "thumb": {"time": 2.5, "lines": ["3 CANDIDATS", "1 SEUL FAUTEUIL", "(ET LE RN ATTEND)"], "hl": 1, "top": 1020, "arrow": [960, 980, 720, 760], "emoji": "🪑", "emoji_pos": [40, 760]},
+ "caption": {
+  "color": "#f2ff4d",
+  "y": 1390,
+  "size": 92,
+  "stroke": 16
+ },
+ "thumb": {
+  "time": 2.5,
+  "lines": [
+   "3 CANDIDATS",
+   "1 SEUL FAUTEUIL",
+   "(ET LE RN ATTEND)"
+  ],
+  "hl": 1,
+  "top": 1020,
+  "arrow": [
+   960,
+   980,
+   720,
+   760
+  ],
+  "emoji": "🪑",
+  "emoji_pos": [
+   40,
+   760
+  ]
+ },
  "beats": [
-  {"say": "Dans la ville LR, toujours pas de candidat unique. Et voilà que la ville d'à côté et la ville centriste veulent aussi le fauteuil.", "shots": ["town_lr3", "m1_face3", "rivals"]},
-  {"say": "Alors le doyen les invite à dîner. Comme Gérard Larcher, le 30 novembre, avec Retailleau, Philippe, Attal et Lisnard.", "shots": ["dinner_l3", "elder_host"]},
-  {"say": "Le maire LR propose une primaire en deux tours, les 31 janvier et 7 février. Comme Bruno Retailleau.", "shots": ["cal_ret", "m1_happy"]},
-  {"say": "Le maire d'à côté refuse : c'est le seul à ne pas vouloir de primaire. Comme Édouard Philippe.", "shots": ["no_prim", "next_face"]},
-  {"say": "Bilan, selon Retailleau : « un dîner qui n'a débouché sur rien du tout ».", "shots": ["empty_plates", "quote_ret3"]},
-  {"say": "Plan B : un grand débat en janvier… mais sans vote à la fin.", "shots": ["debate_board", "debate_wide"]},
-  {"say": "Pendant ce temps, à l'entrée de la ville, le candidat du RN attend. Il a même pris une chaise.", "shots": ["rn_wait", "rn_face"]},
-  {"say": "Et toi : la droite et le centre, une primaire… ou chacun pour soi ? Dis-le en commentaire.", "shots": ["question_lr3", "end_card"]}
+  {
+   "say": "Dans la ville LR, toujours pas de candidat unique. Et voilà que la ville d'à côté et la ville centriste veulent aussi le fauteuil.",
+   "shots": [
+    "town_lr3",
+    "m1_face3",
+    "rivals"
+   ]
+  },
+  {
+   "say": "Alors le doyen les invite à dîner. Comme Gérard Larcher, le 30 novembre, avec Retailleau, Philippe, Attal et Lisnard.",
+   "shots": [
+    "dinner_l3",
+    "elder_host"
+   ]
+  },
+  {
+   "say": "Le maire LR propose une primaire en deux tours, les 31 janvier et 7 février. Comme Bruno Retailleau.",
+   "shots": [
+    "cal_ret",
+    "m1_happy"
+   ]
+  },
+  {
+   "say": "Le maire d'à côté refuse : c'est le seul à ne pas vouloir de primaire. Comme Édouard Philippe.",
+   "shots": [
+    "no_prim",
+    "next_face",
+    "next_smug"
+   ]
+  },
+  {
+   "say": "Bilan, selon Retailleau : « un dîner qui n'a débouché sur rien du tout ».",
+   "shots": [
+    "empty_plates",
+    "quote_ret3",
+    "elder_sad"
+   ]
+  },
+  {
+   "say": "Plan B : un grand débat en janvier… mais sans vote à la fin.",
+   "shots": [
+    "debate_board",
+    "debate_wide"
+   ]
+  },
+  {
+   "say": "Pendant ce temps, à l'entrée de la ville, le candidat du RN attend. Il a même pris une chaise.",
+   "shots": [
+    "rn_wait",
+    "rn_face"
+   ]
+  },
+  {
+   "say": "Et toi : la droite et le centre, une primaire… ou chacun pour soi ? Dis-le en commentaire.",
+   "shots": [
+    "question_lr3",
+    "end_card"
+   ]
+  }
  ]
 }
