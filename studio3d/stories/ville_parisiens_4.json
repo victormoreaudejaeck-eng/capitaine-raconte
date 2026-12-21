@@ -1,0 +1,133 @@
+{
+ "film": "film_pari4.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "vote4",
+ "caption": {
+  "color": "#f2ff4d",
+  "y": 1390,
+  "size": 92,
+  "stroke": 16
+ },
+ "thumb": {
+  "time": 9.9,
+  "lines": [
+   "UN AUTRE",
+   "PARISIEN",
+   "VEUT MA PLACE"
+  ],
+  "hl": 2,
+  "top": 1020,
+  "arrow": [
+   960,
+   980,
+   720,
+   760
+  ],
+  "emoji": "💻",
+  "emoji_pos": [
+   40,
+   760
+  ]
+ },
+ "beats": [
+  {
+   "say": "Partie quatre. Le village m'a adopté : j'ai mon tabouret au café, et le boulanger me garde une baguette.",
+   "shots": [
+    "me_face4",
+    "cafe_stool",
+    "baker_bread"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Mais ce matin, arrive un autre Parisien. Casque sur les oreilles, ordinateur sous le bras : il télétravaille.",
+   "shots": [
+    "car_arrive",
+    "newbie_face",
+    "me_shock4"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Normal : en 2023, selon l'Insee, environ un salarié sur quatre télétravaillait au moins un peu chaque mois.",
+   "shots": [
+    "tele_board",
+    "newbie_laptop",
+    "folk_whisper"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Et il veut acheter la maison du boulanger, qui part à la retraite. Cash. Sans visiter.",
+   "shots": [
+    "sale_sign",
+    "cash_case",
+    "baker_face4"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Le boulanger a vu les prix : en 2021, selon les Safer, les maisons de campagne ont pris neuf pour cent en un an.",
+   "shots": [
+    "safer_board",
+    "folk_shock4"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Le maire me tend le détecteur : « Toi, tu sais les reconnaître. Interroge-le. »",
+   "shots": [
+    "mayor_hand",
+    "me_detector"
+   ],
+   "chip": null
+  },
+  {
+   "say": "J'attaque : « Tu vas la laisser vide ? » En zone tendue, un logement vide est taxé : dix-sept pour cent de la valeur locative, puis trente-quatre. Lui : « Non. J'y vis toute l'année. »",
+   "shots": [
+    "me_ask",
+    "tlv_board",
+    "newbie_answer",
+    "folk_relief"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Il passe le portique : rien. Il dit bonjour à tout le monde, roule à cinquante, ne dit jamais « en vrai ».",
+   "shots": [
+    "newbie_pass",
+    "newbie_hello",
+    "folk_impressed"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Je passe pour montrer l'exemple… Alarme. Sur moi. J'avais dit : « C'est trop mignon, ici. »",
+   "shots": [
+    "me_pass",
+    "alarm_me4",
+    "me_caught"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Le village vote. Lui, il garde la maison du boulanger. Moi, je garde… le poulailler.",
+   "shots": [
+    "vote4",
+    "newbie_keys",
+    "coop_me",
+    "hen_close4"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Et toi : les citadins qui achètent à la campagne, ils sauvent les villages ou ils font flamber les prix ? Dis-le en commentaire.",
+   "shots": [
+    "q4",
+    "end_card"
+   ],
+   "chip": null
+  }
+ ]
+}
