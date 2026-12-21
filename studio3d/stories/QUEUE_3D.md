@@ -30,7 +30,7 @@ Prends la première ligne non cochée de la liste demandée, puis coche-la avec 
 - [x] vrai_oymyakon : Oymyakon (Iakoutie, Russie). Le village habité le plus froid du monde (record autour de −67,7 °C), où l'école ne ferme qu'en dessous d'environ −50 °C. Vérifier records, population, seuils de fermeture de l'école. Ton non politique.
 - [x] vrai_hallstatt_chine : Hallstatt (Autriche) copiée en Chine. En 2012, un promoteur chinois inaugure une réplique du village autrichien dans le Guangdong. Vérifier dates, réaction des habitants et du maire, lieu exact (Boluo, Huizhou).
 - [x] vrai_kennecott : Kennecott (Alaska), ville minière du cuivre abandonnée vers 1938, restée presque intacte. Vérifier dates d'ouverture et de fermeture de la mine, nombre d'habitants, statut actuel (parc national Wrangell-St. Elias).
-- [ ] vrai_slab_city : Slab City (Californie), « la dernière ville libre » installée sur une ancienne base militaire, sans eau courante ni électricité. Vérifier histoire de Camp Dunlap, population hiver/été, Salvation Mountain.
+- [x] vrai_slab_city : Slab City (Californie), « la dernière ville libre » installée sur une ancienne base militaire, sans eau courante ni électricité. Vérifier histoire de Camp Dunlap, population hiver/été, Salvation Mountain.
 - [ ] vrai_nagoro : Nagoro (Japon), le village où les poupées remplacent les habitants. Vérifier l'artiste (Tsukimi Ayano), nombre de poupées et d'habitants, fermeture de l'école.
 
 ## Liste VILLE : « Dans cette ville… » (satire débile, fiction humoristique)

@@ -1,0 +1,102 @@
+{
+ "film": "film_slab.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "salv_wide",
+ "caption": {
+  "color": "#ffffff",
+  "y": 1500,
+  "size": 76,
+  "stroke": 12
+ },
+ "thumb": {
+  "time": 4.6,
+  "lines": [
+   "0 € DE LOYER",
+   "PAS D'EAU, PAS D'ÉLECTRICITÉ",
+   "(ET C'EST VRAI)"
+  ],
+  "hl": 1,
+  "top": 1020,
+  "arrow": [
+   960,
+   980,
+   720,
+   760
+  ],
+  "emoji": "🏜️",
+  "emoji_pos": [
+   40,
+   760
+  ]
+ },
+ "beats": [
+  {
+   "say": "Dans cette ville, personne ne paie de loyer… mais il n'y a ni eau courante ni électricité. Et c'est vrai.",
+   "shots": [
+    "aerial_slab",
+    "sign_slab",
+    "slabber_face"
+   ]
+  },
+  {
+   "say": "Slab City, en Californie, dans le désert près de Niland. En 1942, l'armée américaine y installe un camp d'entraînement des Marines : Camp Dunlap.",
+   "shots": [
+    "map_doc",
+    "camp_wide",
+    "marine_face",
+    "camp_doc"
+   ]
+  },
+  {
+   "say": "Après la guerre, le camp est démonté. Il ne reste que les dalles de béton, les « slabs ». D'où le nom.",
+   "shots": [
+    "slabs_empty",
+    "slabs_low",
+    "slab_close"
+   ]
+  },
+  {
+   "say": "Peu à peu, des campeurs s'installent sur ces dalles, sur un terrain public, sans payer. On l'appelle « le dernier endroit libre d'Amérique ».",
+   "shots": [
+    "rvs_arrive",
+    "free_doc",
+    "slabber2_face"
+   ]
+  },
+  {
+   "say": "Ici, pas de réseau : panneaux solaires, générateurs, et de l'eau qu'on rapporte. L'été, il peut faire près de cinquante degrés.",
+   "shots": [
+    "solar",
+    "water_jugs",
+    "thermo"
+   ]
+  },
+  {
+   "say": "Alors l'été, il reste environ cent cinquante habitants. Et l'hiver, les retraités arrivent en camping-car : jusqu'à quatre mille personnes.",
+   "shots": [
+    "pop_doc",
+    "rvs_winter",
+    "snowbirds",
+    "snowbird_face"
+   ]
+  },
+  {
+   "say": "À l'entrée, une colline peinte de toutes les couleurs : Salvation Mountain, bâtie pendant près de trente ans par Leonard Knight, avec de l'adobe et de la peinture.",
+   "shots": [
+    "salv_wide",
+    "knight_paint",
+    "knight_face",
+    "salv_doc"
+   ]
+  },
+  {
+   "say": "Et toi : tu vivrais sans loyer… mais sans eau courante ni électricité ? Dis-le en commentaire.",
+   "shots": [
+    "q_face",
+    "vrai_slab",
+    "brand_slab"
+   ]
+  }
+ ]
+}
