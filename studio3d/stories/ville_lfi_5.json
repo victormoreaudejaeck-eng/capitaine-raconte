@@ -1,0 +1,98 @@
+{
+ "film": "film_lfi5.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "toll_pay",
+ "caption": {
+  "color": "#f2ff4d",
+  "y": 1390,
+  "size": 92,
+  "stroke": 16
+ },
+ "thumb": {
+  "time": 4.4,
+  "lines": [
+   "TU NE VOTES PAS ?",
+   "200 € D'AMENDE",
+   "(ET C'EST VRAI… AILLEURS)"
+  ],
+  "hl": 1,
+  "top": 1020,
+  "arrow": [
+   960,
+   980,
+   720,
+   760
+  ],
+  "emoji": "🗳️",
+  "emoji_pos": [
+   40,
+   760
+  ]
+ },
+ "beats": [
+  {
+   "say": "J'ai fui la ville des référendums. Cinquième ville : ici, voter est obligatoire. Et si tu ne votes pas… amende.",
+   "shots": [
+    "me_arrive5",
+    "me_face5",
+    "queue5"
+   ]
+  },
+  {
+   "say": "Comme en Belgique, depuis 1893 : quarante à quatre-vingts euros la première fois, jusqu'à deux cents euros en cas de récidive.",
+   "shots": [
+    "belg_board",
+    "belg_voters",
+    "voter_face5"
+   ]
+  },
+  {
+   "say": "Comme en Australie, depuis 1924 : vingt dollars d'amende… et dès l'élection suivante, plus de quatre-vingt-onze pour cent de votants.",
+   "shots": [
+    "aus_board",
+    "happy_voters",
+    "aus_face"
+   ]
+  },
+  {
+   "say": "En France, ça existe déjà… mais seulement pour les grands électeurs des sénatoriales : cent euros d'amende.",
+   "shots": [
+    "fr_board",
+    "jurist_face5"
+   ]
+  },
+  {
+   "say": "Moi, j'oublie de voter un dimanche : amende. Deux dimanches : deux cents euros.",
+   "shots": [
+    "me_sleep",
+    "agent_ticket",
+    "ticket_close",
+    "me_poor"
+   ]
+  },
+  {
+   "say": "Pendant ce temps, la ville voisine supprime l'obligation, comme la Flandre aux communales de 2024. Résultat : moins de soixante-dix pour cent de participation.",
+   "shots": [
+    "fland_board",
+    "neighbor_face5",
+    "empty_urn"
+   ]
+  },
+  {
+   "say": "Ici, la mairie remplit sa caisse avec mes amendes. Je fuis encore… en payant à la sortie.",
+   "shots": [
+    "cash_box",
+    "toll_pay",
+    "run_face5"
+   ]
+  },
+  {
+   "say": "Et toi : le vote obligatoire en France, pour ou contre ? Dis-le en commentaire.",
+   "shots": [
+    "question_ob",
+    "end_card"
+   ]
+  }
+ ]
+}
