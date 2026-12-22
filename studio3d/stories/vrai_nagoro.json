@@ -1,0 +1,102 @@
+{
+ "film": "film_nag.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "village_dolls_wide",
+ "caption": {
+  "color": "#ffffff",
+  "y": 1500,
+  "size": 76,
+  "stroke": 12
+ },
+ "thumb": {
+  "time": 3.8,
+  "lines": [
+   "PLUS DE POUPÉES",
+   "QUE D'HABITANTS",
+   "(ET C'EST VRAI)"
+  ],
+  "hl": 1,
+  "top": 1300,
+  "arrow": [
+   960,
+   980,
+   720,
+   760
+  ],
+  "emoji": "🎎",
+  "emoji_pos": [
+   40,
+   760
+  ]
+ },
+ "beats": [
+  {
+   "say": "Dans ce village, il y a dix fois plus de poupées que d'habitants. Et c'est vrai.",
+   "shots": [
+    "aerial_nag",
+    "dolls_bench",
+    "doll_face"
+   ]
+  },
+  {
+   "say": "Nagoro, au Japon, dans une vallée de montagne de l'île de Shikoku. Autrefois, environ trois cents personnes y vivaient.",
+   "shots": [
+    "map_doc",
+    "village_past",
+    "elder_face"
+   ]
+  },
+  {
+   "say": "Mais les jeunes partent en ville. En 2002, Tsukimi Ayano revient vivre au village, après des années à Osaka.",
+   "shots": [
+    "bus_leave",
+    "ayano_arrive",
+    "ayano_face",
+    "ayano_doc"
+   ]
+  },
+  {
+   "say": "Dans son potager, les oiseaux mangent les graines. Alors elle fabrique un épouvantail… qui ressemble à son père.",
+   "shots": [
+    "birds_field",
+    "ayano_sew",
+    "father_face"
+   ]
+  },
+  {
+   "say": "Puis elle continue. Pour chaque voisin parti ou décédé, une poupée grandeur nature : sur les bancs, dans les champs, à l'arrêt de bus.",
+   "shots": [
+    "dolls_field",
+    "busstop_dolls",
+    "ayano_place",
+    "road_dolls"
+   ]
+  },
+  {
+   "say": "En 2012, l'école ferme, après ses deux derniers élèves. Ayano remplit les classes de poupées d'écoliers.",
+   "shots": [
+    "school_ext",
+    "school_doc",
+    "class_wide",
+    "kid_face"
+   ]
+  },
+  {
+   "say": "Aujourd'hui, Nagoro compte moins de trente habitants… et environ trois cent cinquante poupées.",
+   "shots": [
+    "pop_doc",
+    "village_dolls_wide",
+    "ayano_face2"
+   ]
+  },
+  {
+   "say": "Et toi : un village peuplé de poupées, tu trouves ça touchant… ou flippant ? Dis-le en commentaire.",
+   "shots": [
+    "q_face",
+    "vrai_nag",
+    "brand_nag"
+   ]
+  }
+ ]
+}

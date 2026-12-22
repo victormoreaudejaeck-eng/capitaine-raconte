@@ -86,3 +86,4 @@ ville_lfi_5
 vrai_slab_city
 ville_parisiens_4
 ville_melenchon_4
+vrai_nagoro
