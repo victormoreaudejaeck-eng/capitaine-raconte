@@ -63,3 +63,4 @@
 2026-12-21 vrai_centralia
 2026-12-21 ville_chocolatine_4
 2026-12-22 ville_retailleau_3
+2026-12-22 vrai_rjukan
