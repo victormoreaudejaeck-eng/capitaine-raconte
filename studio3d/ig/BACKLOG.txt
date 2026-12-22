@@ -87,3 +87,4 @@ vrai_slab_city
 ville_parisiens_4
 ville_melenchon_4
 vrai_nagoro
+ville_chocolatine_5

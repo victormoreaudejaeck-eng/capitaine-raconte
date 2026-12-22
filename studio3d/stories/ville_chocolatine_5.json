@@ -1,0 +1,103 @@
+{
+ "film": "film_choc5.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "all_sign",
+ "caption": {
+  "color": "#f2ff4d",
+  "y": 1390,
+  "size": 92,
+  "stroke": 16
+ },
+ "thumb": {
+  "time": 14.3,
+  "lines": [
+   "ILS ONT DIT NON…",
+   "ALORS ON",
+   "REVOTE"
+  ],
+  "hl": 2,
+  "top": 1300,
+  "arrow": [
+   960,
+   980,
+   720,
+   760
+  ],
+  "emoji": "🗳️",
+  "emoji_pos": [
+   40,
+   760
+  ]
+ },
+ "beats": [
+  {
+   "say": "Partie cinq. Le traité « viennoiserie » est signé. Il reste un détail : chaque ville doit le ratifier.",
+   "shots": [
+    "ratif_board",
+    "me_face5",
+    "mayors3"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Ville Chocolatine : référendum. Résultat : non. Comme la France le 29 mai 2005, à près de cinquante-cinq pour cent, contre la Constitution européenne. Trois jours plus tard, les Pays-Bas disent non aussi.",
+   "shots": [
+    "urn_c",
+    "crowd_non",
+    "folk_face5",
+    "tce_board",
+    "face_c5"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Alors le maire garde le texte, change le titre… et le fait voter par le conseil municipal. Comme le traité de Lisbonne, ratifié par le Parlement en février 2008, sans référendum.",
+   "shots": [
+    "face_c_smug",
+    "title_swap",
+    "council5",
+    "lisbon_board",
+    "me_shock5"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Ville Couque : référendum. Non. Comme l'Irlande en juin 2008. Solution : on revote. Un an plus tard, c'est oui, à deux tiers.",
+   "shots": [
+    "urn_b",
+    "ie_board",
+    "face_b5",
+    "crowd_oui"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Ville Pain au chocolat : d'accord… mais avec un « opt-out » sur le croissant. Comme le Danemark, qui obtient des dérogations après son non à Maastricht en 1992.",
+   "shots": [
+    "face_p5",
+    "croissant_close",
+    "dk_board"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Au final, tout le monde a ratifié. Mais personne ne se souvient de ce qu'il y avait dedans.",
+   "shots": [
+    "all_sign",
+    "face_c_happy",
+    "me_puzzled",
+    "mayors_shrug"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Et toi : quand un peuple dit non par référendum, faut-il le faire revoter ? Oui ou non ? Dis-le en commentaire.",
+   "shots": [
+    "q5",
+    "end_card"
+   ],
+   "chip": null
+  }
+ ]
+}
