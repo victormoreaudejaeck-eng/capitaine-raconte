@@ -1,0 +1,119 @@
+{
+ "film": "film_melen4.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "tops_cheer4",
+ "caption": {
+  "color": "#f2ff4d",
+  "y": 1390,
+  "size": 92,
+  "stroke": 16
+ },
+ "thumb": {
+  "time": 17.9,
+  "lines": [
+   "182 JOURS",
+   "PAR AN",
+   "PAS UN DE PLUS"
+  ],
+  "hl": 2,
+  "top": 1300,
+  "arrow": [
+   960,
+   980,
+   720,
+   760
+  ],
+  "emoji": "💰",
+  "emoji_pos": [
+   40,
+   760
+  ]
+ },
+ "beats": [
+  {
+   "say": "Partie quatre. La ville « juste au milieu » marche : la boulangerie est pleine, l'hôpital est ouvert.",
+   "shots": [
+    "town_wide4",
+    "trio4",
+    "bern_proud4"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Alors le bus des milliardaires revient. Les routes, l'hôpital, la boulangerie : ils veulent tout.",
+   "shots": [
+    "bus_arrive4",
+    "tops_love",
+    "top_face4"
+   ],
+   "chip": null
+  },
+  {
+   "say": "À une seule condition : rester cent quatre-vingt-deux jours par an. Pas un de plus.",
+   "shots": [
+    "counter_wide",
+    "counter_close",
+    "bern_shock4"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Car en France, plus de six mois par an sur place, et c'est ton domicile fiscal. Cent quatre-vingt-trois jours : tu paies.",
+   "shots": [
+    "days_board",
+    "top_count",
+    "tops_whisper4"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Bernard ouvre le code des impôts : il n'y a pas que les jours. Le foyer, l'activité principale, le centre des intérêts économiques. Un seul suffit.",
+   "shots": [
+    "bern_book",
+    "crit_board",
+    "bern_point",
+    "tops_shock4"
+   ],
+   "chip": null
+  },
+  {
+   "say": "« Alors on part ! » Bernard sourit : selon le Conseil d'analyse économique, les hausses d'impôts de 2013 ont fait partir, au pire, environ trois cent cinquante ménages de plus.",
+   "shots": [
+    "top_threat",
+    "tops_angry",
+    "cae_board",
+    "bern_smile4"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Ils appellent Paris. Le PS exigeait la taxe Zucman pour ne pas censurer. Le budget 2027 a été adopté le dix-huit décembre. Sans la taxe.",
+   "shots": [
+    "tops_phone",
+    "ps_board",
+    "budget_board",
+    "tops_cheer4"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Ils remontent dans le bus. Au compteur : cent quatre-vingt-deux. La boulangère, elle, en est à trois cent soixante-cinq. Et elle paie.",
+   "shots": [
+    "tops_bus4",
+    "bus_leave4",
+    "counter365",
+    "baker_face4"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Et toi : faut-il taxer les très riches selon leur nationalité, comme les États-Unis ? Oui ou non ? Dis-le en commentaire.",
+   "shots": [
+    "q4",
+    "end_card"
+   ],
+   "chip": null
+  }
+ ]
+}
