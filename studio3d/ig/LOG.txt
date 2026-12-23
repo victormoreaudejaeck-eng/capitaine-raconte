@@ -66,3 +66,4 @@
 2026-12-22 vrai_rjukan
 2026-12-22 ville_coupee_en_deux_3
 2026-12-23 ville_smic_3
+2026-12-23 vrai_alert
