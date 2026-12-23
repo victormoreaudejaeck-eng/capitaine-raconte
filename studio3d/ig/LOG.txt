@@ -67,3 +67,4 @@
 2026-12-22 ville_coupee_en_deux_3
 2026-12-23 ville_smic_3
 2026-12-23 vrai_alert
+2026-12-23 ville_plateau_tele_3

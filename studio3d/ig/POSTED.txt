@@ -67,3 +67,4 @@ vrai_rjukan
 ville_coupee_en_deux_3
 ville_smic_3
 vrai_alert
+ville_plateau_tele_3
