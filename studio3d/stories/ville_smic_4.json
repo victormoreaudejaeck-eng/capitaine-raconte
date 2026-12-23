@@ -1,0 +1,104 @@
+{
+ "film": "film_smic4.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "machine_zero",
+ "caption": {
+  "color": "#f2ff4d",
+  "y": 1390,
+  "size": 92,
+  "stroke": 16
+ },
+ "thumb": {
+  "time": 10.6,
+  "lines": [
+   "SMIC 2027",
+   "LA NOUVELLE FORMULE",
+   "DONNE… 0"
+  ],
+  "hl": 1,
+  "top": 1300,
+  "arrow": [
+   960,
+   980,
+   720,
+   760
+  ],
+  "emoji": "🧮",
+  "emoji_pos": [
+   40,
+   760
+  ]
+ },
+ "beats": [
+  {
+   "say": "Partie quatre. Premier janvier 2027, minuit. Notre héros ouvre le Journal officiel : pas de hausse. Le gouvernement l'a confirmé : celle de décembre l'avait déjà avancée.",
+   "shots": [
+    "fireworks4",
+    "me_open4",
+    "noraise_board",
+    "me_sad4"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Le SMIC reste à douze euros cinquante et un de l'heure. Alors la ville teste la formule voulue par le groupe d'experts : suivre un peu moins les prix, un peu plus les autres salaires.",
+   "shots": [
+    "smic_board",
+    "experts_machine",
+    "machine_close",
+    "expert_face4"
+   ],
+   "chip": null
+  },
+  {
+   "say": "La machine regarde donc les salaires juste au-dessus du SMIC. Celui de Gérard. Qui ne bouge pas. Résultat : le SMIC ne bouge pas non plus.",
+   "shots": [
+    "gerard_face4",
+    "gauge4",
+    "machine_zero",
+    "me_shock4"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Gérard va voir son patron, qui sort la grille de la branche : le premier échelon est sous le SMIC. Comme dans cent quarante-sept branches en France après la hausse de décembre. Bien sûr, la loi oblige à payer au moins le SMIC.",
+   "shots": [
+    "gerard_boss",
+    "boss_face",
+    "grid_board",
+    "gerard_grid",
+    "branch_board",
+    "law_board4"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Alors la branche négocie. Première réunion : on fixe la date de la deuxième. Deuxième réunion : on fixe la date de la troisième.",
+   "shots": [
+    "nego_wide",
+    "nego_cal",
+    "union_face"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Pour que le SMIC monte, il faut que les salaires montent. Et pour que les salaires montent… il faut que le SMIC monte.",
+   "shots": [
+    "machine_loop",
+    "expert_puzzled",
+    "gerard_shrug",
+    "me_loop"
+   ],
+   "chip": null
+  },
+  {
+   "say": "Et toi : les branches qui paient sous le SMIC, faut-il les sanctionner ? Oui ou non ? Dis-le en commentaire.",
+   "shots": [
+    "q4",
+    "end_card"
+   ],
+   "chip": null
+  }
+ ]
+}
