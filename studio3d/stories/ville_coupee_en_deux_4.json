@@ -1,0 +1,104 @@
+{
+ "film": "film_mur4.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "vote_all",
+ "caption": {
+  "color": "#f2ff4d",
+  "y": 1390,
+  "size": 92,
+  "stroke": 16
+ },
+ "thumb": {
+  "time": 3.4,
+  "lines": [
+   "LE BOULANGER",
+   "FAIT UN 49.3…",
+   "ILS LE CENSURENT"
+  ],
+  "hl": 1,
+  "top": 1300,
+  "arrow": [
+   960,
+   980,
+   720,
+   760
+  ],
+  "emoji": "🔥",
+  "emoji_pos": [
+   40,
+   760
+  ]
+ },
+ "beats": [
+  {
+   "say": "Partie quatre. Grâce au 49.3 du boulanger, le four tourne et le pain est revenu. Mais les deux maires ne digèrent pas.",
+   "shots": [
+    "oven_on4",
+    "baker_proud",
+    "bread4",
+    "mayors_grr"
+   ]
+  },
+  {
+   "say": "Chacun dépose sa motion de censure. Pour renverser le boulanger, il faut la majorité absolue : à l'Assemblée, en décembre, c'était deux cent quatre-vingt-huit voix.",
+   "shots": [
+    "motion_L",
+    "motion_R",
+    "seuil_board",
+    "baker_worry"
+   ]
+  },
+  {
+   "say": "Problème : la mairie LFI ne vote que sa motion, la mairie RN que la sienne. Comme en décembre 2026 sur le budget 2027 : la meilleure fait cent soixante-neuf voix, et le RN ne vote pas celles de la gauche.",
+   "shots": [
+    "vote_L",
+    "vote_R",
+    "dec_board",
+    "mayorR_face4",
+    "baker_smug4"
+   ]
+  },
+  {
+   "say": "Alors le boulanger s'habitue : 49.3 pour la baguette, pour le croissant, pour les horaires. Comme Élisabeth Borne : vingt-trois fois à Matignon.",
+   "shots": [
+    "knob_b",
+    "knob_c",
+    "knob_h",
+    "borne_board"
+   ]
+  },
+  {
+   "say": "Le record ? Michel Rocard, vingt-huit. Le boulanger vise le titre.",
+   "shots": [
+    "rocard_board",
+    "baker_ambition"
+   ]
+  },
+  {
+   "say": "Jusqu'au jour où les deux maires votent la même motion. Adoptée. Comme le 4 décembre 2024 contre Michel Barnier : la gauche et le RN ensemble, trois cent trente et une voix. La deuxième fois seulement depuis 1962.",
+   "shots": [
+    "mayors_together",
+    "vote_all",
+    "barnier_board",
+    "baker_shock4"
+   ]
+  },
+  {
+   "say": "Le boulanger est renversé. Les deux maires fêtent leur victoire… mais personne ne sait allumer le four.",
+   "shots": [
+    "baker_leave",
+    "mayors_cheer",
+    "oven_cold4",
+    "mayorL_face4"
+   ]
+  },
+  {
+   "say": "Et toi : un gouvernement qui passe en force au 49.3, faut-il le censurer ? Oui ou non ? Dis-le en commentaire.",
+   "shots": [
+    "q4",
+    "end_card"
+   ]
+  }
+ ]
+}
