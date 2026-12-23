@@ -1,0 +1,100 @@
+{
+ "film": "film_tk.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "cat_sash",
+ "caption": {
+  "color": "#ffffff",
+  "y": 1500,
+  "size": 76,
+  "stroke": 12
+ },
+ "thumb": {
+  "time": 4.0,
+  "lines": [
+   "LE MAIRE",
+   "ÉTAIT UN CHAT",
+   "(ET C'EST VRAI)"
+  ],
+  "hl": 1,
+  "top": 1300,
+  "arrow": [
+   960,
+   980,
+   720,
+   760
+  ],
+  "emoji": "🐈",
+  "emoji_pos": [
+   40,
+   760
+  ]
+ },
+ "beats": [
+  {
+   "say": "Dans cette ville, le maire était un chat. Pendant vingt ans. Et c'est vrai.",
+   "shots": [
+    "aerial_tk",
+    "store_front",
+    "cat_face"
+   ]
+  },
+  {
+   "say": "Talkeetna, en Alaska, d'où partent les alpinistes du Denali : moins d'un millier d'habitants. Et pas de vraie mairie : la ville n'est pas une commune officielle.",
+   "shots": [
+    "map_doc",
+    "street_wide",
+    "town_doc"
+   ]
+  },
+  {
+   "say": "En 1997, un chaton s'installe au magasin général, chez Nagley's. Son nom : Stubbs.",
+   "shots": [
+    "kitten_arrive",
+    "clerk_face",
+    "cat_face2"
+   ]
+  },
+  {
+   "say": "Les habitants en font leur maire d'honneur. La légende dit même qu'ils l'ont élu, faute d'aimer les vrais candidats.",
+   "shots": [
+    "vote_legend",
+    "townsfolk_face",
+    "cat_sash"
+   ]
+  },
+  {
+   "say": "Son bureau : le magasin. Et sa boisson préférée : de l'eau avec de l'herbe à chat… dans un verre à margarita.",
+   "shots": [
+    "shop_inside",
+    "glass_close",
+    "clerk_smile"
+   ]
+  },
+  {
+   "say": "Des touristes viennent du monde entier pour le rencontrer. En 2013, il est blessé par un chien… et il s'en remet.",
+   "shots": [
+    "tourists_arrive",
+    "tourist_face",
+    "photo_cat",
+    "dog_2013"
+   ]
+  },
+  {
+   "say": "Stubbs meurt en juillet 2017, dans son sommeil, à vingt ans. Vingt ans de mandat… honorifique.",
+   "shots": [
+    "stubbs_doc",
+    "cat_sleep",
+    "store_dusk"
+   ]
+  },
+  {
+   "say": "Et toi : un chat comme maire… ou ton maire actuel ? Dis-le en commentaire.",
+   "shots": [
+    "q_cat",
+    "vrai_tk",
+    "brand_tk"
+   ]
+  }
+ ]
+}
