@@ -1,0 +1,100 @@
+{
+ "film": "film_retr4.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "count3",
+ "caption": {
+  "color": "#f2ff4d",
+  "y": 1390,
+  "size": 92,
+  "stroke": 16
+ },
+ "thumb": {
+  "time": 3.4,
+  "lines": [
+   "104 ANS",
+   "IL SE PRÉSENTE",
+   "À LA PRÉSIDENTIELLE"
+  ],
+  "hl": 1,
+  "top": 1300,
+  "arrow": [
+   960,
+   980,
+   720,
+   760
+  ],
+  "emoji": "👴",
+  "emoji_pos": [
+   40,
+   760
+  ]
+ },
+ "beats": [
+  {
+   "say": "Partie quatre. Pas de référendum ? Alors le doyen, cent quatre ans, se présente lui-même à la présidentielle de 2027.",
+   "shots": [
+    "poster_wide",
+    "doyen_face4",
+    "citizen_shock"
+   ]
+  },
+  {
+   "say": "Pour être candidat, il faut cinq cents parrainages d'élus, venus d'au moins trente départements, avec cinquante au maximum par département.",
+   "shots": [
+    "rules_board",
+    "doyen_count",
+    "doyen_worry"
+   ]
+  },
+  {
+   "say": "Il fait la tournée des mairies. Le maire hésite : depuis 2016, tous les parrainages sont publiés. Son nom serait affiché.",
+   "shots": [
+    "mairie_walk",
+    "mayor_form",
+    "mayor_hesit",
+    "pub_board"
+   ]
+  },
+  {
+   "say": "Le doyen regarde les autres candidats. Mélenchon promet soixante ans à terme, Retailleau soixante-trois avec décote, Édouard Philippe soixante-cinq.",
+   "shots": [
+    "cand_mel",
+    "cand_ret",
+    "cand_phi"
+   ]
+  },
+  {
+   "say": "Lui propose cent quatre ans : la preuve que c'est possible, c'est lui.",
+   "shots": [
+    "doyen_prog",
+    "poster_close"
+   ]
+  },
+  {
+   "say": "Résultat : trois parrainages. Le maire de son village, sa nièce conseillère départementale… et un sénateur qui croyait signer une carte d'anniversaire.",
+   "shots": [
+    "sign_mayor",
+    "niece_face",
+    "senator_face",
+    "count3",
+    "mayor_oops"
+   ]
+  },
+  {
+   "say": "En 2022, douze candidats avaient réussi. Date limite : le sixième vendredi avant le premier tour. Le doyen ne panique pas : attendre, il a l'habitude.",
+   "shots": [
+    "c2022_board",
+    "limit_board",
+    "doyen_calm"
+   ]
+  },
+  {
+   "say": "Et toi : les parrainages des élus, faut-il les rendre de nouveau anonymes ? Oui ou non ? Dis-le en commentaire.",
+   "shots": [
+    "q4",
+    "end_card"
+   ]
+  }
+ ]
+}
