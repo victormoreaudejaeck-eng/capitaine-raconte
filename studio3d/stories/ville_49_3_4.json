@@ -1,0 +1,105 @@
+{
+ "film": "film_q4934.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "stamp_slam",
+ "caption": {
+  "color": "#f2ff4d",
+  "y": 1390,
+  "size": 92,
+  "stroke": 16
+ },
+ "thumb": {
+  "time": 1.2,
+  "lines": [
+   "UN RÉFÉRENDUM",
+   "CONTRE LE 49.3…",
+   "ADOPTÉ AU 49.3 ?"
+  ],
+  "hl": 1,
+  "top": 1300,
+  "arrow": [
+   960,
+   980,
+   720,
+   760
+  ],
+  "emoji": "🗳️",
+  "emoji_pos": [
+   40,
+   760
+  ]
+ },
+ "beats": [
+  {
+   "say": "Partie quatre. Le maire a déterré le tampon 49.3. Alors la ville lance une pétition : un référendum pour l'interdire.",
+   "shots": [
+    "mayor_stamp",
+    "protest",
+    "citizen_face4",
+    "me_sign"
+   ]
+  },
+  {
+   "say": "Problème : le 49.3 est dans la Constitution. Pour le supprimer, il faut la réviser : le même texte voté par les deux assemblées, puis un référendum, ou le Congrès aux trois cinquièmes.",
+   "shots": [
+    "book4",
+    "art89_board",
+    "me_worry4"
+   ]
+  },
+  {
+   "say": "Le maire sourit : il va adopter la révision… au 49.3. Sauf qu'une révision doit aussi passer au Sénat : le 49.3 ne peut pas l'imposer.",
+   "shots": [
+    "mayor_grin4",
+    "stamp_up",
+    "senat_board",
+    "senat_face",
+    "mayor_shock4"
+   ]
+  },
+  {
+   "say": "Pas grave, le 49.3 reste un best-seller : près de cent trente fois depuis 1958. Encore ce mois-ci, pour le budget 2027, adopté le 18 décembre.",
+   "shots": [
+    "count_board",
+    "me_count",
+    "dec18_board",
+    "stamp_slam",
+    "budget_party"
+   ]
+  },
+  {
+   "say": "Dernier recours de l'opposition : le Conseil constitutionnel. Pour le budget 2027, il a été saisi le 21 décembre par des députés, des sénateurs… et par Matignon lui-même.",
+   "shots": [
+    "opp4",
+    "cc_board",
+    "opp_face4",
+    "mayor_idea"
+   ]
+  },
+  {
+   "say": "Alors le maire saisit lui aussi les sages, pour vérifier son tampon. Verdict : conforme. Il est écrit dans la Constitution depuis 1958.",
+   "shots": [
+    "mayor_letter",
+    "verdict_board",
+    "me_sad4",
+    "citizens_sad"
+   ]
+  },
+  {
+   "say": "La ville range sa pétition. Le maire, lui, range son tampon… dans sa poche.",
+   "shots": [
+    "petition_down",
+    "me_shrug4",
+    "mayor_pocket"
+   ]
+  },
+  {
+   "say": "Et toi : faut-il un référendum pour supprimer le 49.3 ? Oui ou non ? Dis-le en commentaire.",
+   "shots": [
+    "q4",
+    "end_card"
+   ]
+  }
+ ]
+}
