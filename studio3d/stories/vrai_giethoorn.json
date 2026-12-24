@@ -1,0 +1,99 @@
+{
+ "film": "film_gh.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "tourists_boats",
+ "caption": {
+  "color": "#ffffff",
+  "y": 1500,
+  "size": 76,
+  "stroke": 12
+ },
+ "thumb": {
+  "time": 48.2,
+  "lines": [
+   "PAS DE ROUTES",
+   "ON Y VA EN BARQUE",
+   "(ET C'EST VRAI)"
+  ],
+  "hl": 1,
+  "top": 1300,
+  "arrow": [
+   960,
+   980,
+   720,
+   760
+  ],
+  "emoji": "🚣",
+  "emoji_pos": [
+   40,
+   760
+  ]
+ },
+ "beats": [
+  {
+   "say": "Dans ce village, il n'y a pas de routes. Pour aller chez le voisin, on prend… la barque. Et c'est vrai.",
+   "shots": [
+    "aerial_gh",
+    "boat_glide",
+    "boater_face"
+   ]
+  },
+  {
+   "say": "Giethoorn, aux Pays-Bas : environ deux mille six cents habitants, et plus de cent soixante-dix ponts.",
+   "shots": [
+    "map_doc",
+    "bridges_wide",
+    "gh_doc"
+   ]
+  },
+  {
+   "say": "La légende dit que les premiers habitants y trouvèrent des cornes de chèvres, noyées par une crue en 1170. D'où le nom : « cornes de chèvre ».",
+   "shots": [
+    "flood_1170",
+    "horns_bank",
+    "elder_gh"
+   ]
+  },
+  {
+   "say": "Ici, on creusait la tourbe pour se chauffer. Les trous se sont remplis d'eau… et sont devenus des canaux.",
+   "shots": [
+    "peat_dig",
+    "digger_face",
+    "pit_water"
+   ]
+  },
+  {
+   "say": "Dans le vieux village, pas de voitures : on circule en barque, à pied, ou à vélo sur des ponts en bois.",
+   "shots": [
+    "punt_pole",
+    "walk_bridge",
+    "villager_face"
+   ]
+  },
+  {
+   "say": "En 1958, le cinéaste Bert Haanstra y tourne sa comédie « Fanfare ». Le village devient célèbre.",
+   "shots": [
+    "film_1958",
+    "band_face",
+    "film_doc"
+   ]
+  },
+  {
+   "say": "Aujourd'hui, des centaines de milliers de visiteurs viennent chaque année glisser en bateau électrique… dans un village de deux mille six cents habitants.",
+   "shots": [
+    "tourists_boats",
+    "tourist_face",
+    "crowd_bridge"
+   ]
+  },
+  {
+   "say": "Et toi : plus de voiture, mais une barque pour aller travailler… tu signes ? Dis-le en commentaire.",
+   "shots": [
+    "q_face",
+    "vrai_gh",
+    "brand_gh"
+   ]
+  }
+ ]
+}
