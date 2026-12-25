@@ -34,7 +34,7 @@ Prends la première ligne non cochée de la liste demandée, puis coche-la avec 
 - [x] vrai_nagoro : Nagoro (Japon), le village où les poupées remplacent les habitants. Vérifier l'artiste (Tsukimi Ayano), nombre de poupées et d'habitants, fermeture de l'école.
 - [x] vrai_talkeetna : Talkeetna (Alaska), le village dont le « maire » honoraire était un chat, Stubbs, pendant une vingtaine d'années. Vérifier les dates (1997-2017), le statut réel (village non incorporé, titre honoraire), la célébrité touristique.
 - [x] vrai_giethoorn : Giethoorn (Pays-Bas), le village sans routes où l'on circule en barque sur les canaux. Vérifier l'origine des canaux (tourbe), le nombre d'habitants, les ponts, l'afflux de touristes et les mesures prises.
-- [ ] vrai_civita : Civita di Bagnoregio (Italie), « la ville qui meurt », perchée sur un éperon d'argile qui s'érode, reliée par un pont piéton. Vérifier le nombre d'habitants, l'érosion, le billet d'entrée payant (depuis 2013 ?).
+- [x] vrai_civita : Civita di Bagnoregio (Italie), « la ville qui meurt », perchée sur un éperon d'argile qui s'érode, reliée par un pont piéton. Vérifier le nombre d'habitants, l'érosion, le billet d'entrée payant (depuis 2013 ?).
 - [ ] vrai_sealand : Sealand, ancienne plateforme militaire britannique au large de l'Angleterre, déclarée « principauté » en 1967 par Roy Bates. Vérifier les dates, la tentative de prise de 1978, le statut (non reconnu), les titres vendus.
 - [ ] vrai_y : Y (Somme), la commune au nom le plus court de France, une seule lettre. Vérifier l'origine du nom, le nombre d'habitants, les panneaux volés, le nom des habitants.
 

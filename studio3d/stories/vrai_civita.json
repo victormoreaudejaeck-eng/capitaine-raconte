@@ -1,0 +1,101 @@
+{
+ "film": "film_cv.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "crowd_bridge",
+ "caption": {
+  "color": "#ffffff",
+  "y": 1500,
+  "size": 76,
+  "stroke": 12
+ },
+ "thumb": {
+  "time": 5.7,
+  "lines": [
+   "LA VILLE",
+   "QUI MEURT",
+   "(ET C'EST VRAI)"
+  ],
+  "hl": 1,
+  "top": 1300,
+  "arrow": [
+   960,
+   980,
+   720,
+   760
+  ],
+  "emoji": "🏚️",
+  "emoji_pos": [
+   40,
+   760
+  ]
+ },
+ "beats": [
+  {
+   "say": "Dans cette ville, il reste une dizaine d'habitants… et le sol s'effondre sous leurs pieds. Et c'est vrai.",
+   "shots": [
+    "aerial_cv",
+    "bridge_walk",
+    "resident_face"
+   ]
+  },
+  {
+   "say": "Civita di Bagnoregio, en Italie, au nord de Rome. Un village perché sur une colline d'argile et de tuf, fondé par les Étrusques il y a environ deux mille cinq cents ans.",
+   "shots": [
+    "map_doc",
+    "plateau_wide",
+    "etruscans",
+    "etrus_face"
+   ]
+  },
+  {
+   "say": "Mais la colline s'érode : pluie, ruisseaux, glissements de terrain. Le bord du village tombe peu à peu dans le vide. On l'appelle « la ville qui meurt ».",
+   "shots": [
+    "edge_house",
+    "rocks_fall",
+    "nick_doc"
+   ]
+  },
+  {
+   "say": "En 1695, un fort tremblement de terre frappe. Environ trois mille personnes vivaient ici. Beaucoup partent… et ne reviennent jamais.",
+   "shots": [
+    "quake_1695",
+    "leave_cart",
+    "leaver_face"
+   ]
+  },
+  {
+   "say": "Aujourd'hui, il ne reste qu'une dizaine d'habitants. Et pour entrer, un seul chemin : un pont piéton d'environ trois cents mètres.",
+   "shots": [
+    "residents_now",
+    "resident_face2",
+    "pop_doc",
+    "gate_wide",
+    "bridge_long"
+   ]
+  },
+  {
+   "say": "Paradoxe : la ville qui meurt attire les foules. Plus d'un million de visiteurs en 2019. Alors elle fait payer l'entrée : cinq euros.",
+   "shots": [
+    "crowd_bridge",
+    "ticket_booth",
+    "tourist_face"
+   ]
+  },
+  {
+   "say": "Double menace, disent les spécialistes : l'érosion… et le surtourisme.",
+   "shots": [
+    "tour_doc",
+    "edge_tourists"
+   ]
+  },
+  {
+   "say": "Et toi : payer pour entrer dans un village, c'est normal… ou scandaleux ? Dis-le en commentaire.",
+   "shots": [
+    "q_face",
+    "vrai_cv",
+    "brand_cv"
+   ]
+  }
+ ]
+}
