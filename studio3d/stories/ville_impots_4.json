@@ -1,0 +1,100 @@
+{
+ "film": "film_imp4.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "mayor_tax",
+ "caption": {
+  "color": "#f2ff4d",
+  "y": 1390,
+  "size": 92,
+  "stroke": 16
+ },
+ "thumb": {
+  "time": 9.5,
+  "lines": [
+   "LEUR BOULANGERIE",
+   "PAYÉE À 60 %",
+   "PAR L'ÉTAT"
+  ],
+  "hl": 1,
+  "top": 1300,
+  "arrow": [
+   960,
+   980,
+   720,
+   760
+  ],
+  "emoji": "🥖",
+  "emoji_pos": [
+   40,
+   760
+  ]
+ },
+ "beats": [
+  {
+   "say": "Partie quatre. La boulangerie offerte par les milliardaires tourne. Leur nom en lettres d'or, la baguette à leur effigie… et des prix « libres ».",
+   "shots": [
+    "bakery_gold4",
+    "bread_face",
+    "price_close",
+    "rich_face4"
+   ]
+  },
+  {
+   "say": "Le maire fait ses comptes. Quand une entreprise fait un don, l'État lui rend soixante pour cent en réduction d'impôt.",
+   "shots": [
+    "mayor_calc",
+    "m60_board",
+    "citizen_60"
+   ]
+  },
+  {
+   "say": "Et la facture grimpe : selon la Cour des comptes, ce mécénat coûtait plus de neuf cents millions d'euros par an en 2016 et 2017. Dix fois plus qu'en 2004.",
+   "shots": [
+    "cdc_board",
+    "me_shock4",
+    "taxman_face"
+   ]
+  },
+  {
+   "say": "Une seule fondation, celle de Louis Vuitton, a représenté cinq cent dix-huit millions de réduction d'impôt en onze ans.",
+   "shots": [
+    "flv_board",
+    "rich_proud4",
+    "me_518"
+   ]
+  },
+  {
+   "say": "Alors le maire propose une taxe sur les fondations. Les milliardaires menacent : « Alors on ferme la boulangerie ! »",
+   "shots": [
+    "mayor_tax",
+    "rich_threat",
+    "closed_sign",
+    "citizen_panic"
+   ]
+  },
+  {
+   "say": "La Cour des comptes proposait plus simple : baisser le taux, ou plafonner. Le maire tente cinquante pour cent au lieu de soixante.",
+   "shots": [
+    "piste_board",
+    "mayor_50",
+    "rich_laugh"
+   ]
+  },
+  {
+   "say": "Riposte immédiate : la baguette passe à trois euros… avec leur portrait en plus grand.",
+   "shots": [
+    "price3",
+    "bread_big",
+    "me_sad4"
+   ]
+  },
+  {
+   "say": "Et toi : le mécénat des milliardaires, générosité… ou impôt déguisé ? Dis-le en commentaire.",
+   "shots": [
+    "q4",
+    "end_card"
+   ]
+  }
+ ]
+}
