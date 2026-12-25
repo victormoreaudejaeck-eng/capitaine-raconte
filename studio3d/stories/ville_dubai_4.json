@@ -1,0 +1,92 @@
+{
+ "film": "film_dub4.html",
+ "title1": "",
+ "title2": "",
+ "caption": {
+  "color": "#f2ff4d",
+  "y": 1390,
+  "size": 92,
+  "stroke": 16
+ },
+ "thumb": {
+  "time": 3.6,
+  "lines": [
+   "2 MILLIONS D'ABONNÉS",
+   "CONTRE UN PROGRAMME",
+   "(QUI GAGNE ?)"
+  ],
+  "hl": 1,
+  "top": 1300,
+  "emoji": "🗳️"
+ },
+ "beats": [
+  {
+   "say": "Dans cette ville, c'est l'élection : le maire-influenceur contre le conseil des métiers. Lui a deux millions d'abonnés. Eux ont… un programme.",
+   "shots": [
+    "town_d4",
+    "mayor_face4",
+    "council_wide4",
+    "baker_face4"
+   ]
+  },
+  {
+   "say": "Première surprise : depuis une loi de 2025, même dans les petits villages, on vote pour une liste entière et paritaire. Fini de rayer des noms.",
+   "shots": [
+    "loi25_board",
+    "booth_vote",
+    "nurse_face4"
+   ]
+  },
+  {
+   "say": "Le maire remplit sa liste avec ses abonnés. Petit problème : aucun n'habite ici.",
+   "shots": [
+    "mayor_list",
+    "liste_close",
+    "mayor_shock4"
+   ]
+  },
+  {
+   "say": "Le conseil, lui, s'inspire de Saillans, dans la Drôme : en 2014, une liste citoyenne y gagne la mairie et décide tout en collectif… avant d'être battue en 2020, de peu.",
+   "shots": [
+    "saill_board",
+    "council_meet",
+    "binman_face4"
+   ]
+  },
+  {
+   "say": "Le maire contre-attaque : tirage au sort ! Comme la Convention citoyenne pour le climat : cent cinquante citoyens tirés au sort, cent quarante-neuf propositions… et une partie seulement reprise dans la loi.",
+   "shots": [
+    "mayor_lottery",
+    "ccc_board",
+    "mayor_smug4",
+    "citizen_angry4"
+   ]
+  },
+  {
+   "say": "Grand débat : lui fait un live, eux montrent leur bilan. Le pain, les urgences, les poubelles.",
+   "shots": [
+    "live_phone4",
+    "bilan_board",
+    "baker_bread4",
+    "nurse_proud4"
+   ]
+  },
+  {
+   "say": "Résultat : le conseil gagne, à quelques voix près. Le maire conteste… en live, évidemment.",
+   "shots": [
+    "urn_count",
+    "result_board",
+    "crew_cheer",
+    "mayor_contest"
+   ]
+  },
+  {
+   "say": "Et toi : une mairie sans parti, gérée par des habitants… vraie démocratie, ou amateurisme ? Dis-le en commentaire.",
+   "shots": [
+    "question_d4",
+    "end_card"
+   ]
+  }
+ ],
+ "resolve_shot": "result_board"
+}
