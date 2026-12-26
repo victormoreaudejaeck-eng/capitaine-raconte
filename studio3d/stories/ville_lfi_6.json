@@ -1,0 +1,91 @@
+{
+ "film": "film_lfi6.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "me_revoked",
+ "caption": {
+  "color": "#f2ff4d",
+  "y": 1390,
+  "size": 92,
+  "stroke": 16
+ },
+ "thumb": {
+  "time": 52.4,
+  "lines": [
+   "ÉLU À 9 H",
+   "RÉVOQUÉ À 9 H 10",
+   "(BIENVENUE)"
+  ],
+  "hl": 1,
+  "top": 1300,
+  "emoji": "✍️"
+ },
+ "beats": [
+  {
+   "say": "J'ai fui la ville du vote obligatoire. Sixième ville : ici, on peut révoquer le maire à tout moment. Il suffit d'une pétition.",
+   "shots": [
+    "me_arrive6",
+    "me_face6",
+    "mairie_wide",
+    "petition_sign"
+   ]
+  },
+  {
+   "say": "Comme en Californie, en 2003 : le gouverneur est révoqué, et cent trente-cinq candidats se présentent pour le remplacer. Dont Arnold Schwarzenegger. En 2021, nouvelle tentative : ratée.",
+   "shots": [
+    "cal_board",
+    "candidates",
+    "voter_face6",
+    "newsom_board"
+   ]
+  },
+  {
+   "say": "Au Venezuela, en 2004, un référendum révocatoire vise Hugo Chávez. Il reste, avec environ cinquante-neuf pour cent.",
+   "shots": [
+    "ven_board",
+    "ven_vote",
+    "jurist_face6"
+   ]
+  },
+  {
+   "say": "En France, LFI le propose dans son programme, et les Gilets jaunes réclamaient le RIC. Ici, c'est déjà la règle.",
+   "shots": [
+    "lfi_board",
+    "gj_face6"
+   ]
+  },
+  {
+   "say": "Lundi, le maire ferme la piscine : révoqué. Mardi, le nouveau annonce de la pluie : révoqué. Mercredi, plus personne ne veut être maire.",
+   "shots": [
+    "mayor1",
+    "mayor2_face",
+    "mayor2_out",
+    "empty_mairie"
+   ]
+  },
+  {
+   "say": "Alors on me désigne. Maire à neuf heures… et révoqué à neuf heures dix : j'avais dit bonjour sans sourire.",
+   "shots": [
+    "me_sash",
+    "me_mayor_face",
+    "neighbor_pet",
+    "me_revoked"
+   ]
+  },
+  {
+   "say": "Je fuis encore. Derrière moi, la ville lance une pétition… pour révoquer la pétition.",
+   "shots": [
+    "me_run6",
+    "me_run_face",
+    "pet_pet"
+   ]
+  },
+  {
+   "say": "Et toi : pouvoir révoquer un élu en cours de mandat… vraie démocratie, ou chaos permanent ? Dis-le en commentaire.",
+   "shots": [
+    "question_r6",
+    "end_card"
+   ]
+  }
+ ]
+}
