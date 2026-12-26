@@ -1,0 +1,92 @@
+{
+ "film": "film_velo4.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "deputy_pedal",
+ "caption": {
+  "color": "#f2ff4d",
+  "y": 1390,
+  "size": 92,
+  "stroke": 16
+ },
+ "thumb": {
+  "time": 21.6,
+  "lines": [
+   "LE DÉPUTÉ RN",
+   "CONTRE LA RUE DE L'ÉCOLE",
+   "(IL A PERDU)"
+  ],
+  "hl": 1,
+  "top": 1300,
+  "emoji": "🚸"
+ },
+ "beats": [
+  {
+   "say": "Dans cette ville, après la course, le maire ferme la rue de l'école aux voitures. Une barrière, des fleurs… et des enfants qui courent.",
+   "shots": [
+    "town_v4",
+    "school_street",
+    "barrier_close",
+    "kid_face"
+   ]
+  },
+  {
+   "say": "Pas si fou : à Paris, il existe déjà plus de trois cents rues aux écoles.",
+   "shots": [
+    "rues_board",
+    "kids_play",
+    "parent_face"
+   ]
+  },
+  {
+   "say": "Et le vieux diesel se reconvertit : chauffeur de vélo-cargo. Quatre enfants dans la caisse, zéro goutte de gazole.",
+   "shots": [
+    "cargo_ride",
+    "cargo_close",
+    "cargo_aerial",
+    "driver_face4"
+   ]
+  },
+  {
+   "say": "Le député RN, lui, crie à la « dictature à pédales ». Sa loi pour supprimer les zones à faibles émissions ? Rejetée de justesse en commission, puis bloquée à minuit, sans vote.",
+   "shots": [
+    "deputy_face4",
+    "zfe_board4",
+    "deputy_grr4"
+   ]
+  },
+  {
+   "say": "Il a un autre argument : dans le Grand Paris, les vieilles voitures sont interdites en semaine… mais les amendes sont toujours reportées.",
+   "shots": [
+    "gp_board",
+    "citizen_shrug4",
+    "deputy_smug4"
+   ]
+  },
+  {
+   "say": "Alors, pour le principe, il fonce en 4x4 jusqu'à l'école. Barrière. Et derrière lui, quarante parents à vélo.",
+   "shots": [
+    "suv_drive",
+    "suv_barrier",
+    "deputy_shock4",
+    "bikes_behind"
+   ]
+  },
+  {
+   "say": "Et qui sort en courant ? Sa propre fille, qui veut rentrer en vélo-cargo. Le lendemain, le député pédale. En fronçant les sourcils.",
+   "shots": [
+    "daughter_face",
+    "kids_wave",
+    "deputy_pedal",
+    "deputy_pedal_face"
+   ]
+  },
+  {
+   "say": "Et toi : fermer la rue de l'école aux voitures… bonne idée, ou galère pour les parents ? Dis-le en commentaire.",
+   "shots": [
+    "question_v4",
+    "end_card"
+   ]
+  }
+ ]
+}
