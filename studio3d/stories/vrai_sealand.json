@@ -1,0 +1,96 @@
+{
+ "film": "film_sl.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "heli_land",
+ "caption": {
+  "color": "#ffffff",
+  "y": 1500,
+  "size": 76,
+  "stroke": 12
+ },
+ "thumb": {
+  "time": 8.2,
+  "lines": [
+   "UN PAYS SUR",
+   "2 TOURS DE BÉTON",
+   "(ET C'EST VRAI)"
+  ],
+  "hl": 1,
+  "top": 1300,
+  "arrow": [
+   960,
+   980,
+   720,
+   760
+  ],
+  "emoji": "🏴",
+  "emoji_pos": [
+   40,
+   760
+  ]
+ },
+ "beats": [
+  {
+   "say": "Dans ce pays, il y a un prince, un drapeau… et un seul habitant permanent. Le pays tient sur deux tours de béton, en pleine mer. Et c'est vrai.",
+   "shots": [
+    "aerial_sl",
+    "deck_wide",
+    "resident_face"
+   ]
+  },
+  {
+   "say": "Pendant la Seconde Guerre mondiale, les Britanniques construisent ce fort en mer du Nord, à une douzaine de kilomètres des côtes anglaises. Puis ils l'abandonnent.",
+   "shots": [
+    "map_sl",
+    "ww2_fort",
+    "soldier_face",
+    "fort_doc",
+    "empty_fort"
+   ]
+  },
+  {
+   "say": "En 1967, un ancien major, Roy Bates, s'y installe. Le 2 septembre, jour de l'anniversaire de sa femme, il proclame la Principauté de Sealand.",
+   "shots": [
+    "boat_arrive",
+    "roy_face",
+    "flag_raise",
+    "joan_face"
+   ]
+  },
+  {
+   "say": "En 1968, son fils tire des coups de semonce. Procès en Angleterre… mais le tribunal se déclare incompétent : le fort est hors des eaux britanniques.",
+   "shots": [
+    "court_wide",
+    "judge_face",
+    "court_doc"
+   ]
+  },
+  {
+   "say": "En 1978, pendant que Roy est à l'étranger, un homme d'affaires allemand et des mercenaires prennent le fort, et son fils en otage. Roy revient en hélicoptère… et reprend son pays.",
+   "shots": [
+    "mercs_land",
+    "mike_hostage",
+    "heli_fly",
+    "heli_land",
+    "roy_win"
+   ]
+  },
+  {
+   "say": "Aujourd'hui, aucun État ne reconnaît Sealand. Mais on peut y acheter en ligne un titre de lord ou de baronne.",
+   "shots": [
+    "status_doc",
+    "coast_far",
+    "buyer_face"
+   ]
+  },
+  {
+   "say": "Et toi : Sealand, un vrai pays… ou une blague qui dure depuis 1967 ? Dis-le en commentaire.",
+   "shots": [
+    "q_face",
+    "vrai_sl",
+    "brand_sl"
+   ]
+  }
+ ]
+}

@@ -35,8 +35,12 @@ Prends la première ligne non cochée de la liste demandée, puis coche-la avec 
 - [x] vrai_talkeetna : Talkeetna (Alaska), le village dont le « maire » honoraire était un chat, Stubbs, pendant une vingtaine d'années. Vérifier les dates (1997-2017), le statut réel (village non incorporé, titre honoraire), la célébrité touristique.
 - [x] vrai_giethoorn : Giethoorn (Pays-Bas), le village sans routes où l'on circule en barque sur les canaux. Vérifier l'origine des canaux (tourbe), le nombre d'habitants, les ponts, l'afflux de touristes et les mesures prises.
 - [x] vrai_civita : Civita di Bagnoregio (Italie), « la ville qui meurt », perchée sur un éperon d'argile qui s'érode, reliée par un pont piéton. Vérifier le nombre d'habitants, l'érosion, le billet d'entrée payant (depuis 2013 ?).
-- [ ] vrai_sealand : Sealand, ancienne plateforme militaire britannique au large de l'Angleterre, déclarée « principauté » en 1967 par Roy Bates. Vérifier les dates, la tentative de prise de 1978, le statut (non reconnu), les titres vendus.
+- [x] vrai_sealand : Sealand, ancienne plateforme militaire britannique au large de l'Angleterre, déclarée « principauté » en 1967 par Roy Bates. Vérifier les dates, la tentative de prise de 1978, le statut (non reconnu), les titres vendus.
 - [ ] vrai_y : Y (Somme), la commune au nom le plus court de France, une seule lettre. Vérifier l'origine du nom, le nombre d'habitants, les panneaux volés, le nom des habitants.
+- [ ] vrai_faisans : l'île des Faisans (Bidassoa), qui change de pays tous les six mois entre la France et l'Espagne. Vérifier le traité des Pyrénées (1659), le calendrier exact de l'alternance, le mariage de Louis XIV, l'accès interdit au public.
+- [ ] vrai_kiruna : Kiruna (Suède), la ville qu'on déménage pièce par pièce à cause de la mine de fer. Vérifier les dates, la distance, l'église déplacée, le nouveau centre-ville, le rôle de LKAB.
+- [ ] vrai_hans : l'île Hans, la « guerre du whisky » entre le Canada et le Danemark (bouteilles laissées sur l'île) et le partage de 2022. Vérifier les dates, les bouteilles (whisky canadien, schnaps danois), la frontière terrestre créée.
+- [ ] vrai_chicken : Chicken (Alaska), village nommé « Chicken » parce que les habitants ne savaient pas écrire « ptarmigan ». Vérifier l'origine du nom, le nombre d'habitants, la ruée vers l'or, le festival.
 
 ## Liste VILLE : « Dans cette ville… » (satire débile, fiction humoristique)
 
