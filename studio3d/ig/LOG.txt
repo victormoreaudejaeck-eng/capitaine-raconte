@@ -79,3 +79,4 @@
 2026-12-26 ville_bayrou_centre_3
 2026-12-27 ville_macron_3
 2026-12-27 vrai_hallstatt_chine
+2026-12-27 ville_ecolo_velo_3
