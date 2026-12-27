@@ -78,3 +78,4 @@
 2026-12-26 vrai_oymyakon
 2026-12-26 ville_bayrou_centre_3
 2026-12-27 ville_macron_3
+2026-12-27 vrai_hallstatt_chine
