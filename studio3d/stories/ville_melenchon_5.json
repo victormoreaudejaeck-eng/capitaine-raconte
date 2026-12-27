@@ -1,0 +1,92 @@
+{
+ "film": "film_mel5.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "tops_queue",
+ "caption": {
+  "color": "#f2ff4d",
+  "y": 1390,
+  "size": 92,
+  "stroke": 16
+ },
+ "thumb": {
+  "time": 9.8,
+  "lines": [
+   "LES MILLIARDAIRES",
+   "VIVENT SUR UN YACHT",
+   "(PLUS DE PAIN)"
+  ],
+  "hl": 1,
+  "top": 1300,
+  "emoji": "🛥️"
+ },
+ "beats": [
+  {
+   "say": "Partie cinq. Les milliardaires en ont assez de compter les jours. Alors ils créent leur propre ville… sur un yacht, en pleine mer. Pour ne résider nulle part.",
+   "shots": [
+    "yacht_wide",
+    "tops_deck",
+    "yacht_side",
+    "top_face5"
+   ]
+  },
+  {
+   "say": "Le yacht prend le pavillon le plus arrangeant. Comme beaucoup de navires : Panama, le Liberia et les îles Marshall immatriculent à eux trois environ quarante pour cent du tonnage mondial.",
+   "shots": [
+    "flag_close",
+    "flags_board",
+    "top_smug5"
+   ]
+  },
+  {
+   "say": "L'idée n'est même pas neuve : en 2008, Peter Thiel, cofondateur de PayPal, donnait cinq cent mille dollars pour lancer des villes flottantes.",
+   "shots": [
+    "thiel_board",
+    "top_dream",
+    "tops_cheer5"
+   ]
+  },
+  {
+   "say": "Premier matin : pas de pain. Il manque un boulanger, une infirmière, un chauffeur.",
+   "shots": [
+    "brunch_empty",
+    "top_sad5",
+    "staff_list"
+   ]
+  },
+  {
+   "say": "Ils appellent la ville. Réponse : on vient… avec un contrat. Salaire déclaré, retour le soir, et nos impôts en France.",
+   "shots": [
+    "tops_phone5",
+    "baker_contract",
+    "contract_close",
+    "nurse_face5"
+   ]
+  },
+  {
+   "say": "Et Bernard rappelle un détail : les États-Unis taxent leurs citoyens où qu'ils vivent. Même en pleine mer.",
+   "shots": [
+    "us_board",
+    "bern_face5",
+    "tops_worry",
+    "top_us_shock"
+   ]
+  },
+  {
+   "say": "Au bout d'une semaine, le yacht rentre au port. Officiellement : une escale technique. En vrai… pour une baguette.",
+   "shots": [
+    "yacht_port",
+    "tops_queue",
+    "top_bread",
+    "baker_face5"
+   ]
+  },
+  {
+   "say": "Et toi : un milliardaire qui ne vit nulle part… il devrait payer ses impôts où ? Dis-le en commentaire.",
+   "shots": [
+    "q5",
+    "end_card"
+   ]
+  }
+ ]
+}
