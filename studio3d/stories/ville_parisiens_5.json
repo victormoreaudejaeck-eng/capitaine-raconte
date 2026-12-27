@@ -1,0 +1,91 @@
+{
+ "film": "film_pari5.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "queue5",
+ "caption": {
+  "color": "#f2ff4d",
+  "y": 1390,
+  "size": 92,
+  "stroke": 16
+ },
+ "thumb": {
+  "time": 13.4,
+  "lines": [
+   "LA BOULANGERIE",
+   "DEVIENT UN COWORKING",
+   "(PLUS DE PAIN)"
+  ],
+  "hl": 1,
+  "top": 1300,
+  "emoji": "🥖"
+ },
+ "beats": [
+  {
+   "say": "Partie cinq. Relégué au poulailler, je partage ma chambre avec quatre poules. Réveil : cinq heures du matin.",
+   "shots": [
+    "coop_wide5",
+    "me_face5p",
+    "coop_dawn",
+    "hen_close5"
+   ]
+  },
+  {
+   "say": "Pendant ce temps, le nouveau transforme l'ancienne boulangerie… en espace de coworking. Wifi fibre, café en capsules. Et zéro baguette.",
+   "shots": [
+    "cowork_front",
+    "newbie_face5",
+    "workers"
+   ]
+  },
+  {
+   "say": "Il dit que c'est l'avenir : il y a plus de quatre mille tiers-lieux en France.",
+   "shots": [
+    "tiers_board",
+    "newbie_proud"
+   ]
+  },
+  {
+   "say": "Mais le village n'a plus de pain. Comme beaucoup d'autres : en 2021, selon l'Insee, soixante-deux pour cent des communes n'avaient plus aucun commerce de proximité. Contre vingt-cinq pour cent en 1980.",
+   "shots": [
+    "no_bread",
+    "nobread_close",
+    "insee_board",
+    "folk_sad5"
+   ]
+  },
+  {
+   "say": "Le maire installe un guichet France Services dans le coworking. Il y en a près de deux mille neuf cents en France. On peut y faire sa carte grise… pas acheter une baguette.",
+   "shots": [
+    "mayor_fs",
+    "fs_board",
+    "mayor_face5"
+   ]
+  },
+  {
+   "say": "Pourtant, depuis 2022, la baguette est au patrimoine immatériel de l'UNESCO.",
+   "shots": [
+    "unesco_board",
+    "baker_wide",
+    "baker_face5"
+   ]
+  },
+  {
+   "say": "Alors les poules et moi, on s'y met : du pain cuit dans le four du poulailler. La file d'attente va jusqu'au coworking. Le nouveau, lui, commande en visio.",
+   "shots": [
+    "me_oven",
+    "breads_close",
+    "hen_proud",
+    "queue5",
+    "newbie_zoom"
+   ]
+  },
+  {
+   "say": "Et toi : dans un village, tu préfères un coworking… ou une boulangerie ? Dis-le en commentaire.",
+   "shots": [
+    "q5",
+    "end_card"
+   ]
+  }
+ ]
+}

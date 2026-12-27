@@ -1,0 +1,19 @@
+// ===================== « LES PARISIENS SONT INTERDITS » PARTIE 5 : le coworking dans la boulangerie =====================
+Object.assign(BOARD, {
+  tiers: pSign([['TIERS-LIEUX EN FRANCE', 66, 120], ['PLUS DE 4 000', 116, 300, '#ffe14d'], ['recensés en 2026', 60, 430], ['source : France Tiers-Lieux', 46, 560]], '#1d4f91'),
+  insee: pSign([['COMMUNES SANS AUCUN', 62, 110], ['COMMERCE DE PROXIMITÉ', 62, 190], ['1980 : 25 %', 96, 330], ['2021 : 62 %', 116, 470, '#ffe14d'], ['source : Insee', 46, 585]], '#8a2a2a'),
+  fs: pSign([['FRANCE SERVICES', 84, 130], ['PRÈS DE 2 900', 110, 300, '#ffe14d'], ['guichets en France', 62, 420], ['papiers : oui · pain : non', 54, 550]], '#1f6f3f'),
+  unesco: pSign([['30 NOVEMBRE 2022', 70, 120], ['LA BAGUETTE', 120, 290, '#ffe14d'], ['AU PATRIMOINE IMMATÉRIEL', 56, 410], ['DE L\'UNESCO', 70, 520]], '#1d4f91'),
+});
+const cowSign = new THREE.Mesh(new THREE.PlaneGeometry(9.2, 1.7), toon(0xffffff, {map: canvasTex(512, 96, (c) => { c.fillStyle = '#222'; c.fillRect(0, 0, 512, 96); c.fillStyle = '#7CFC9A'; c.font = '800 52px sans-serif'; c.textAlign = 'center'; c.fillText('COWORKING ☕ WIFI', 256, 66); })})); scene.add(cowSign);
+const noBread = new THREE.Mesh(new THREE.PlaneGeometry(2.6, 1.3), toon(0xffffff, {map: pSign([['PLUS DE PAIN', 120, 280, '#e1000f'], ['depuis lundi', 70, 450, '#222']], '#ffffff', '#e1000f', 1024, 600)})); scene.add(noBread);
+const fsSign = new THREE.Mesh(new THREE.PlaneGeometry(2.4, .9), toon(0xffffff, {map: pSign([['FRANCE SERVICES', 110, 330, '#fff']], '#1d4f91', '#fff', 1024, 480)})); scene.add(fsSign);
+// bureaux du coworking
+const desk = new THREE.Group(); scene.add(desk); { const top = new THREE.Mesh(new THREE.BoxGeometry(6, .15, 1.6), toon(0xd8c8a8)); top.position.y = 1.7; desk.add(top); for (const x of [-2.8, 2.8]) for (const z of [-.6, .6]){ const l = new THREE.Mesh(new THREE.BoxGeometry(.12, 1.7, .12), toon(0x333333)); l.position.set(x, .85, z); desk.add(l); }
+  for (let i = 0; i < 3; i++){ const lp = new THREE.Group(); lp.position.set(-2 + i * 2, 1.78, .1); desk.add(lp); const base = new THREE.Mesh(new THREE.BoxGeometry(.9, .05, .6), toon(0xb0b0b8, {metalness: .5})); lp.add(base); const sc = new THREE.Mesh(new THREE.BoxGeometry(.9, .6, .04), toon(0xb0b0b8, {metalness: .5})); sc.position.set(0, .3, -.3); sc.rotation.x = -.2; lp.add(sc); const g = new THREE.Mesh(new THREE.PlaneGeometry(.8, .5), toon(0x9ad0ff)); g.position.set(0, .3, -.27); g.rotation.x = -.2; lp.add(g); } }
+// four à pain dans le poulailler
+const oven = new THREE.Group(); scene.add(oven); { const base = new THREE.Mesh(new THREE.BoxGeometry(2.4, 1.2, 2.4), toon(0x9a5a3a)); base.position.y = .6; oven.add(base); const dome = new THREE.Mesh(new THREE.SphereGeometry(1.15, 18, 12, 0, Math.PI * 2, 0, Math.PI / 2), toon(0xb8703a)); dome.position.y = 1.2; oven.add(dome);
+  const mouth = new THREE.Mesh(new THREE.CircleGeometry(.45, 16, 0, Math.PI), new THREE.MeshBasicMaterial({color: 0xff8a2a})); mouth.position.set(0, 1.22, 1.16); oven.add(mouth); }
+const breads = Array.from({length: 8}, () => { const b = new THREE.Mesh(new THREE.CapsuleGeometry(.12, .9, 4, 8), toon(0xd8a050)); b.rotation.z = Math.PI / 2; scene.add(b); return b; });
+const zoomPhone = new THREE.Mesh(new THREE.PlaneGeometry(2.2, 3.6), toon(0xffffff, {map: canvasTex(360, 600, (c) => { c.fillStyle = '#111'; c.fillRect(0, 0, 360, 600); c.fillStyle = '#2a6aff'; c.fillRect(0, 0, 360, 60); c.fillStyle = '#fff'; c.font = '700 30px sans-serif'; c.textAlign = 'center'; c.fillText('● VISIO', 180, 42); c.fillStyle = '#c8b89a'; c.fillRect(110, 180, 140, 150); c.fillStyle = '#1a1410'; c.fillRect(110, 170, 140, 40); c.fillStyle = '#fff'; c.font = '800 34px sans-serif'; c.fillText('« Une baguette,', 180, 420); c.fillText('livrée ? »', 180, 470); })})); scene.add(zoomPhone);
+ALL.push(cowSign, noBread, fsSign, desk, oven, ...breads, zoomPhone);
