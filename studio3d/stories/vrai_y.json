@@ -1,0 +1,89 @@
+{
+ "film": "film_y.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "selfie_sign",
+ "caption": {
+  "color": "#ffffff",
+  "y": 1500,
+  "size": 76,
+  "stroke": 12
+ },
+ "thumb": {
+  "time": 5.0,
+  "lines": [
+   "CE VILLAGE",
+   "S'APPELLE « Y »",
+   "(ET C'EST VRAI)"
+  ],
+  "hl": 1,
+  "top": 1300,
+  "emoji": "🔤"
+ },
+ "beats": [
+  {
+   "say": "Dans ce village, le nom tient en une seule lettre. Une. Et c'est vrai.",
+   "shots": [
+    "aerial_y",
+    "sign_close",
+    "villager_face"
+   ]
+  },
+  {
+   "say": "Il s'appelle Y. Il est dans la Somme, et c'est la seule commune de France dont le nom n'a qu'une lettre.",
+   "shots": [
+    "map_y",
+    "sign_wide",
+    "name_doc"
+   ]
+  },
+  {
+   "say": "Ses habitants s'appellent les Ypsiloniens. Ils sont un peu moins d'une centaine aujourd'hui.",
+   "shots": [
+    "villagers",
+    "pop_doc_y",
+    "villager_face2"
+   ]
+  },
+  {
+   "say": "Au dix-neuvième siècle, le village était plus peuplé : deux cent vingt-six habitants en 1866.",
+   "shots": [
+    "farm_1866",
+    "farmer_face",
+    "village_wide"
+   ]
+  },
+  {
+   "say": "Pendant la Première Guerre mondiale, Y est détruit. Il est reconstruit après la guerre, et reçoit la Croix de guerre.",
+   "shots": [
+    "ruins_y",
+    "rebuild",
+    "builder_face"
+   ]
+  },
+  {
+   "say": "D'où vient ce nom ? Personne n'en est vraiment sûr. Dans les vieux textes latins, on le trouve écrit Iacum, ou Ycium.",
+   "shots": [
+    "latin_doc",
+    "scholar_face",
+    "church_y"
+   ]
+  },
+  {
+   "say": "Aujourd'hui, des automobilistes s'arrêtent juste pour une photo devant le panneau. Le plus court de France.",
+   "shots": [
+    "car_stop",
+    "selfie_sign",
+    "tourist_face_y"
+   ]
+  },
+  {
+   "say": "Et toi : habiter à Y, c'est génial… ou tu passerais ta vie à épeler ton adresse ? Dis-le en commentaire.",
+   "shots": [
+    "q_face_y",
+    "vrai_y",
+    "brand_y"
+   ]
+  }
+ ]
+}
