@@ -81,3 +81,4 @@ ville_macron_3
 vrai_hallstatt_chine
 ville_ecolo_velo_3
 ville_glucksmann_4
+vrai_kennecott
