@@ -104,3 +104,4 @@ ville_parisiens_5
 vrai_y
 ville_melenchon_5
 ville_chocolatine_6
+vrai_faisans

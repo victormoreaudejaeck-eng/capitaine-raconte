@@ -1,0 +1,83 @@
+{
+ "film": "film_fa.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "flag_fr",
+ "caption": {
+  "color": "#ffffff",
+  "y": 1500,
+  "size": 76,
+  "stroke": 12
+ },
+ "thumb": {
+  "time": 5.0,
+  "lines": [
+   "CETTE ÎLE CHANGE",
+   "DE PAYS TOUS LES 6 MOIS",
+   "(ET C'EST VRAI)"
+  ],
+  "hl": 1,
+  "top": 1300,
+  "emoji": "🏝️"
+ },
+ "beats": [
+  {
+   "say": "Sur cette île, on est en France… la moitié de l'année. L'autre moitié, en Espagne. Et c'est vrai.",
+   "shots": [
+    "aerial_fa",
+    "flag_swap",
+    "local_face"
+   ]
+  },
+  {
+   "say": "C'est l'île des Faisans, sur la Bidassoa, la rivière entre Hendaye et Irun. Une petite île sans habitants, et interdite au public.",
+   "shots": [
+    "map_fa",
+    "river_wide",
+    "no_entry"
+   ]
+  },
+  {
+   "say": "En 1659, la France et l'Espagne y signent la paix : le traité des Pyrénées. Il prévoit même un mariage : Louis XIV épousera l'infante d'Espagne, Marie-Thérèse.",
+   "shots": [
+    "pavil_1659",
+    "diplo_fr",
+    "treaty_doc",
+    "diplo_es"
+   ]
+  },
+  {
+   "say": "Depuis, l'île est partagée. Du premier février au trente et un juillet, elle est espagnole. Du premier août au trente et un janvier, française.",
+   "shots": [
+    "cal_doc",
+    "flag_es",
+    "flag_fr",
+    "island_side"
+   ]
+  },
+  {
+   "say": "Deux officiers de marine, l'un espagnol, l'autre français, s'en occupent à tour de rôle.",
+   "shots": [
+    "boats",
+    "off_fr_face",
+    "off_es_face"
+   ]
+  },
+  {
+   "say": "C'est le plus petit condominium du monde : un territoire partagé par deux pays. Un petit monument y rappelle le traité.",
+   "shots": [
+    "monument",
+    "condo_doc",
+    "local_face2"
+   ]
+  },
+  {
+   "say": "Et toi : un endroit qui change de pays tous les six mois… génial, ou un vrai casse-tête ? Dis-le en commentaire.",
+   "shots": [
+    "q_face_fa",
+    "vrai_fa",
+    "brand_fa"
+   ]
+  }
+ ]
+}
