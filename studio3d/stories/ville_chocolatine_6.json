@@ -1,0 +1,92 @@
+{
+ "film": "film_choc6.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "trucks_stop",
+ "caption": {
+  "color": "#f2ff4d",
+  "y": 1390,
+  "size": 92,
+  "stroke": 16
+ },
+ "thumb": {
+  "time": 13.6,
+  "lines": [
+   "SON JURY ?",
+   "SES COUSINS",
+   "(20/20 PARTOUT)"
+  ],
+  "hl": 1,
+  "top": 1300,
+  "emoji": "🥐"
+ },
+ "beats": [
+  {
+   "say": "Partie six. Le traité viennoiserie est ratifié. Maintenant, il faut l'appliquer. Règle numéro un : un jury de goûteurs indépendants note les croissants.",
+   "shots": [
+    "rule_board",
+    "jury_real",
+    "me_face6"
+   ]
+  },
+  {
+   "say": "Mais le maire de Ville Couque remplace le jury… par ses cousins. Résultat : tous ses croissants ont vingt sur vingt.",
+   "shots": [
+    "mayorB_smug",
+    "jury_cousins",
+    "cousin_face",
+    "score_board",
+    "mayorC_shock"
+   ]
+  },
+  {
+   "say": "Les autres villes portent plainte. Comme pour la Pologne en 2021 : la Cour de justice de l'Union lui inflige un million d'euros par jour, à cause de sa chambre disciplinaire des juges.",
+   "shots": [
+    "court_wide",
+    "pl_board",
+    "judge_face6"
+   ]
+  },
+  {
+   "say": "Et pour la Hongrie en 2024 : deux cents millions d'euros d'amende, plus un million par jour, pour sa politique d'asile.",
+   "shots": [
+    "hu_board6",
+    "mayorP_face6",
+    "mayorB_shock6"
+   ]
+  },
+  {
+   "say": "Ici, l'astreinte, c'est un croissant par jour. Ville Couque ne paie pas.",
+   "shots": [
+    "ast_board",
+    "croissant_wait",
+    "mayorB_refuse"
+   ]
+  },
+  {
+   "say": "Alors on gèle ses livraisons de beurre. Comme les six virgule trois milliards d'euros de fonds européens gelés pour la Hongrie en décembre 2022.",
+   "shots": [
+    "trucks_stop",
+    "butter_ice",
+    "freeze_board",
+    "baker_sad6"
+   ]
+  },
+  {
+   "say": "Ville Couque promet une réforme. On dégèle enfin le beurre… Trop tard : il a fondu.",
+   "shots": [
+    "mayorB_promise",
+    "unfreeze",
+    "puddle_close",
+    "me_shrug6"
+   ]
+  },
+  {
+   "say": "Et toi : quand un pays ne respecte pas les règles européennes, faut-il lui couper les fonds… ou c'est une atteinte à sa souveraineté ? Dis-le en commentaire.",
+   "shots": [
+    "q6",
+    "end_card"
+   ]
+  }
+ ]
+}
