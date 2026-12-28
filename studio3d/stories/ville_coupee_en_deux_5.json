@@ -1,0 +1,91 @@
+{
+ "film": "film_mur5.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "van_arrive",
+ "caption": {
+  "color": "#f2ff4d",
+  "y": 1390,
+  "size": 92,
+  "stroke": 16
+ },
+ "thumb": {
+  "time": 11.3,
+  "lines": [
+   "PERSONNE",
+   "N'ARRIVE À NOMMER",
+   "UN BOULANGER"
+  ],
+  "hl": 1,
+  "top": 1300,
+  "emoji": "🥖"
+ },
+ "beats": [
+  {
+   "say": "Partie cinq. Le boulanger est renversé, et le four est froid. Il faut nommer un remplaçant.",
+   "shots": [
+    "oven_cold5",
+    "bakery_empty",
+    "post_board",
+    "mayors_look"
+   ]
+  },
+  {
+   "say": "La mairie LFI propose sa candidate. La mairie RN dit non. La mairie RN propose le sien. La mairie LFI dit non.",
+   "shots": [
+    "candL_show",
+    "mayorR_no",
+    "candR_show",
+    "mayorL_no"
+   ]
+  },
+  {
+   "say": "Ça vous rappelle quelque chose ? En 2024, après les législatives, il faut près de deux mois pour nommer Michel Barnier, le 5 septembre. Trois mois plus tard, il est censuré.",
+   "shots": [
+    "barnier5",
+    "citizen_face5",
+    "mayorL_face5"
+   ]
+  },
+  {
+   "say": "Puis François Bayrou, nommé le 13 décembre 2024. Le 8 septembre 2025, l'Assemblée lui refuse sa confiance.",
+   "shots": [
+    "bayrou5",
+    "candR_out",
+    "mayorR_smug5"
+   ]
+  },
+  {
+   "say": "Puis Sébastien Lecornu. Le 6 octobre 2025, son premier gouvernement tombe… en quelques heures. Quatre jours plus tard, il est renommé.",
+   "shots": [
+    "lecornu5",
+    "candL_quit",
+    "candL_back"
+   ]
+  },
+  {
+   "say": "Ici, trente jours passent. Toujours pas de boulanger. Alors la ville commande son pain… à la ville d'à côté.",
+   "shots": [
+    "day_board",
+    "folk_wait",
+    "van_arrive",
+    "bread_close5"
+   ]
+  },
+  {
+   "say": "Le pain est délicieux. Et les habitants ont une idée : et si on prenait aussi leur maire ?",
+   "shots": [
+    "folk_idea",
+    "mayorN_face",
+    "mayors_shock5"
+   ]
+  },
+  {
+   "say": "Et toi : quand personne n'a la majorité, il vaut mieux un compromis… ou de nouvelles élections ? Dis-le en commentaire.",
+   "shots": [
+    "q5",
+    "end_card"
+   ]
+  }
+ ]
+}
