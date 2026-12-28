@@ -82,3 +82,4 @@
 2026-12-27 ville_ecolo_velo_3
 2026-12-28 ville_glucksmann_4
 2026-12-28 vrai_kennecott
+2026-12-28 ville_lr_3
