@@ -1,0 +1,83 @@
+{
+ "film": "film_imp5.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "queue5i",
+ "caption": {
+  "color": "#f2ff4d",
+  "y": 1390,
+  "size": 92,
+  "stroke": 16
+ },
+ "thumb": {
+  "time": 32.7,
+  "lines": [
+   "UN MUSÉE PAYÉ À 60 %",
+   "OUVERT 2 H",
+   "PAR MOIS"
+  ],
+  "hl": 1,
+  "top": 1300,
+  "emoji": "🏛️"
+ },
+ "beats": [
+  {
+   "say": "Partie cinq. Après la boulangerie, les milliardaires ouvrent un musée : le Musée de la Baguette. Façade en verre, nom en lettres d'or, et une baguette géante au milieu.",
+   "shots": [
+    "museum_wide",
+    "inside_museum",
+    "rich_face5",
+    "me_face5i",
+    "giant_close"
+   ]
+  },
+  {
+   "say": "C'est toujours du mécénat : soixante pour cent du don remboursés en réduction d'impôt.",
+   "shots": [
+    "m60_5",
+    "citizen_60b"
+   ]
+  },
+  {
+   "say": "Avec une limite : vingt mille euros ou cinq pour mille du chiffre d'affaires. Pour un empire du luxe, ça laisse de la marge. Et ce qui dépasse se reporte sur les cinq années suivantes.",
+   "shots": [
+    "plaf_board",
+    "rich_smug5",
+    "taxman5"
+   ]
+  },
+  {
+   "say": "Le maire veut visiter. Horaires : le premier mardi du mois, de quatorze à seize heures.",
+   "shots": [
+    "mayor_door",
+    "hours_close",
+    "citizen_door",
+    "mayor_shock5i"
+   ]
+  },
+  {
+   "say": "Il revient le bon mardi : complet. Réservé aux amis de la fondation.",
+   "shots": [
+    "queue5i",
+    "rich_wave",
+    "me_sad5i"
+   ]
+  },
+  {
+   "say": "Petite consolation : depuis 2020, au-delà de deux millions d'euros de dons, la réduction tombe à quarante pour cent. Réponse des milliardaires : alors on ouvre deux musées.",
+   "shots": [
+    "p40_board",
+    "rich_laugh5",
+    "two_museums",
+    "mayor_calc5"
+   ]
+  },
+  {
+   "say": "Et toi : faut-il plafonner la réduction d'impôt des dons des milliardaires ? Oui ou non ? Dis-le en commentaire.",
+   "shots": [
+    "q5",
+    "end_card"
+   ]
+  }
+ ]
+}
