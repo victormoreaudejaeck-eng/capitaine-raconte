@@ -1,0 +1,86 @@
+{
+ "film": "film_smic5.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "mayor_mirror",
+ "caption": {
+  "color": "#f2ff4d",
+  "y": 1390,
+  "size": 92,
+  "stroke": 16
+ },
+ "thumb": {
+  "time": 36.0,
+  "lines": [
+   "LA MAIRIE AUSSI",
+   "PAIE SOUS LE SMIC",
+   "(ET C'EST VRAI)"
+  ],
+  "hl": 1,
+  "top": 1300,
+  "emoji": "🧾"
+ },
+ "beats": [
+  {
+   "say": "Partie cinq. La ville a tranché : les branches qui paient sous le SMIC seront sanctionnées. Le maire signe l'arrêté. Gérard applaudit.",
+   "shots": [
+    "mayor_sign",
+    "arrete_board",
+    "folk_cheer5",
+    "gerard_cheer"
+   ]
+  },
+  {
+   "say": "Il s'inspire d'une vraie loi, celle d'août 2022 : quand le SMIC monte, une branche doit ouvrir des négociations sous quarante-cinq jours. Et si ses minima restent trop bas, elle peut être fusionnée avec une autre.",
+   "shots": [
+    "law2022",
+    "gerard_face5",
+    "boss_scared5"
+   ]
+  },
+  {
+   "say": "Mais un agent municipal lève la main : et à la mairie ? Le premier échelon aussi est sous le SMIC.",
+   "shots": [
+    "agent_hand",
+    "agent_face5",
+    "citizens_turn",
+    "mayor_shock5"
+   ]
+  },
+  {
+   "say": "Et c'est vrai : dans la fonction publique, le traitement minimum est à mille huit cent un euros brut par mois. Le SMIC, depuis décembre : mille huit cent quatre-vingt-dix-sept.",
+   "shots": [
+    "fp_board",
+    "fp_close"
+   ]
+  },
+  {
+   "say": "Alors on ajoute une rustine : l'indemnité différentielle, qui comble l'écart, depuis 1991. Et pendant ce temps, le point d'indice est gelé depuis juillet 2023.",
+   "shots": [
+    "diff_board",
+    "mayor_wince",
+    "point_board",
+    "agent_sad5",
+    "gerard_point"
+   ]
+  },
+  {
+   "say": "Le maire doit donc se sanctionner lui-même. Il ouvre une négociation… avec lui-même. Première réunion : il fixe la date de la deuxième.",
+   "shots": [
+    "mayor_mirror",
+    "self_nego",
+    "cal5",
+    "gerard_laugh",
+    "boss_relief",
+    "mayor_smile5"
+   ]
+  },
+  {
+   "say": "Et toi : faut-il augmenter les fonctionnaires… même si ça creuse la dette ? Dis-le en commentaire.",
+   "shots": [
+    "q5",
+    "end_card"
+   ]
+  }
+ ]
+}
