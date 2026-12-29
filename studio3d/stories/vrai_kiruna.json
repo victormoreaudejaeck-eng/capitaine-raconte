@@ -1,0 +1,84 @@
+{
+ "film": "film_ki.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "church_trailer",
+ "caption": {
+  "color": "#ffffff",
+  "y": 1500,
+  "size": 76,
+  "stroke": 12
+ },
+ "thumb": {
+  "time": 6.4,
+  "lines": [
+   "ILS DÉMÉNAGENT",
+   "TOUTE LA VILLE",
+   "(ET C'EST VRAI)"
+  ],
+  "hl": 1,
+  "top": 1300,
+  "emoji": "⛪"
+ },
+ "beats": [
+  {
+   "say": "Dans cette ville, on déménage… la ville entière. Les maisons, la mairie, et même l'église. Et c'est vrai.",
+   "shots": [
+    "aerial_ki",
+    "church_roll",
+    "local_face_k"
+   ]
+  },
+  {
+   "say": "Kiruna, en Suède, au-delà du cercle polaire. Sous la ville : une immense mine de fer, exploitée par l'entreprise publique LKAB.",
+   "shots": [
+    "map_k",
+    "mine_wide",
+    "miner_face"
+   ]
+  },
+  {
+   "say": "En creusant, la mine fragilise le sol. En 2004, LKAB prévient la commune : il faut déplacer le centre-ville, quelques kilomètres plus à l'est.",
+   "shots": [
+    "cracks_k",
+    "cracks_close",
+    "move_doc",
+    "mayor_face_k"
+   ]
+  },
+  {
+   "say": "Environ six mille habitants et trois mille logements doivent bouger. Premier bâtiment de la nouvelle ville : la mairie, surnommée le Cristal.",
+   "shots": [
+    "people_doc",
+    "hall_new",
+    "family_face"
+   ]
+  },
+  {
+   "say": "En août 2025, c'est au tour de la grande église en bois : six cent soixante-douze tonnes, posées sur des remorques géantes. Cinq kilomètres, à un demi-kilomètre par heure. Deux jours de route.",
+   "shots": [
+    "church_still",
+    "church_trailer",
+    "church_doc",
+    "wheels_close",
+    "watcher_face"
+   ]
+  },
+  {
+   "say": "Au total, vingt-trois bâtiments historiques font le voyage. Et sous l'ancienne ville, la mine continue de creuser.",
+   "shots": [
+    "house_move",
+    "mine_again",
+    "miner_face2"
+   ]
+  },
+  {
+   "say": "Et toi : déplacer toute une ville pour une mine… progrès, ou sacrifice ? Dis-le en commentaire.",
+   "shots": [
+    "q_face_k",
+    "vrai_k",
+    "brand_k"
+   ]
+  }
+ ]
+}
