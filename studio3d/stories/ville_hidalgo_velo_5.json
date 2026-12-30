@@ -1,0 +1,85 @@
+{
+ "film": "film_velo5.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "mayor_sign5",
+ "caption": {
+  "color": "#f2ff4d",
+  "y": 1390,
+  "size": 92,
+  "stroke": 16
+ },
+ "thumb": {
+  "time": 55.2,
+  "lines": [
+   "LE DÉPUTÉ ANTI-ZFE",
+   "FAIT CAMPAGNE",
+   "EN VÉLO-CARGO"
+  ],
+  "hl": 1,
+  "top": 1300,
+  "emoji": "🚲"
+ },
+ "beats": [
+  {
+   "say": "Partie cinq. Le député RN pédale toujours… mais il vise plus haut : la présidentielle. Pour être candidat, il faut cinq cents parrainages d'élus.",
+   "shots": [
+    "town_v5",
+    "deputy_face5",
+    "parr_board",
+    "deputy_count"
+   ]
+  },
+  {
+   "say": "Problème : les maires sont dans les rues aux écoles, fermées aux voitures. Alors il fait sa tournée en vélo-cargo. Slogan : « Pour les familles ! »",
+   "shots": [
+    "suv_blocked5",
+    "cargo_tour",
+    "slogan_close",
+    "kid_cargo5"
+   ]
+  },
+  {
+   "say": "Son programme, lui, n'a pas bougé : supprimer les zones à faibles émissions. En mai 2026, le Conseil constitutionnel avait censuré cette suppression, glissée dans une loi de simplification.",
+   "shots": [
+    "deputy_prog",
+    "cc26_board",
+    "deputy_grr5"
+   ]
+  },
+  {
+   "say": "Au marché, une mère l'arrête : le bonus vélo de l'État a été supprimé début 2025. Lui a payé son vélo-cargo plein tarif.",
+   "shots": [
+    "mom_face5",
+    "bonus_board",
+    "deputy_paid"
+   ]
+  },
+  {
+   "say": "Il récolte des centaines de signatures… de parents d'élèves. Sauf que seuls les élus comptent. Zéro parrainage.",
+   "shots": [
+    "sign_queue",
+    "mom_sign",
+    "sheet_close",
+    "deputy_shock5"
+   ]
+  },
+  {
+   "say": "Le maire de la ville du vélo accepte de signer, au nom de la démocratie. À une condition : qu'il reste à pédales jusqu'au premier tour.",
+   "shots": [
+    "mayor_sign5",
+    "mayor_face5",
+    "kids_cheer5",
+    "deputy_pedal5",
+    "deputy_pedal_face5"
+   ]
+  },
+  {
+   "say": "Et toi : supprimer les ZFE… liberté pour les automobilistes, ou recul pour la santé ? Dis-le en commentaire.",
+   "shots": [
+    "question_v5",
+    "end_card"
+   ]
+  }
+ ]
+}
