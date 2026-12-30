@@ -1,0 +1,88 @@
+{
+ "film": "film_dub5.html",
+ "title1": "",
+ "title2": "",
+ "caption": {
+  "color": "#f2ff4d",
+  "y": 1390,
+  "size": 92,
+  "stroke": 16
+ },
+ "thumb": {
+  "time": 19.2,
+  "lines": [
+   "IL CONTESTE",
+   "À 17 H 59",
+   "LE 5e JOUR"
+  ],
+  "hl": 1,
+  "top": 1300,
+  "emoji": "⏰"
+ },
+ "beats": [
+  {
+   "say": "Partie cinq. Le conseil des métiers a gagné la mairie. Le boulanger, l'infirmière et l'éboueur s'installent… et l'ancien maire-influenceur annonce un recours. En live.",
+   "shots": [
+    "mairie_d5",
+    "crew_desk",
+    "baker_face5",
+    "mayor_live5"
+   ]
+  },
+  {
+   "say": "La loi lui laisse cinq jours pour contester l'élection devant le tribunal administratif, jusqu'à dix-huit heures. Il dépose sa protestation le cinquième jour, à dix-sept heures cinquante-neuf.",
+   "shots": [
+    "r119_board",
+    "clock_close",
+    "mayor_run5",
+    "mayor_proud5",
+    "court_door"
+   ]
+  },
+  {
+   "say": "Premier conseil municipal : cinq heures du matin. L'infirmière sort d'une garde de nuit, l'éboueur commence sa tournée, le boulanger doit retourner au four.",
+   "shots": [
+    "council_5am",
+    "nurse_yawn",
+    "binman_tired",
+    "baker_flour"
+   ]
+  },
+  {
+   "say": "Bonne nouvelle : la loi de décembre 2025 sur le statut de l'élu local revalorise les indemnités des maires des petites communes. Le boulanger garde quand même son fournil.",
+   "shots": [
+    "statut_board",
+    "baker_calc5",
+    "binman_face5"
+   ]
+  },
+  {
+   "say": "L'ancien maire, lui, découvre l'opposition. Dans les communes de mille habitants et plus, elle a droit à un espace dans le bulletin municipal. Il y publie… son code promo.",
+   "shots": [
+    "oppo_board",
+    "mayor_smug5",
+    "bull_close",
+    "baker_read",
+    "citizen_read"
+   ]
+  },
+  {
+   "say": "Au tribunal, il ajoute de nouveaux griefs, après coup. Trop tard : passé le délai, ils ne sont plus recevables. Protestation rejetée.",
+   "shots": [
+    "mayor_newgrief",
+    "grief_board",
+    "court_reject",
+    "mayor_shock5",
+    "crew_cheer5"
+   ]
+  },
+  {
+   "say": "Et toi : maire d'une petite ville, ça devrait être un vrai métier bien payé… ou un engagement ? Dis-le en commentaire.",
+   "shots": [
+    "question_d5",
+    "end_card"
+   ]
+  }
+ ],
+ "resolve_shot": "court_reject"
+}
