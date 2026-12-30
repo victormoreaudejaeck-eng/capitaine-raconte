@@ -1,0 +1,87 @@
+{
+ "film": "film_hn.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "border_h",
+ "caption": {
+  "color": "#ffffff",
+  "y": 1500,
+  "size": 76,
+  "stroke": 12
+ },
+ "thumb": {
+  "time": 5.6,
+  "lines": [
+   "LA GUERRE",
+   "DU WHISKY",
+   "(ET C'EST VRAI)"
+  ],
+  "hl": 1,
+  "top": 1300,
+  "emoji": "🥃"
+ },
+ "beats": [
+  {
+   "say": "Sur cette île, deux pays se sont fait la guerre… à coups de bouteilles d'alcool. Et c'est vrai.",
+   "shots": [
+    "aerial_h",
+    "bottles_h",
+    "soldier_face"
+   ]
+  },
+  {
+   "say": "L'île Hans : un rocher d'environ un kilomètre carré, sans habitants, entre le Canada et le Groenland, territoire danois. En 1973, les deux pays tracent leur frontière en mer… sauf autour de l'île.",
+   "shots": [
+    "map_h",
+    "isl_low",
+    "doc_isl",
+    "inuit_face"
+   ]
+  },
+  {
+   "say": "En 1984, des militaires canadiens y débarquent. Ils plantent leur drapeau… et laissent une bouteille de whisky canadien.",
+   "shots": [
+    "ship_84",
+    "soldiers_flag",
+    "whisky_close"
+   ]
+  },
+  {
+   "say": "La même année, le ministre danois chargé du Groenland arrive à son tour. Il plante le drapeau danois, laisse une bouteille de schnaps, et un mot de bienvenue… sur l'île danoise.",
+   "shots": [
+    "minister_dk",
+    "ship_dk",
+    "swap_flag",
+    "schnaps_close"
+   ]
+  },
+  {
+   "say": "Pendant des années, chacun revient à tour de rôle : un drapeau, une bouteille. On l'appelle la guerre du whisky.",
+   "shots": [
+    "doc_war",
+    "flags_turn",
+    "cairn_wide",
+    "soldier_face2"
+   ]
+  },
+  {
+   "say": "Le 14 juin 2022, à Ottawa, le Canada, le Danemark et le Groenland signent un accord : l'île est coupée à peu près en deux. C'est la première frontière terrestre entre le Canada et l'Europe. Et les ministres échangent… des bouteilles.",
+   "shots": [
+    "table_22",
+    "doc_deal",
+    "border_h",
+    "swap_bottles",
+    "minca_face",
+    "mingl_face"
+   ]
+  },
+  {
+   "say": "Et toi : régler un conflit avec des bouteilles plutôt qu'avec des armes… naïf, ou génial ? Dis-le en commentaire.",
+   "shots": [
+    "q_face_h",
+    "vrai_h",
+    "brand_h"
+   ]
+  }
+ ]
+}

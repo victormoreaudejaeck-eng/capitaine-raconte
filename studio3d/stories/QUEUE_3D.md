@@ -39,7 +39,7 @@ Prends la première ligne non cochée de la liste demandée, puis coche-la avec 
 - [x] vrai_y : Y (Somme), la commune au nom le plus court de France, une seule lettre. Vérifier l'origine du nom, le nombre d'habitants, les panneaux volés, le nom des habitants.
 - [x] vrai_faisans : l'île des Faisans (Bidassoa), qui change de pays tous les six mois entre la France et l'Espagne. Vérifier le traité des Pyrénées (1659), le calendrier exact de l'alternance, le mariage de Louis XIV, l'accès interdit au public.
 - [x] vrai_kiruna : Kiruna (Suède), la ville qu'on déménage pièce par pièce à cause de la mine de fer. Vérifier les dates, la distance, l'église déplacée, le nouveau centre-ville, le rôle de LKAB.
-- [ ] vrai_hans : l'île Hans, la « guerre du whisky » entre le Canada et le Danemark (bouteilles laissées sur l'île) et le partage de 2022. Vérifier les dates, les bouteilles (whisky canadien, schnaps danois), la frontière terrestre créée.
+- [x] vrai_hans : l'île Hans, la « guerre du whisky » entre le Canada et le Danemark (bouteilles laissées sur l'île) et le partage de 2022. Vérifier les dates, les bouteilles (whisky canadien, schnaps danois), la frontière terrestre créée.
 - [ ] vrai_chicken : Chicken (Alaska), village nommé « Chicken » parce que les habitants ne savaient pas écrire « ptarmigan ». Vérifier l'origine du nom, le nombre d'habitants, la ruée vers l'or, le festival.
 
 ## Liste VILLE : « Dans cette ville… » (satire débile, fiction humoristique)
