@@ -1,0 +1,89 @@
+{
+ "film": "film_q4935.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "snip_statue",
+ "caption": {
+  "color": "#f2ff4d",
+  "y": 1390,
+  "size": 92,
+  "stroke": 16
+ },
+ "thumb": {
+  "time": 30.4,
+  "lines": [
+   "LES SAGES",
+   "DÉCOUPENT",
+   "SON BUDGET"
+  ],
+  "hl": 1,
+  "top": 1300,
+  "emoji": "✂️"
+ },
+ "beats": [
+  {
+   "say": "Partie cinq. Le maire a fait passer son budget au tampon. L'opposition saisit les sages. Verdict : le trente décembre.",
+   "shots": [
+    "mayor_stamp5",
+    "opp_face5",
+    "sages_wide",
+    "me_wait5"
+   ]
+  },
+  {
+   "say": "Vrai : le trente décembre, le Conseil constitutionnel a validé l'essentiel du budget 2027.",
+   "shots": [
+    "cc30_board",
+    "mayor_cheer5"
+   ]
+  },
+  {
+   "say": "Mais il a censuré cinq « cavaliers budgétaires » : des articles qui n'avaient rien à faire dans un budget.",
+   "shots": [
+    "cav_board",
+    "sage_face"
+   ]
+  },
+  {
+   "say": "Dans la ville aussi, les sages font le ménage. La statue du maire : découpée. Sa place de parking réservée : découpée. Le mardi férié pour son anniversaire : découpé.",
+   "shots": [
+    "budget_close",
+    "sage_snip",
+    "snip_statue",
+    "snip_park",
+    "mayor_shock5"
+   ]
+  },
+  {
+   "say": "Et une censure de fond : le gouvernement voulait décider seul, par décret, de revaloriser ou non les APL et la prime d'activité. Sans aucun critère. Refusé.",
+   "shots": [
+    "fond_board",
+    "sage_face2",
+    "opp_face5b",
+    "me_face5q"
+   ]
+  },
+  {
+   "say": "Le maire avait écrit : « Le maire augmente ce qu'il veut, quand il veut. » Découpé aussi.",
+   "shots": [
+    "art7_close",
+    "mayor_sad5"
+   ]
+  },
+  {
+   "say": "Il récupère un budget plein de trous. Mais son tampon, lui, reste conforme.",
+   "shots": [
+    "budget_holes",
+    "mayor_pocket5",
+    "me_shrug5"
+   ]
+  },
+  {
+   "say": "Et toi : que des juges puissent découper une loi votée… garde-fou, ou gouvernement des juges ? Dis-le en commentaire.",
+   "shots": [
+    "q5",
+    "end_card"
+   ]
+  }
+ ]
+}
