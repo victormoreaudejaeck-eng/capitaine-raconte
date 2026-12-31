@@ -91,3 +91,4 @@
 2026-12-30 ville_chocolatine_5
 2026-12-31 ville_coupee_en_deux_4
 2026-12-31 vrai_talkeetna
+2026-12-31 ville_smic_4
