@@ -1,0 +1,90 @@
+{
+ "film": "film_lfi7.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "me_hungry",
+ "caption": {
+  "color": "#f2ff4d",
+  "y": 1390,
+  "size": 92,
+  "stroke": 16
+ },
+ "thumb": {
+  "time": 51.0,
+  "lines": [
+   "UN SEUL MANDAT",
+   "ET UN SEUL MÉTIER",
+   "À VIE"
+  ],
+  "hl": 1,
+  "top": 1300,
+  "emoji": "🎖️"
+ },
+ "beats": [
+  {
+   "say": "J'ai fui la ville des élus révocables. Septième ville : ici, chacun n'a droit qu'à un seul mandat, et un seul métier. À vie.",
+   "shots": [
+    "me_arrive7",
+    "me_face7",
+    "sign_close7",
+    "guichet_wide"
+   ]
+  },
+  {
+   "say": "Pas si fou : en France, depuis 2017, un député ne peut plus être maire en même temps. C'est la loi de 2014 sur le non-cumul.",
+   "shots": [
+    "cumul_board",
+    "old_face7"
+   ]
+  },
+  {
+   "say": "En 2018, une réforme voulait même limiter les élus à trois mandats identiques de suite. Elle a été retirée en 2019, jamais votée.",
+   "shots": [
+    "trois_board",
+    "voter_face7"
+   ]
+  },
+  {
+   "say": "Et au Mexique, le président n'a droit qu'à un seul mandat de six ans. Réélection interdite.",
+   "shots": [
+    "mex_board",
+    "mex_face7",
+    "me_happy7"
+   ]
+  },
+  {
+   "say": "Ici, c'est poussé au bout. Le boulanger n'a pas le droit de faire des gâteaux. Le papa ne peut plus travailler. Et le plombier a fini son mandat : la fuite attend. À la mairie, chaque maire est un débutant.",
+   "shots": [
+    "baker_face7",
+    "dad_face7",
+    "pipe_leak",
+    "plumber_face7",
+    "mayors_wall"
+   ]
+  },
+  {
+   "say": "Alors on me désigne maire. Problème : maire, c'est mon seul rôle. Je n'ai plus le droit d'être client à la boulangerie.",
+   "shots": [
+    "me_sash7",
+    "me_mayor7",
+    "me_hungry",
+    "baker_no"
+   ]
+  },
+  {
+   "say": "Je fuis encore. Avec mon seul mandat… de fuyard.",
+   "shots": [
+    "me_run7",
+    "voters_point7",
+    "me_run_face7"
+   ]
+  },
+  {
+   "say": "Et toi : limiter le nombre de mandats des élus… sang neuf, ou perte d'expérience ? Dis-le en commentaire.",
+   "shots": [
+    "question_u7",
+    "end_card"
+   ]
+  }
+ ]
+}
