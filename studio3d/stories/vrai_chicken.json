@@ -1,0 +1,87 @@
+{
+ "film": "film_ck.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "sign_chicken",
+ "caption": {
+  "color": "#ffffff",
+  "y": 1500,
+  "size": 76,
+  "stroke": 12
+ },
+ "thumb": {
+  "time": 58.4,
+  "lines": [
+   "CE VILLAGE",
+   "S'APPELLE « POULET »",
+   "(ET C'EST VRAI)"
+  ],
+  "hl": 1,
+  "top": 1300,
+  "emoji": "🐔"
+ },
+ "beats": [
+  {
+   "say": "Dans ce village d'Alaska, on habite à Chicken. Littéralement : « Poulet ». Et c'est vrai.",
+   "shots": [
+    "aerial_c",
+    "sign_c",
+    "local_face_c"
+   ]
+  },
+  {
+   "say": "Chicken est perdu près de la frontière canadienne. À la fin des années 1890, des centaines de chercheurs d'or remontent ses rivières.",
+   "shots": [
+    "map_c",
+    "creek_wide",
+    "pan_close",
+    "miner_face"
+   ]
+  },
+  {
+   "say": "Au début des années 1900, le bureau de poste a besoin d'un nom. La légende raconte que les mineurs voulaient celui d'un oiseau du coin, le lagopède, « ptarmigan » en anglais… mais que personne ne savait l'écrire. Alors : Chicken.",
+   "shots": [
+    "post_wide",
+    "postman_face",
+    "ptarm_close",
+    "doc_leg",
+    "sign_ptarm",
+    "miner_scratch",
+    "sign_chicken"
+   ]
+  },
+  {
+   "say": "Jolie histoire… mais sans doute fausse. Les historiens penchent pour la rivière voisine, Chicken Creek, déjà nommée en 1896 : on y trouvait de l'or en petits grains, comme du grain pour poules.",
+   "shots": [
+    "doc_hist",
+    "creek_gold",
+    "local_face_c2"
+   ]
+  },
+  {
+   "say": "Aujourd'hui, Chicken compte une poignée d'habitants l'hiver, une vingtaine l'été. Et un poulet géant en métal, fabriqué avec de vieux casiers d'école.",
+   "shots": [
+    "doc_now",
+    "chick_statue",
+    "local_face_c3",
+    "chick_head"
+   ]
+  },
+  {
+   "say": "Chaque mois de juin, le festival Chickenstock y attire des centaines de visiteurs… souvent déguisés en poulets.",
+   "shots": [
+    "stage_wide",
+    "stage_crowd",
+    "comb_face"
+   ]
+  },
+  {
+   "say": "Et toi : tu habiterais dans un village qui s'appelle « Poulet » ? Oui, ou jamais ? Dis-le en commentaire.",
+   "shots": [
+    "q_face_c",
+    "vrai_c",
+    "brand_c"
+   ]
+  }
+ ]
+}
