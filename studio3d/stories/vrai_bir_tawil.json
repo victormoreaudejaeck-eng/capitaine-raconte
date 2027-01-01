@@ -1,0 +1,85 @@
+{
+ "film": "film_bt.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "flag_plant",
+ "caption": {
+  "color": "#ffffff",
+  "y": 1500,
+  "size": 76,
+  "stroke": 12
+ },
+ "thumb": {
+  "time": 51.6,
+  "lines": [
+   "CETTE TERRE,",
+   "PERSONNE N'EN VEUT",
+   "(ET C'EST VRAI)"
+  ],
+  "hl": 1,
+  "top": 1300,
+  "emoji": "🏜️"
+ },
+ "beats": [
+  {
+   "say": "Entre l'Égypte et le Soudan, il existe un désert que personne ne veut. Même gratuit. Et c'est vrai.",
+   "shots": [
+    "aerial_bt",
+    "sign_bt",
+    "guide_face"
+   ]
+  },
+  {
+   "say": "Bir Tawil : environ deux mille kilomètres carrés de sable et de roche, sans habitants permanents.",
+   "shots": [
+    "doc_bt",
+    "desert_low"
+   ]
+  },
+  {
+   "say": "En 1899, une frontière toute droite est tracée sur le vingt-deuxième parallèle. En 1902, une seconde ligne, administrative, fait des détours.",
+   "shots": [
+    "map_0",
+    "line_1899",
+    "surveyor_face",
+    "map_1",
+    "lines_both"
+   ]
+  },
+  {
+   "say": "Juste à côté, il y a le triangle de Hala'ib : dix fois plus grand, au bord de la mer Rouge. L'Égypte défend la ligne de 1899 : elle garde Hala'ib. Le Soudan défend celle de 1902 : il obtient Hala'ib aussi.",
+   "shots": [
+    "doc_hal",
+    "sea_hal",
+    "eg_face",
+    "sd_face"
+   ]
+  },
+  {
+   "say": "Réclamer Bir Tawil, ce serait renoncer à Hala'ib. Alors aucun des deux pays ne le réclame.",
+   "shots": [
+    "both_off",
+    "sign_alone"
+   ]
+  },
+  {
+   "say": "En 2014, un Américain, Jeremiah Heaton, y plante un drapeau bleu le jour de l'anniversaire de sa fille, et la proclame princesse d'un « royaume du Nord-Soudan ». Aucun pays ne l'a reconnu.",
+   "shots": [
+    "doc_king",
+    "flag_plant",
+    "heaton_face",
+    "emily_face",
+    "flag_close",
+    "flag_alone"
+   ]
+  },
+  {
+   "say": "Et toi : une terre que personne ne veut… tu la réclamerais ? Dis-le en commentaire.",
+   "shots": [
+    "q_face_bt",
+    "vrai_bt",
+    "brand_bt"
+   ]
+  }
+ ]
+}
