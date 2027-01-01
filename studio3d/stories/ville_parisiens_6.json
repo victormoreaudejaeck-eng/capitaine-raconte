@@ -1,0 +1,85 @@
+{
+ "film": "film_pari6.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "hens_strike",
+ "caption": {
+  "color": "#f2ff4d",
+  "y": 1390,
+  "size": 92,
+  "stroke": 16
+ },
+ "thumb": {
+  "time": 32.8,
+  "lines": [
+   "LES POULES",
+   "FONT GRÈVE",
+   "CONTRE LE PARISIEN"
+  ],
+  "hl": 1,
+  "top": 1300,
+  "emoji": "🐔"
+ },
+ "beats": [
+  {
+   "say": "Partie six. Mon pain du poulailler cartonne : la file d'attente fait le tour du village. Rupture de stock à huit heures.",
+   "shots": [
+    "queue6",
+    "me_face6p",
+    "folk_buy6",
+    "breads6"
+   ]
+  },
+  {
+   "say": "Normal : en France, il reste environ trente-cinq mille boulangeries artisanales… mais plus une seule ici.",
+   "shots": [
+    "boul_board",
+    "folk_face6"
+   ]
+  },
+  {
+   "say": "Le nouveau flaire l'affaire : il veut racheter le poulailler. Son projet : une boulangerie-coworking. Baguette par abonnement, sept euros par mois… livrée en visio.",
+   "shots": [
+    "newbie_offer",
+    "newbie_face6",
+    "abo_close",
+    "me_doubt6"
+   ]
+  },
+  {
+   "say": "Les poules refusent. Elles se syndiquent : plus un œuf tant que le projet n'est pas retiré. Sans œufs, plus de brioche.",
+   "shots": [
+    "hens_strike",
+    "hen_close6",
+    "me_laugh6",
+    "basket_empty",
+    "newbie_panic"
+   ]
+  },
+  {
+   "say": "Le maire ressort le programme « 1 000 cafés », lancé en 2019 pour rouvrir des cafés multiservices dans les petits villages. En vrai : environ deux cents accompagnés.",
+   "shots": [
+    "mayor_idea6",
+    "cafes_board",
+    "mayor_face6",
+    "me_face6b"
+   ]
+  },
+  {
+   "say": "Alors le poulailler devient café, boulangerie et relais poste. Le nouveau y loue une prise pour son coworking : deux euros de l'heure. Les patronnes ? Les poules.",
+   "shots": [
+    "cafe_wide",
+    "folk_cheer6",
+    "newbie_plug",
+    "hen_boss"
+   ]
+  },
+  {
+   "say": "Et toi : l'argent public doit-il sauver les commerces des villages… oui, ou non ? Dis-le en commentaire.",
+   "shots": [
+    "q6",
+    "end_card"
+   ]
+  }
+ ]
+}
