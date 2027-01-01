@@ -1,0 +1,85 @@
+{
+ "film": "film_mel6.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "top_calc",
+ "caption": {
+  "color": "#f2ff4d",
+  "y": 1390,
+  "size": 92,
+  "stroke": 16
+ },
+ "thumb": {
+  "time": 48.6,
+  "lines": [
+   "LA BAGUETTE",
+   "À 10 000 €",
+   "POUR LES MILLIARDAIRES"
+  ],
+  "hl": 1,
+  "top": 1300,
+  "emoji": "🥖"
+ },
+ "beats": [
+  {
+   "say": "Partie six. Le yacht est rentré au port pour de bon. Les milliardaires demandent un statut spécial : résident à temps partiel. Trois jours par semaine… les jours de marché.",
+   "shots": [
+    "yacht_dock6",
+    "tops_mairie6",
+    "part_close",
+    "top_face6",
+    "top_face6b"
+   ]
+  },
+  {
+   "say": "Bernard sort ses fiches. Depuis 2018, l'impôt sur la fortune ne vise plus que l'immobilier, au-delà d'un million trois cent mille euros. Et un yacht, ce n'est pas un immeuble.",
+   "shots": [
+    "ifi_board",
+    "bern_face6",
+    "top_grin6"
+   ]
+  },
+  {
+   "say": "Depuis 2025, il existe un impôt minimum : vingt pour cent pour les très hauts revenus. Mais les milliardaires vivent surtout… de leur patrimoine.",
+   "shots": [
+    "cdhr_board",
+    "tops_laugh6",
+    "bern_sigh6",
+    "bern_face6b"
+   ]
+  },
+  {
+   "say": "La taxe Zucman, deux pour cent sur les fortunes de plus de cent millions, a été votée par l'Assemblée en février 2025… puis rejetée par le Sénat.",
+   "shots": [
+    "zucman_board",
+    "tops_ouf6",
+    "baker_face6"
+   ]
+  },
+  {
+   "say": "Alors la boulangère invente sa propre taxe : la baguette coûte un euro… ou un cent-millième de ta fortune. Le plus élevé des deux.",
+   "shots": [
+    "baker_idea6",
+    "bakery_sign6",
+    "abo_close6",
+    "top_calc"
+   ]
+  },
+  {
+   "say": "Les milliardaires repartent sur le yacht, furieux. Une heure plus tard, ils reviennent : le yacht n'a pas de boulangerie.",
+   "shots": [
+    "tops_back_yacht",
+    "tops_return6",
+    "top_sad6",
+    "baker_win6"
+   ]
+  },
+  {
+   "say": "Et toi : taxer le patrimoine des milliardaires… juste, ou risqué ? Dis-le en commentaire.",
+   "shots": [
+    "q6m",
+    "end_card"
+   ]
+  }
+ ]
+}
