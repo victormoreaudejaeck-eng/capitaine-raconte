@@ -1,0 +1,82 @@
+{
+ "film": "film_ll.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "border_ring",
+ "caption": {
+  "color": "#ffffff",
+  "y": 1500,
+  "size": 76,
+  "stroke": 12
+ },
+ "thumb": {
+  "time": 4.4,
+  "lines": [
+   "CE VILLAGE ESPAGNOL",
+   "EST EN FRANCE",
+   "(ET C'EST VRAI)"
+  ],
+  "hl": 1,
+  "top": 1300,
+  "emoji": "🇪🇸"
+ },
+ "beats": [
+  {
+   "say": "Ce village est espagnol… mais entièrement entouré par la France. Et c'est vrai.",
+   "shots": [
+    "aerial_ll",
+    "flags_ll",
+    "local_face_l"
+   ]
+  },
+  {
+   "say": "Llívia : environ treize kilomètres carrés et mille cinq cents habitants, au milieu des Pyrénées-Orientales.",
+   "shots": [
+    "map_l",
+    "village_tower",
+    "doc_ll"
+   ]
+  },
+  {
+   "say": "En 1659, le traité des Pyrénées donne à la France trente-trois villages de Cerdagne.",
+   "shots": [
+    "table_1659",
+    "doc_tr",
+    "fr_villages",
+    "dipfr_face"
+   ]
+  },
+  {
+   "say": "Mais Llívia n'était pas un village : elle avait le titre de ville. Alors elle reste espagnole. Grâce à un seul mot.",
+   "shots": [
+    "dipes_face",
+    "border_ring",
+    "local_face_l2"
+   ]
+  },
+  {
+   "say": "Pour rejoindre le reste de l'Espagne, une route de moins de deux kilomètres traverse la France. Jusqu'en 1995, c'était une route neutre.",
+   "shots": [
+    "road_wide",
+    "sign_neut"
+   ]
+  },
+  {
+   "say": "Aujourd'hui, Llívia partage un hôpital avec la France… et garde l'une des plus anciennes pharmacies d'Europe, née au quinzième siècle.",
+   "shots": [
+    "doc_now_l",
+    "pharma_wide",
+    "pharma_face",
+    "jars_close"
+   ]
+  },
+  {
+   "say": "Et toi : un village qui reste dans son pays grâce à un seul mot… génial, ou absurde ? Dis-le en commentaire.",
+   "shots": [
+    "q_face_l",
+    "vrai_l",
+    "brand_l"
+   ]
+  }
+ ]
+}
