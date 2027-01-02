@@ -1,0 +1,13 @@
+// ===================== CHOCOLATINE PARTIE 7 : le « Couquexit » =====================
+const art50Board = board3([['TRAITÉ SUR L\'UE', 64, 110], ['ARTICLE 50', 110, 250], ['POUR PARTIR :', 66, 380], ['2 ANS DE NÉGOCIATIONS', 50, 500]], '#1f3d7a');
+const brexBoard = board3([['ROYAUME-UNI', 76, 110], ['23 JUIN 2016 : 51,9 %', 56, 230], ['POUR PARTIR', 66, 330], ['SORTIE : 31 JANV. 2020', 50, 460], ['(après 3 reports)', 44, 560]], '#8a1f2a');
+const pollBoard = board3([['YOUGOV · JUIN 2026', 60, 110], ['57 %', 160, 300], ['DES BRITANNIQUES :', 52, 420], ['« UNE ERREUR »', 66, 530]], '#2a2a4a');
+const q7c = board3([['QUITTER L\'UNION', 70, 130], ['EUROPÉENNE', 70, 240], ['LIBERTÉ…', 90, 380], ['OU ERREUR ?', 90, 510]], '#1a1a1a');
+const voteSign7 = new THREE.Mesh(new THREE.PlaneGeometry(4.2, 1.6), toon(0xffffff, {map: signFit([['RÉFÉRENDUM : QUITTER ?', 80, 120], ['OUI 51,9 %', 110, 270, '#ffd84a']], '#2a2a2a', '#fff', 1024, 380)})); scene.add(voteSign7);
+const customs7 = new THREE.Group(); scene.add(customs7); { const booth = new THREE.Mesh(new THREE.BoxGeometry(2.2, 2.8, 2.2), toon(0xf2f2f2)); booth.position.set(-3.4, 1.4, 0); customs7.add(booth); const roof = new THREE.Mesh(new THREE.BoxGeometry(2.6, .3, 2.6), toon(0x1f3d7a)); roof.position.set(-3.4, 2.95, 0); customs7.add(roof);
+  const bar = new THREE.Mesh(new THREE.BoxGeometry(6, .25, .25), toon(0xffffff)); bar.position.set(.6, 1.2, 0); customs7.add(bar); for (let i = 0; i < 5; i++){ const st = new THREE.Mesh(new THREE.BoxGeometry(.6, .27, .27), toon(0xe1000f)); st.position.set(-1.8 + i * 1.2, 1.2, 0); customs7.add(st); }
+  const s = new THREE.Mesh(new THREE.PlaneGeometry(3.4, .9), toon(0xffffff, {map: signFit([['DOUANE · CROISSANTS', 90, 150]], '#1f3d7a', '#fff', 1024, 240)})); s.position.set(-3.4, 3.7, 0); customs7.add(s); }
+const forms7 = new THREE.Group(); scene.add(forms7); for (let i = 0; i < 9; i++){ const f = new THREE.Mesh(new THREE.BoxGeometry(1.2, .06, 1.6), toon(i % 2 ? 0xf4f0e6 : 0xe8e0d0)); f.position.set((i % 3 - 1) * .05, .05 + i * .07, (i % 2) * .05); f.rotation.y = i * .12; forms7.add(f); }
+const cal7 = new THREE.Mesh(new THREE.PlaneGeometry(2.4, 2.6), toon(0xffffff, {map: canvasTex(480, 520, (c) => { c.fillStyle = '#fff'; c.fillRect(0, 0, 480, 520); c.fillStyle = '#c40012'; c.fillRect(0, 0, 480, 110); c.fillStyle = '#fff'; c.textAlign = 'center'; c.font = '900 56px Inter'; c.fillText('NÉGOCIATIONS', 240, 75);
+  c.fillStyle = '#111'; c.font = '900 120px Inter'; c.fillText('730', 240, 280); c.font = '800 48px Inter'; c.fillText('jours', 240, 350); c.fillStyle = '#777'; c.font = '700 34px Inter'; c.fillText('(ou plus, si on reporte)', 240, 440); })})); scene.add(cal7);
+ALL.push(art50Board, brexBoard, pollBoard, q7c, voteSign7, customs7, forms7, cal7);

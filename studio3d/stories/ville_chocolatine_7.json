@@ -1,0 +1,85 @@
+{
+ "film": "film_choc7.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "customs_wide",
+ "caption": {
+  "color": "#f2ff4d",
+  "y": 1390,
+  "size": 92,
+  "stroke": 16
+ },
+ "thumb": {
+  "time": 18.9,
+  "lines": [
+   "LA VILLE QUI QUITTE",
+   "L'UNION",
+   "DES CROISSANTS"
+  ],
+  "hl": 1,
+  "top": 1300,
+  "emoji": "🥐"
+ },
+ "beats": [
+  {
+   "say": "Partie sept. Vexée par son beurre gelé, Ville Couque claque la porte : elle veut quitter l'union des viennoiseries. Référendum : cinquante et un virgule neuf pour cent pour partir.",
+   "shots": [
+    "couque_wide7",
+    "mayorB_face7",
+    "vote_sign7",
+    "folk_cheer7"
+   ]
+  },
+  {
+   "say": "Sauf qu'on ne part pas comme ça. Dans le traité de l'Union européenne, l'article cinquante prévoit deux ans de négociations.",
+   "shots": [
+    "art50_board",
+    "cal_close",
+    "mayorC_smirk7",
+    "mayorB_shock7"
+   ]
+  },
+  {
+   "say": "Le Royaume-Uni en sait quelque chose : référendum en juin 2016, à cinquante et un virgule neuf pour cent… et sortie seulement le trente et un janvier 2020, après trois reports.",
+   "shots": [
+    "brex_board",
+    "mayorP_face7"
+   ]
+  },
+  {
+   "say": "Et le jour J, Ville Couque perd le beurre commun. À la frontière, une douane pour croissants : un formulaire par viennoiserie.",
+   "shots": [
+    "butter_leave",
+    "customs_wide",
+    "forms_close",
+    "driver_face7",
+    "baker_face7c"
+   ]
+  },
+  {
+   "say": "Au Royaume-Uni, en juin 2026, cinquante-sept pour cent des Britanniques jugeaient que partir avait été une erreur.",
+   "shots": [
+    "poll_board",
+    "mayorB_sad7",
+    "folk_regret"
+   ]
+  },
+  {
+   "say": "Alors Ville Couque demande à revenir. Réponse : avec plaisir… mais il faudra dire « chocolatine ».",
+   "shots": [
+    "mayorB_back",
+    "mayorC_face7",
+    "mayorB_gulp",
+    "folk_laugh7",
+    "me_face7c"
+   ]
+  },
+  {
+   "say": "Et toi : quitter l'Union européenne… liberté retrouvée, ou erreur historique ? Dis-le en commentaire.",
+   "shots": [
+    "q7c",
+    "end_card"
+   ]
+  }
+ ]
+}
