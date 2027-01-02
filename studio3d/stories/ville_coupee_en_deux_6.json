@@ -1,0 +1,84 @@
+{
+ "film": "film_mur6.html",
+ "title1": "",
+ "title2": "",
+ "resolve_shot": "chair_break",
+ "caption": {
+  "color": "#f2ff4d",
+  "y": 1390,
+  "size": 92,
+  "stroke": 16
+ },
+ "thumb": {
+  "time": 4.7,
+  "lines": [
+   "DEUX MAIRES",
+   "UNE SEULE CHAISE",
+   "LA COALITION"
+  ],
+  "hl": 1,
+  "top": 1300,
+  "emoji": "🪑"
+ },
+ "beats": [
+  {
+   "say": "Partie six. Le maire de la ville d'à côté a une idée : une grande coalition. Les deux mairies partagent un seul bureau… avec une seule chaise.",
+   "shots": [
+    "mayorN_arrive",
+    "mayorN_face6",
+    "mayorR_face6b",
+    "office_wide6",
+    "chair_close6"
+   ]
+  },
+  {
+   "say": "Comme en Allemagne : en 2017, il a fallu cent soixante et onze jours entre l'élection et le nouveau gouvernement. Ici, on rédige un contrat de trois cents pages : qui s'assoit, et quand.",
+   "shots": [
+    "de2018_board",
+    "contract_close",
+    "planning_close",
+    "mayorL_face6"
+   ]
+  },
+  {
+   "say": "Le conseil vote… et rate le premier tour. Comme Friedrich Merz, en mai 2025 : il lui manquait six voix. Une première. Élu au second tour, le jour même.",
+   "shots": [
+    "merz_board",
+    "vote_fail6",
+    "mayorR_face6",
+    "vote_ok6"
+   ]
+  },
+  {
+   "say": "En France, on a tenté le « socle commun » en 2024. Moins une coalition qu'un accord pour ne pas se renverser.",
+   "shots": [
+    "socle_board",
+    "citizen_face6"
+   ]
+  },
+  {
+   "say": "À midi cinq, c'est la guerre de la chaise. Compromis : une demi-chaise chacun. La chaise casse.",
+   "shots": [
+    "chair_fight",
+    "half_sit",
+    "chair_break",
+    "chair_pieces"
+   ]
+  },
+  {
+   "say": "Le maire d'à côté s'installe, avec sa propre chaise. On commence ?",
+   "shots": [
+    "mayorN_sits",
+    "mayorN_face6b",
+    "mayors_shock6"
+   ]
+  },
+  {
+   "say": "Et toi : une grande coalition gauche-droite en France… maturité, ou trahison des électeurs ? Dis-le en commentaire.",
+   "shots": [
+    "q6",
+    "end_card"
+   ]
+  }
+ ]
+}
